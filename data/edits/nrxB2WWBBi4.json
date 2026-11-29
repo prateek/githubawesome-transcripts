@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "4f289ac710f762cfb336f3da621e0ae5809606bd681f3aa3e37dcbf0c3d2378b",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-11-29T20:48:39+00:00",
+  "usage": {
+    "prompt_tokens": 5142,
+    "completion_tokens": 9899,
+    "total_tokens": 15041,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6435,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today number 60. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Oink is a peer-to-peer software KVM built in Rust for linking Macs and Windows PCs on one desk. You can use the keyboard, mouse, or trackpad on any machine to control the others with no central server. It finds nearby computers automatically over encrypted local connections with shared clipboards and drag-and-drop file transfers. It routes audio across machines, too, so multiple computers can play through one pair of headphones."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Lastbook is an offline survival library for Mac, Windows, and Linux that puts manuals, videos, encyclopedias, and a local map on one computer. First-run setup checks your hardware, recommends a library pack, and downloads an optional local AI if your machine has enough memory. After setup, it blocks all web loads with no telemetry, and a built-in chat answers questions with links to its sources."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Knowledge Work plugins is Anthropic's open-source collection of plugins that turn Claude into a specialist for a job function. Built for co-work and Claude Code. Each one bundles skills/commands and MCP connectors for roles like sales, support, product management, legal, finance, and data. They're just markdown and JSON files, so you can swap in your own tools and add your company's terms without writing code. Pybot is a pure Python chatbot from Hugging Face, written by a swarm of over 1,000 coding"
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "agents with no neural weights and no external dependencies. Using only rules, regex patterns, and lookup tables, the agents evaluated over 5,000 versions, landing at roughly 640,000 lines of code. Each turn, an arbiter picks the winning reply from its modules, and the maintainers report a 26% win rate on Small Talk Bench. Hikaku is a browser"
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "extension for Chrome, Edge, and Firefox that flags images and videos that might be AI-generated and tells you why. It checks what a file claims to be through content credentials and EXIF metadata against what a Swinv2 model running on your GPU actually sees. Everything runs on your device. The team reports catching 65% of AI images but only 22% of AI video."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Unkernel is a real Linux kernel compiled to WebAssembly by Puya Parsa running unmodified RISC-V 64 user space in a browser tab. It includes a JIT compiler for hot guest code, a persistent data disk, Wisp networking, and previews for servers running inside. The author reports it boots to a shell in less than a second, and a JavaScript SDK lets you embed it in Node.js or web apps, too."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "PrintLab is a personal 3D printing workbench for Mac or Windows built around Codeex and Bambu Lab printers. You describe what you want and Codeex helps pick a shape, build the model, compare slicing options, and save each version. Device status and print history come in through Bambuddy. And every project keeps its materials, print records, and feedback in one place."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Superbot is a self-hosted team of AI bots that runs on a Linux machine you host yourself. You message the main bot and it hands work off to specialists like a developer, a researcher or an inbox bot. They all share one computer, so files and sign-ins stick around between tasks. Each bot keeps its own chat and file-based memory and runs on Claude Code, Codex, or Pi. Yab is a"
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "native macOS browser in Swift with Arc-style spaces and split view plus iPhone and Android companions. It runs on WebKit with Chrome extension support and lets an agent work inside your signed-in tabs using your own Claude or ChatGPT plan. Tools like Claude Code and Cursor can drive it over MCP2 while actions like send or pay wait for your approval."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Roomy is a Windows disk cleaner built in C and WPF for finding the files standard cleaners skip. It scans GPU shader caches, Windows update leftovers, and app caches from tools like VS Code, npm, and pip. Then explains what each item is before you delete it. It works offline with no ads and no account and never touches documents, desktop, or pictures. There's a clickable folder map, too. TinyDrop is a file and text sharing utility that connects your devices over a local network or tail"
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Tailscale. It sits in your Mac menu bar or Windows system tray, and your phone connects through a browser by scanning a QR code. Share folders directly from their original locations. Resume interrupted uploads or type into a shared text pad that updates across devices in real time."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "Agweb is a WebKit browser for coding agents on macOS that stays visible without stealing your keyboard focus. Agents control it through shell commands while a live dashboard shows their tabs and latest actions. Each agent gets its own workspace and named profiles let them share logins. Commands report what changed on the page. Idle tabs suspend."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Unslopovich is an agent skill for Claude Code that reviews your mobile app for UI patterns that look AI-generated, then fixes them. It reads your app's theme and goes after the things users complain about like controls that move or vanish, hidden features, interrupting pop-ups, and layouts that break on real devices. A separate local detector scans code for issues and can flag them in pull requests."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Whiteboard AI Tutor is an open-source tutor that teaches on a whiteboard. The model streams simple JSON drawing instructions like write, line, or erase, and a browser player turns them into handwriting on the board. You can interrupt mid-lesson and it sends the current board back to the model. The repo also benchmarks six models from Claude, Gemini, and DeepSeek on 288 lessons, all blind-reviewed."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Git Twig creates git work trees using file system copy-on-write so coding agents can get separate checkouts while sharing unchanged file data on disk. Each work tree remains independently editable and Twig verifies cloned files against the requested commit. The native path supports APFS on macOS and Btrfs or compatible XFS on Linux. Unsupported setups fall back to ordinary git work trees. Phone driver is an MCP server and command line tool written in Rust that lets agents like Claude Codex or Cursor"
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Read and control an Android phone or an iPhone. Instead of screenshots, it shows the screen as a numbered text list and the agent taps by number. After every action, it sends back a diff of what changed and before it taps pay or delete account, it asks you first."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Workflows is a drag-and-drop builder for automation rules built as a front-end prototype with Next.js, React, and Tailwind. You lay out steps on a canvas. You can pan and zoom, and the connectors reroute as you drag things around. A step can split into separate paths by role or hold an ordered list of actions. Undo and redo are built-in, and it refuses any delete that would break the flow."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Nudge is an Android app that replaces your stock volume pop-up with edge pops, small animations that slide out when you press the volume or power buttons. It adds a custom volume slider you can resize, round, and float. Then park on either side of the screen, or turn off entirely and keep just the pops. Tap or long-press the sound icon and a mixer opens for media, ring, notification, and alarm volumes."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Tiny Voca is a text-to-speech model with just 4.5 million parameters trained from scratch in PyTorch and small enough to run on a CPU or run in your browser. It speaks American English in two fixed voices, one female and one male at 24 kHz. The whole thing is about 18 megabytes and the author clocks it at roughly 70 times real-time on four CPU threads."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "DeepSeek v3 JAX is a small educational implementation of DeepSeek v3's architecture in pure JAX. It includes latent attention mixture of experts routing, load balancing, and multi-token prediction with model parameters stored as plain arrays. The author reports training its 36.2 million parameter configuration on a MacBook Air using public domain detective fiction."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "CIS, the Claration Install System, is a macOS app written in Swift that opens disk images in a Windows-style installer window instead of the usual drag-to-application step. Double-click a DMG, pick where the app should go, and CIS copies it there with an option to launch it right after. It works with HFS+ and APFS volumes and tells you when a disk image has nothing it can install."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Interspace is a macOS app that swaps the built-in space switching animation for one you pick or for no animation at all. It follows your trackpad swipe so one swipe can cross several desktops and pressing a key mid-transition starts the next one right away. There are six transitions with names like magnetic, prism and stack, plus adjustable speed and swipe sensitivity."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Dev Rescue is a troubleshooting tool that pulls recognizable failures out of build, runtime, and CI logs. It groups matching errors, shows supporting evidence and source locations, and suggests commands for you to review. Its analysis uses deterministic signatures with local processing in the CLI and browser. You can compare two logs, track manual checks, and export reports."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Capri is a Windows AI desktop companion with an animated character, optional voice and searchable memory. You can run local models, import compatible Hugging Face GGUF files, or connect an API, then switch models while keeping your conversation. It also supports a local document knowledge base and desktop tools you explicitly enable."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Lotion is a native macOS app written in Swift and the name is short for local notion. Every note is a plain markdown file in a folder you choose, edited in a block editor with syntax highlighting for over 200 languages and built-in Mermaid diagrams. Sync is left to iCloud, Dropbox, or Git since there's no account or database. You can even publish a note to the web through your own Cloudflare account."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "CreaBIM is an offline building modeler for architects written in Rust with Blender-style editing controls. You model walls, floors, and openings once, and plans, sections, and drawing sheets update from that same model. Dimensions stay attached as elements move, while schedules track materials and quantities. It exports PDF sheets and IFC files with Blender and FreeCAD exchange, too. Copper is an MCP server that connects your AI app to KiCad, so it can design a circuit board you can"
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Actually order. Written in Python, it uses whichever model your app runs. Pins connect to nets by name instead of coordinates. Parts come from live LCSC and JLCPCB stock. And every change reruns KiCad's electrical and design rule checks. At the end, it zips up the Gerbers for fabrication."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Gawain is a Python linter written in Rust that finds every missing type hint in your code. Unlike checkers that just infer types, it also wants annotations on variables and class attributes, not only functions. Then runs ty or pyright over the result. It has rules for unannotated returns, final constants, and stray `Any` types. The author clocks it at under half a second on the whole CPython standard library."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Boring Marketing Skills gives AI agents workflows for marketing a business, from audience research to landing pages and ad campaigns. Its starting skill reads the business website and reviews, then saves brand information that the other skills reuse. There's a particular focus on local businesses, including service area pages, missed call follow-ups, and Google business profiles."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Allo is a typeface for screens and interfaces with adjustable weight, roundness, and optical size. You can move from sharp corners to rounded forms, while optical sizing adapts the design for small text and larger headings. It includes tabular numbers, fractions, and alternate characters that distinguish similar letters and digits. Desktop fonts and web files are included, and an npm package lets you add it directly to a website."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Fix Storage is a macOS terminal tool that shows what's filling your disk and clears what's safe to remove. Built in TypeScript and React and drawn with real graphics in Kitty-compatible terminals. It digs down to the largest subfolder in each big folder, labels every item as junk, unused, system, or yours, and gives a one-line reason like a folder that rebuilds with npm install."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Sakuga VFX is a set of 12 web controls like buttons, toggles, sliders, and toasts that move like hand-drawn anime. Each one is a single dependency-free custom element in plain JavaScript with squash and stretch, smoke puffs, impact bursts, and manga sound effect lettering. Every control on a page shares one canvas and one animation loop. And turning on reduced motion drops the effects but keeps the state changes."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Craft is a set of seven design skills for AI agents that work with paper, Figma, or plain HTML. Ask for a screen, like a pricing page, and the agent writes a short design brief, lists every state that screen can be in, builds it from your design system components, and reviews it before showing you. One skill draws the empty, loading, and error states most designs forget. Count-In is"
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "a music practice app that detects a song's tempo and first down beat, then adds a drum count-in before it. You can correct the timing on a waveform and choose a count-in pattern or import one from MIDI. It also separates instruments into adjustable parts for backing tracks, fills quiet passages with hi-hat, and slows playback while preserving pitch."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Code Hygiene is a small local model that flags readability problems in source code, including deep nesting, swallowed errors, and duplicated blocks. Its weights are compiled deterministically from code without training data or gradient descent and it runs through NumPy or browser workers. You can use it from a command line, Python, or an agent skill."
+      ]
+    }
+  ]
+}
