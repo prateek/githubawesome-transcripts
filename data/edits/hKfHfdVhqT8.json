@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "1eb40d137a96c6eff8409e603b450ee73d1de79c61e61a1d187340f7ec40f244",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-11-29T07:53:37+00:00",
+  "usage": {
+    "prompt_tokens": 4991,
+    "completion_tokens": 8555,
+    "total_tokens": 13546,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5252,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "This is GitHub trending today number 50. Jev keeps showing up in the feed, so today's lineup leans heavily into it. From local decision models to tools that review code and control devices. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Fast Jev compaction fixes the thing that's annoying about normal context compaction. It summarizes, and summaries lose the exact file path or error message you needed two turns later. This one never rewrites anything. It scores every tool call and result with Jev and only deletes the ones scored as no longer needed, keeping your actual text untouched."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Compositor is an open-source Mac image editor built around compositing with Photoshop-style shortcuts. You can combine layers with masks and blend modes, then adjust color through editable adjustment layers. Resizing a layer preserves its original resolution, so shrinking it doesn't throw away detail. Content-aware fill and a clone stamp handle cleanup."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "SemIf does the same trick as TypeSafe's Jev, reading probabilities off option tokens directly, except it runs on open models you can actually download instead of a service with a weight list. Ask a model to pick between 21 options the normal way: generate JSON and parse it. On their benchmark, that took 5.3 seconds on an RTX 3090; reading the typed logits directly did it in about 1 second, five times faster. Jev trader is a market maker built to"
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Jev trader fits an entire decision inside one monad block. Most bots blow their block window doing gas estimation and synchronous sends on every order. So by the time it posts, the price already moved. This one hardcodes gas limits and static fees and cuts everything else off the path. Decision to order runs in about 100 milliseconds. 80% of that just inference."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Jev Ultrafast clicks through a web page without generating a single coordinate or selector. Most browser agents screenshot the page, feed it to a vision model, and wait while it writes out where to click step after step. This one reads the DOM directly, builds an index table of clickable elements, and makes two decisions, action and target, in one network round trip."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Jev Search uses AI to choose where to search and rank what comes back without writing a generated answer. Describe what you need and Jev selects search terms, sources, and a time range with filters you can override. Results arrive as links and snippets with visible relevance scores while duplicate URLs get merged. Self-hosting still requires TypeSafe and Search One API keys and each search can trigger multiple billable calls."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Tax Classifier identifies tax forms page by page, returning labels and confidence scores instead of generated explanations. It extracts PDF text and sends it to TypeSafe's Jev model using form descriptions derived from IRS documents. Your pipeline can route low confidence results for review. It identifies federal forms in English, but scanned pages need OCR first. Without a text layer, they're treated as blank."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Kev is a local open-source stand-in for TypeSafe's Jev that runs entirely on your laptop. Built on Qwen 2.5B, it reads a document once and answers multiple questions in parallel, returning probabilities instead of generating text. Each question can see the document but not the other questions. Its local server works with TypeSafe's SDK, so you can reuse that interface."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "NanoJev is a nano replica of Jev, 600 million parameters that scores every possible move in one forward pass instead of generating a token at a time. You supply states, questions, and candidate answers, then batch decisions into one forward pass. The repository includes the training pipeline and browser replays of maze and snake tests."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "ABot Recon builds a 3D reconstruction from video while keeping just 12 frames of local context. It estimates geometry and camera movement frame by frame, then combines those estimates into a global point cloud and trajectory. That keeps the model's working memory from growing with video length. Optional loop closure can refine the trajectory when you revisit a location."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "TypeSafe Computer Use skips screenshotting a frontier model for every single click. Most computer use agents send a screenshot to something like Opus every step, wait five plus seconds, and burn real money doing it. This one reads the screen deterministically: OCR plus the accessibility tree plus date parsing and only calls a writing model when it actually needs to type something. PG Jev adds plain language conditions to SQL so you can filter"
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "PG Jev adds plain language conditions to SQL so you can filter support tickets by frustration or classify them by department without creating embeddings. It sends row data to TypeSafe's Jev API in batches and caches answers within the session, letting you change thresholds without repeating those calls. It needs superuser access and PostgreSQL's untrusted Python extension, which rules out many managed database hosts."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "ESP Screens turns a cheap ESP32 touchscreen into a real smart home control panel without writing a line of YAML. The alternative is either an expensive wall tablet or hand-coding ESPHome for a weekend just to get your lights on a screen. This one's drag-and-drop straight from Home Assistant. Up to 48 tiles across eight pages: lights, climate, blinds, media, even history graphs."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Aside Code Mode lets an agent search files, filter results, and batch browser work inside one JavaScript call. Instead of filling the conversation with entire files or pages, it can return just matching paths or extracted fields. Local search uses ripgrep while browser batches run through a site's native API. The gain comes from fewer tool round trips and smaller outputs, not a faster search engine than ripgrep itself."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Jev Review is honest about what an AI code reviewer actually is: a prompt worth investigating, not proof of a bug. Most AI review tools hand you a confident paragraph and let you sort out later whether it's real. This one uses bounded judgment calls with explicit thresholds instead of a black-box explanation, checking correctness, security, reliability, compatibility."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Laya turns text or JSON into decisions without generating an answer sentence. You define questions with choices, yes or no outcomes, or ordered scores. And its encoder models return probabilities for routing tickets or checking content. A built-in router selects English, multilingual, or task-focused checkpoints and loads them when needed."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "HFTEngine lets you replay market-making backtests frame by frame against recorded Binance futures data. Its Rust runner uses HFT backtest while the dashboard shows the order book, estimated queue positions, latency, and simulated fills. You can inspect why orders were filled or rejected instead of staring at a final score. It never places real orders and the simulation excludes market impact and partial fills."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Herder Projects gives you one coordinator conversation for work spread across multiple coding agents. After you approve its proposed tasks, each worker gets a separate work tree and branch with shared instructions and project memory. The sidebar separates finished work from threads waiting for your input so you don't have to check every conversation."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Foreman watches a coding agent while it works using Jev to assess progress, test coverage, and whether human input is needed. A separate Python policy decides when to steer the active Codex session, stop a stuck worker, or launch verification. The worker keeps running during those assessments. It's upfront about being an experiment, though. Jev's accuracy for this job is unproven and still needs calibration."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Flyon is a wallet tracker that actually publishes how wrong it is. Most of these trackers rank the top trader as whoever got a lucky airdrop or bridge tokens dumped into their wallet. And none of them let you check a real hit rate. Flyon writes every call to a hashchain ledger before the result exists, then settles it later against the first price once the window closes."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "TypeSafe Mario lets Jev choose controller inputs from structured game data. Rather than screenshots, the program reads emulator memory and turns movement, terrain, and nearby enemies into JSON with timing calculations handled in code. A live dashboard shows action probabilities and response latency, while logs preserve each decision for analysis."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Procedural Film makes a 30-second vertical video with zero stock footage, zero AI-generated clips. Every pixel is just JavaScript drawing on a canvas and every sound comes out of the Web Audio API. You hand it a topic and an agent writes the shots, critiques its own work across multiple review passes, and renders the whole thing to an interactive HTML file plus an MP4."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Titania runs Qwen 30.6B through its own compiler, instruction set, and simulated GPU, so you can follow how model operations become individual instructions. A live panel shows the executing kernel and disassembly while it generates text. The physical GPU is still planned, including FPGA and eventual silicon stages. One practical warning: its chat interface includes a bash tool that runs commands without asking for confirmation."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "OpenJev SGLang serves a Jev-compatible API using Qwen with no requests sent to TypeSafe. It scores answer options from first token probabilities instead of generating explanations, and reuses cached context across parallel questions. That gives you yes/no decisions, choices, and ordered scores through one interface. The included deployment uses a B200 GPU on Modal; lead lets you test"
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Lead runs Tin-compatible text search queries in Postgres without running the production Tin engine. It supports query parsing, scoring, and highlighting so application SQL can run in development and CI. The unusual part is its index: it stores no search data and sends every table page back to Postgres for checking. That favors correctness over speed, making Lead a testing substitute, not a production search engine."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Expo GPT Live is a voice app template that lets you interrupt AI replies and keep conversations running in the background on iPhone. It combines GPT Live 1 with web search, a weather tool, and animated personas while keeping your OpenAI key on the server. You'll need a native build rather than Expo Go. Before making the backend public, replace its shared development token with proper user authentication."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Jev Review gives coding agents separate quality scores instead of a written code review. Your agent submits a focus diff through MCP, gets feedback on dimensions like correctness and complexity, then compares scores after changes. Jev doesn't explain what caused a weak score. The coding agent still has to investigate and fix it. The plugin runs locally, but submitted code goes to TypeSafe's API for evaluation."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Anthropic's Uplifting Biomolecular Modeling packages inference optimizations around pinned research tools without changing their usual calling interface. Its modes distinguish output-preserving optimizations from those allowing small numerical differences or prioritizing lower GPU memory use. Each kit reports which optimizations activate and refuses unsupported configurations rather than silently falling back."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Mobile Jev turns a written goal into Android actions through Mobile Run without an ADB connection. Jev chooses an operation and target in one request while code checks that the target is still valid before acting. A live studio shows the phone action history and latency. Text entry copies exact wording from your goal rather than generating it. And a model saying done still needs verification against the phone's actual state. Bashka checks shell installers"
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Bashka checks shell installers before you run them, flagging patterns like credential theft, destructive commands, and unverified downloads. It can follow scripts that fetch other scripts and records installed binaries so you can review, update, or remove them later. The useful distinction is inspection, not isolation. Static checks can misbehave, and a server can change what it serves between review and execution."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Splash runs language models locally on Apple silicon using kernels and draft models tailored to each supported model. The draft proposes blocks of tokens that the main model checks in parallel while startup calculates a memory budget for your Mac. It exposes OpenAI and Anthropic compatible APIs for existing clients. The trade-off is flexibility: ordinary MLX or Transformers checkpoints won't load."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Simple Jev is for when you don't need a model to write an essay just to pick an answer. It reads the logits directly instead of generating text, so choice, score, and truth judgments come back as JSON. No parsing required. It caches the shared prefix across questions. The maintainers say four questions on one document dropped from 4200 tokens to 1,200."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Local Jev lets apps using TypeSafe's decision interface talk to a local language model through a standard chat endpoint. It translates questions into classification prompts, validates the return JSON, and calculates choices and scores in code. The important difference: these probabilities are numbers the model writes, not values read directly from its internal logits."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Abide turns your project instructions into checks that run after coding agent edits. And at the end of each turn, it sends rules and changed code to Jev, then asks the agent to repair likely violations, including judgment calls a linter might miss. Each verdict points back to the original instruction. It's feedback, not a hard gate. Without a key or network connection, edits go through unchecked."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Perch checks code against plain English rules using Jev, so you can express requirements like keeping environment variable reads out of individual methods. You scope rules to files, choose what gets checked, and set thresholds in YAML. Scans produce ranked findings with line numbers and confidence scores, and you can recheck an issue after a fix."
+      ]
+    }
+  ]
+}
