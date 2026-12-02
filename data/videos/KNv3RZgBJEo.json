@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "id": "KNv3RZgBJEo",
+  "title": "GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui",
+  "url": "https://www.youtube.com/watch?v=KNv3RZgBJEo",
+  "channel_id": "UC9Rrud-8CaHokDtK9FszvRg",
+  "published": "2026-12-01",
+  "duration": 877,
+  "word_count": 2375,
+  "provenance": {
+    "language": "und",
+    "caption_kind": "unknown",
+    "fetched_at": "2026-12-02T03:04:02+00:00",
+    "metadata_sha256": "7fb9cfa99cda687d7f8f729f88e76ee7c3a34bd0ba00d823ce925f25720af46e",
+    "captions_sha256": "84c320814610495d73a3d0e243c7415115cd63ef94185f78f954e570a693ed3e",
+    "cleanup_version": "2"
+  },
+  "sections": [
+    {
+      "start": 0,
+      "title": "Introduction",
+      "repositories": [],
+      "id": "s001",
+      "end": 11,
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub trending weekly number 62. 35 trending open source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "start": 11,
+      "title": "unprompted",
+      "repositories": [
+        "https://github.com/mocasus/unprompted"
+      ],
+      "id": "s002",
+      "end": 35,
+      "paragraphs": [
+        "Unprompted is an anti-slop web design skill for AI coding agents with a llinter to back it up. It gives agents 40 craft rules for UI, copy, accessibility, mobile, and charts, plus six built-in design archetypes or tokens pulled from a reference page. A 22 rule slopliner, a WUKAG contrast checker, and a pre-commit hook catch neon gradients, glow orbs, and fake stats."
+      ]
+    },
+    {
+      "start": 35,
+      "title": "opencode-rune",
+      "repositories": [
+        "https://github.com/anomalyco/opencode-rune"
+      ],
+      "id": "s003",
+      "end": 58,
+      "paragraphs": [
+        "Open code Rune is a Rust rewrite of the Open Code desktop app for working with an AI coding agent. You can review its edits side by side and run tests in a ghost powered terminal in the same session. Rune draws text directly from font outlines on the GPU, so code stays sharp as you zoom. The desktop app only downloads Chromium when you open its browser pane."
+      ]
+    },
+    {
+      "start": 58,
+      "title": "yoji",
+      "repositories": [
+        "https://github.com/firecrawl/yoji"
+      ],
+      "id": "s004",
+      "end": 81,
+      "paragraphs": [
+        "Yoji is a desktop planner from Firecrawl that puts Slack messages and ASA updates in one inbox. Turn a teammate's request into a task, then drag it into a work session alongside your Google calendar events. The menu bar shows how much time you have left. When an AI agent needs a decision, you can open its chat and approve a pull request right there."
+      ]
+    },
+    {
+      "start": 81,
+      "title": "Arke",
+      "repositories": [
+        "https://github.com/Koimsurai/Arke"
+      ],
+      "id": "s005",
+      "end": 104,
+      "paragraphs": [
+        "ARY is a Windows file explorer built in Rust that keeps you browsing while a slow network folder loads. It handles file listings and thumbnails in the background, so you can switch tabs or scroll through another folder while you wait. Split a tab to compare two folders side by side, then drag files onto another tab to copy or move them there."
+      ]
+    },
+    {
+      "start": 104,
+      "title": "clara",
+      "repositories": [
+        "https://github.com/sherwinvishesh/clara"
+      ],
+      "id": "s006",
+      "end": 127,
+      "paragraphs": [
+        "Clara gives your team and its coding agents a shared project board made of markdown files in your repo. You can create a ticket in the browser and an agent can claim it through MCP and work on it in its own git work tree. When the agent submits the change for human review, Clara saves what it changed and which checks passed so the next agent can pick up the context."
+      ]
+    },
+    {
+      "start": 127,
+      "title": "img-auto-parallax",
+      "repositories": [
+        "https://github.com/antfu/img-auto-parallax"
+      ],
+      "id": "s007",
+      "end": 151,
+      "paragraphs": [
+        "Auto parallax is a drop-in image tag from Anthony Fu that gives any photo parallax as you hover over it or tilt your phone. It estimates depth right on the devices GPU using WebGPU with a bundled Apache licensed depth model. Without WebGPU, it falls back to a plain image. You add it with one npm package and one import, and it's powered by Versel's VGPU."
+      ]
+    },
+    {
+      "start": 151,
+      "title": "rustyfiles",
+      "repositories": [
+        "https://github.com/gelenmedya/rustyfiles"
+      ],
+      "id": "s008",
+      "end": 175,
+      "paragraphs": [
+        "Rusty files is a file explorer and finder alternative written in Rust with a GPU accelerated interface on GPUi. Listing, thumbnails, and copies run on background threads, so the window never waits on the disk. A name index of local drives answers searches and on NTFS it reads the change journal without admin rights. You also get tabs, dual panes, and archives that open as folders."
+      ]
+    },
+    {
+      "start": 175,
+      "title": "cpui",
+      "repositories": [
+        "https://github.com/DEEIX-AI/cpui"
+      ],
+      "id": "s009",
+      "end": 202,
+      "paragraphs": [
+        "CPUi is a native UI framework for Rust desktop apps that renders everything on the CPU with no GPU required. It uses an immediate mode API, so a single line checking whether a button was clicked is the whole handler and styling chains like Tailwind. It ships more than 40 widgets from tables and virtual lists to date and color pickers. The team says an idle window uses about 27 megabytes."
+      ]
+    },
+    {
+      "start": 202,
+      "title": "truss",
+      "repositories": [
+        "https://github.com/finiteloop/truss"
+      ],
+      "id": "s010",
+      "end": 228,
+      "paragraphs": [
+        "Truss is a prototype programming language from Brett Taylor built for agentwritten software that prioritizes formal verification over human authoring convenience. Every package starts with a contract specifying return values, memory access, and state changes. Each provider ships a proof file beside its implementation so downstream builds verify that evidence without redoing the proof. GLSL studies is a library of 454 procedural graphic studies in GLSL ES3.0"
+      ]
+    },
+    {
+      "start": 228,
+      "title": "glsl-studies",
+      "repositories": [
+        "https://github.com/gokayfem/glsl-studies"
+      ],
+      "id": "s011",
+      "end": 257,
+      "paragraphs": [
+        "for WebGL 2. Woven cloth, animal fur, glacial terrain, and atmospheric optics are all generated purely from math without external textures or meshes. Each study pairs its shader source with a rendered preview. You get standalone fragment shaders driven by resolution and time uniforms alongside modular sculpt and material functions built on a shared common file."
+      ]
+    },
+    {
+      "start": 257,
+      "title": "rustorizer",
+      "repositories": [
+        "https://github.com/dqev/rustorizer"
+      ],
+      "id": "s012",
+      "end": 280,
+      "paragraphs": [
+        "Rusterizer turns a PNG logo or a scan sketch into an editable SVG. It traces the pixels into shapes you can resize and recolor. Where two colors meet, both shapes share the same edge, which helps prevent hairline gaps when you scale up the image. You can convert a file in the browser or run the command line tool with a preset for line art, photos or gradients."
+      ]
+    },
+    {
+      "start": 280,
+      "title": "fast-decomp",
+      "repositories": [
+        "https://github.com/DimitriFourny/fast-decomp"
+      ],
+      "id": "s013",
+      "end": 309,
+      "paragraphs": [
+        "Fast demp is a rust static decompiler that turns x86 64p and elf executables into cike pseudo code. It recovers C++ classes from RTI and vtables and flags heristic guesses right in the output. The author clocks it at 23 seconds on six cores for all 137,813 functions of the goat editor. Analysts and coding agents can query it over JSON or MCP and save custom types and function names beside the binary. Readyw"
+      ]
+    },
+    {
+      "start": 309,
+      "title": "rediwm",
+      "repositories": [
+        "https://github.com/oxydizer/rediwm"
+      ],
+      "id": "s014",
+      "end": 332,
+      "paragraphs": [
+        "is a Wayland compositor for Linux written in Zigg and built on WL roots. It draws its own shell in a single process including the taskbar, start menu, settings, notifications, and lock and login screens. Windows Live on a canvas. You can pan and zoom and a JSON IPC tool let scripts control it. The author benchmarks it against LabWC to keep it just as lean."
+      ]
+    },
+    {
+      "start": 332,
+      "title": "unlab",
+      "repositories": [
+        "https://github.com/gregbell/unlab"
+      ],
+      "id": "s015",
+      "end": 357,
+      "paragraphs": [
+        "Unlab lets you boot two Alpine Linux machines in a browser tab and connect them through a virtual Ethernet switch. The machines run real Linux kernels in web assembly. Ping one from the other and the switch's packet capture shows the request going out and the reply coming back. Pull the virtual cable and the next ping times out. Reconnect it, ping again, and the reply reappears."
+      ]
+    },
+    {
+      "start": 357,
+      "title": "x-minimal",
+      "repositories": [
+        "https://github.com/os6/x-minimal"
+      ],
+      "id": "s016",
+      "end": 382,
+      "paragraphs": [
+        "XM minimal is a Chrome extension that turns your X timeline into a single column with plain text labels for actions like reply and repost. You can set engagement counts to appear only on hover. Open a thread and the author's replies are marked while emoji only responses fold into one expandable line. Back in your following feed, a marker shows where you stopped reading."
+      ]
+    },
+    {
+      "start": 382,
+      "title": "peat",
+      "repositories": [
+        "https://github.com/Zabaca/peat"
+      ],
+      "id": "s017",
+      "end": 407,
+      "paragraphs": [
+        "Pete is a fork of Neon that brings serverless Postgress to your own Kubernetes cluster. Its operator manages each database as a Kubernetes object. Say a migration goes wrong, you can branch the database from just before the change and inspect the old state. The branch shares existing data and stores only its own changes. When it sits idle, its compute goes to sleep until the next connection wakes it. Splat to Model is a starter kit for turning a video walkthrough of a room into an editable"
+      ]
+    },
+    {
+      "start": 407,
+      "title": "splat-to-model",
+      "repositories": [
+        "https://github.com/hinderling/splat-to-model"
+      ],
+      "id": "s018",
+      "end": 433,
+      "paragraphs": [
+        "Blender scene. You film overlapping views and revisit a few spots to correct camera drift. That gives you a 3D Gaussian splat that agents use as a reference, rebuilding the room one section at a time. Once the furniture is separate geometry, you can move a desk and check whether the door still opens."
+      ]
+    },
+    {
+      "start": 433,
+      "title": "golden-line",
+      "repositories": [
+        "https://github.com/StarKnightt/golden-line"
+      ],
+      "id": "s019",
+      "end": 458,
+      "paragraphs": [
+        "The Golden Line is an endless steam train ride that runs in your browser on 3JS and web GPU. Code generates the countryside and even the sound of the engine. Take a window seat and watch the train lights come on at dusk or press D to let the cameras follow the route. As the train approaches a stone vioideuct, the camera scouts 36 viewpoints for a clear shot across the valley. OS1 is a voice first desktop assistant inspired by the film Her. You can keep talking"
+      ]
+    },
+    {
+      "start": 458,
+      "title": "os1-her",
+      "repositories": [
+        "https://github.com/nickvasilescu/os1-her"
+      ],
+      "id": "s020",
+      "end": 482,
+      "paragraphs": [
+        "while a background agent handles longer tasks on its own cloud computer. In the inbox, say open number one and OS1 matches your words directly to the onscreen control. You can watch the agent work live and if it's controlling your Mac, say let me drive to take back control."
+      ]
+    },
+    {
+      "start": 482,
+      "title": "orbit",
+      "repositories": [
+        "https://github.com/emilnator/orbit"
+      ],
+      "id": "s021",
+      "end": 506,
+      "paragraphs": [
+        "Orbit is a Mac OS web browser with a Rust shell built on GPUi Zed's UI framework that embeds Chromium through CF. Its window has a sidebar of spaces with pinned and open tabs plus a command bar. Calls pop out into a floating window. Video floats when you leave its tab and links you copy lose their tracking parameters. It also runs manifest v3 Chrome extensions."
+      ]
+    },
+    {
+      "start": 506,
+      "title": "ratchet",
+      "repositories": [
+        "https://github.com/itsthecsguy/ratchet"
+      ],
+      "id": "s022",
+      "end": 528,
+      "paragraphs": [
+        "Ratchet is a Rustliner and enforcer for agent guidance files like clawude.md, agents.mmd, and skill.mmd. It turns pros rules such as always use pnpm into deterministic checks and flags stale paths, broken links, and contradictions between files. Enforcement runs through each agent's native hooks. So, a command that breaks a rule gets denied with a fix."
+      ]
+    },
+    {
+      "start": 528,
+      "title": "outtrue",
+      "repositories": [
+        "https://github.com/jakubkrehel/outtrue"
+      ],
+      "id": "s023",
+      "end": 553,
+      "paragraphs": [
+        "Outrew gives excellent rules for checking React and Tailwind code against your design system. Say a coding agent puts a hard-coded 16 pixel top margin on a shared button and rounds it into a pill. Outrew suggests MT4 for the spacing and points the agent to a button variant for the shape. On an existing project, you can record current violations so only new ones fail the check. Capar is a menu bar manager for Mac OS 27 written in Swift. It hides"
+      ]
+    },
+    {
+      "start": 553,
+      "title": "CapyBar",
+      "repositories": [
+        "https://github.com/stepn1k/CapyBar"
+      ],
+      "id": "s024",
+      "end": 578,
+      "paragraphs": [
+        "menu bar icons from the apps you pick, including ones stuck behind the notch, and keeps them one click away in a panel under a Capiara icon. A keyboard shortcut opens the panel with search, and the Capiara shows a shield when a VPN is on. It asks only for accessibility permission with no analytics or accounts."
+      ]
+    },
+    {
+      "start": 578,
+      "title": "Athar",
+      "repositories": [
+        "https://github.com/Athar-HQ/Athar"
+      ],
+      "id": "s025",
+      "end": 604,
+      "paragraphs": [
+        "Aar lets security teams write one YAML rule to recognize a network service and reuse it across different scanners and search engines. A rule can look for clues in a page title, an HTTP header, or a TLS certificate. In the project's example, one test checks that the rule recognizes a rebranded security console. A second checks that a vendor page with similar wording stays out of the results."
+      ]
+    },
+    {
+      "start": 604,
+      "title": "nonhuman",
+      "repositories": [
+        "https://github.com/nagisanzenin/nonhuman"
+      ],
+      "id": "s026",
+      "end": 632,
+      "paragraphs": [
+        "Nonhuman is a 700 token skill that puts any coding agent into an agent first mode. It cuts narration, recaps, extra comments, and wasted tool round trips by batching calls and reading each file once. What it never cuts is validation, O escaping, and bounds checks. On 16 real repository tasks, the author measured build cost at about 80% of running with no skill, and every task was still resolved."
+      ]
+    },
+    {
+      "start": 632,
+      "title": "vnlogos",
+      "repositories": [
+        "https://github.com/RinNguyens/vnlogos"
+      ],
+      "id": "s027",
+      "end": 657,
+      "paragraphs": [
+        "Vienn Logos helps developers turn Vietnamese card statement entries into recognizable merchant names and logos. give its matcher poss and it picks out GS25 so a budgeting app can show the store's logo beside the charge. It handles differences in accents and capitalization too. One command adds the logos you choose directly to your project as React view or spelt components."
+      ]
+    },
+    {
+      "start": 657,
+      "title": "eBPFTrace",
+      "repositories": [
+        "https://github.com/rainyZhou2/eBPFTrace"
+      ],
+      "id": "s028",
+      "end": 680,
+      "paragraphs": [
+        "Ebpf trace is a Linux profiler that shows where a program spends time waiting. When a thread blocks, it records how long it waited and traces the chain of threads that woke it up. It also tracks time the host spends blocked in CUDA or NCCL calls. By tying each weight to the active open telemetry span, you can see which part of a slow request took the hit. Zeta Zero trains humanoid robots to anticipate how a"
+      ]
+    },
+    {
+      "start": 680,
+      "title": "Zeta0",
+      "repositories": [
+        "https://github.com/chenyizhi123/Zeta0"
+      ],
+      "id": "s029",
+      "end": 704,
+      "paragraphs": [
+        "scene will change as they move. On the Unitry G1, the model predicts what its cameras will see and where its 29 body joints will be up to 0.6 seconds ahead. One demo shows the robot clearing trash from a table. You can follow the task from across the room and from cameras on the robot's head and wrists."
+      ]
+    },
+    {
+      "start": 704,
+      "title": "VideoRSI-code",
+      "repositories": [
+        "https://github.com/Steller-Chen/VideoRSI-code"
+      ],
+      "id": "s030",
+      "end": 730,
+      "paragraphs": [
+        "Video RSI turns a text prompt into a video by first writing the shot as a 3JS scene. It runs the code and tracks how the objects and camera move. In one demo, the baseline model sends a bicycle wheel through a bridge deck. Video RSI keeps the wheel on the surface. The director learns from scenes that pass these checks, and a video model uses a rough render to produce the final shot."
+      ]
+    },
+    {
+      "start": 730,
+      "title": "pods",
+      "repositories": [
+        "https://github.com/superultrainc/pods"
+      ],
+      "id": "s031",
+      "end": 754,
+      "paragraphs": [
+        "Super Whisper Pods lets you use the AirPods microphone on Linux while your music stays in highquality stereo. It reads the mic through the AirPod's own protocol and makes it available to recording apps through pipewire. From the desktop panel, you can check the charge on each bud in the case, switch listening modes, and set your music to pause when you take one bud out. Zar is a Rust archiver that keeps a history of changes inside the archive itself. In the project's demo, it packs"
+      ]
+    },
+    {
+      "start": 754,
+      "title": "zar-rs",
+      "repositories": [
+        "https://github.com/brmmm3/zar-rs"
+      ],
+      "id": "s032",
+      "end": 778,
+      "paragraphs": [
+        "the Linux kernel source tree, then saves an edited make file as a second commit. You can browse both versions, pull just the original make file from the first commit, and verify it bite forbite. On Linux, you can also mount the archive as a readonly file system. Mergin is a desktop git client built in Rust with"
+      ]
+    },
+    {
+      "start": 778,
+      "title": "mergeon",
+      "repositories": [
+        "https://github.com/Spilveru/mergeon"
+      ],
+      "id": "s033",
+      "end": 802,
+      "paragraphs": [
+        "GPUi. Its live canvas puts your branch history, linked work trees, and uncommitted changes on one map. Click a changed file to see its diff side side by side or click a commit to inspect an earlier change. With remote watch, you can follow commits and edits on a Linux machine over tail scale through a readonly connection."
+      ]
+    },
+    {
+      "start": 802,
+      "title": "token-tv",
+      "repositories": [
+        "https://github.com/click6067-ship-it/token-tv"
+      ],
+      "id": "s034",
+      "end": 825,
+      "paragraphs": [
+        "Token TV turns a Geek Magic Small TV desk clock into a pixel pet that reacts to Claude code and codecs. It connects over Wi-Fi, works with the clock's stock firmware, and shows your usage limits. When Claude needs permission, the pet raises a hand. Delete a file and a little ghost floats by. In arcade mode, codeex appears as a cloud raining code onto a garden. Infino is a rust search library that stores documents and their search indexes together in ordinary"
+      ]
+    },
+    {
+      "start": 825,
+      "title": "infino",
+      "repositories": [
+        "https://github.com/infino-ai/infino"
+      ],
+      "id": "s035",
+      "end": 849,
+      "paragraphs": [
+        "parquet files. Search for disk full with a query embedding. And infino combines keyword matches with documents that describe the same problem in different words. You can keep those files on disk or in S3, then open them directly in duct DB to query the same data with SQL."
+      ]
+    },
+    {
+      "start": 849,
+      "title": "fewer",
+      "repositories": [
+        "https://github.com/hazemdawahi/fewer"
+      ],
+      "id": "s036",
+      "end": 877,
+      "paragraphs": [
+        "Fewer cuts token use in Claude code by shortening long tool outputs and keeping the full text in searchable memory. If you clear the chat after debugging a failing test, Claude can still look up the original error in the next session. On nine benchmark tasks, the project reports that Opus 5.5 used 86% fewer tokens with fewer and answered every task correctly both ways."
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Welcome back to GitHub Awesome. This is GitHub trending weekly number 62. 35 trending open source projects on GitHub right now. Let's go."
+    },
+    {
+      "start": 11.0,
+      "end": 11.0,
+      "text": "Unprompted is an anti-slop web design skill for AI coding agents with a llinter to back it up. It gives agents 40 craft rules for UI, copy,"
+    },
+    {
+      "start": 20.0,
+      "end": 20.0,
+      "text": "accessibility, mobile, and charts, plus six built-in design archetypes or tokens pulled from a reference page. A 22 rule"
+    },
+    {
+      "start": 27.0,
+      "end": 27.0,
+      "text": "slopliner, a WUKAG contrast checker, and a pre-commit hook catch neon gradients, glow orbs, and fake stats."
+    },
+    {
+      "start": 35.0,
+      "end": 35.0,
+      "text": "Open code Rune is a Rust rewrite of the Open Code desktop app for working with an AI coding agent. You can review its"
+    },
+    {
+      "start": 42.0,
+      "end": 42.0,
+      "text": "edits side by side and run tests in a ghost powered terminal in the same session. Rune draws text directly from"
+    },
+    {
+      "start": 49.0,
+      "end": 49.0,
+      "text": "font outlines on the GPU, so code stays sharp as you zoom. The desktop app only downloads Chromium when you open its browser pane."
+    },
+    {
+      "start": 58.0,
+      "end": 58.0,
+      "text": "Yoji is a desktop planner from Firecrawl that puts Slack messages and ASA updates in one inbox. Turn a teammate's request"
+    },
+    {
+      "start": 67.0,
+      "end": 67.0,
+      "text": "into a task, then drag it into a work session alongside your Google calendar events. The menu bar shows how much time"
+    },
+    {
+      "start": 74.0,
+      "end": 74.0,
+      "text": "you have left. When an AI agent needs a decision, you can open its chat and approve a pull request right there."
+    },
+    {
+      "start": 81.0,
+      "end": 81.0,
+      "text": "ARY is a Windows file explorer built in Rust that keeps you browsing while a slow network folder loads. It handles"
+    },
+    {
+      "start": 89.0,
+      "end": 89.0,
+      "text": "file listings and thumbnails in the background, so you can switch tabs or scroll through another folder while you wait. Split a tab to compare two folders"
+    },
+    {
+      "start": 98.0,
+      "end": 98.0,
+      "text": "side by side, then drag files onto another tab to copy or move them there."
+    },
+    {
+      "start": 104.0,
+      "end": 104.0,
+      "text": "Clara gives your team and its coding agents a shared project board made of markdown files in your repo. You can create a ticket in the browser and an"
+    },
+    {
+      "start": 112.0,
+      "end": 112.0,
+      "text": "agent can claim it through MCP and work on it in its own git work tree."
+    },
+    {
+      "start": 118.0,
+      "end": 118.0,
+      "text": "When the agent submits the change for human review, Clara saves what it changed and which checks passed so the next agent can pick up the context."
+    },
+    {
+      "start": 128.0,
+      "end": 128.0,
+      "text": "Auto parallax is a drop-in image tag from Anthony Fu that gives any photo parallax as you hover over it or tilt your phone. It estimates depth right on"
+    },
+    {
+      "start": 136.0,
+      "end": 136.0,
+      "text": "the devices GPU using WebGPU with a bundled Apache licensed depth model."
+    },
+    {
+      "start": 142.0,
+      "end": 142.0,
+      "text": "Without WebGPU, it falls back to a plain image. You add it with one npm package and one import, and it's powered by Versel's VGPU."
+    },
+    {
+      "start": 151.0,
+      "end": 151.0,
+      "text": "Rusty files is a file explorer and finder alternative written in Rust with a GPU accelerated interface on GPUi."
+    },
+    {
+      "start": 158.0,
+      "end": 158.0,
+      "text": "Listing, thumbnails, and copies run on background threads, so the window never waits on the disk. A name index of local"
+    },
+    {
+      "start": 165.0,
+      "end": 165.0,
+      "text": "drives answers searches and on NTFS it reads the change journal without admin rights. You also get tabs, dual panes, and archives that open as folders."
+    },
+    {
+      "start": 176.0,
+      "end": 176.0,
+      "text": "CPUi is a native UI framework for Rust desktop apps that renders everything on the CPU with no GPU required. It uses an"
+    },
+    {
+      "start": 184.0,
+      "end": 184.0,
+      "text": "immediate mode API, so a single line checking whether a button was clicked is the whole handler and styling chains like Tailwind. It ships more than 40"
+    },
+    {
+      "start": 192.0,
+      "end": 192.0,
+      "text": "widgets from tables and virtual lists to date and color pickers. The team says an idle window uses about 27 megabytes."
+    },
+    {
+      "start": 202.0,
+      "end": 202.0,
+      "text": "Truss is a prototype programming language from Brett Taylor built for agentwritten software that prioritizes formal verification over human authoring"
+    },
+    {
+      "start": 211.0,
+      "end": 211.0,
+      "text": "convenience. Every package starts with a contract specifying return values, memory access, and state changes. Each"
+    },
+    {
+      "start": 218.0,
+      "end": 218.0,
+      "text": "provider ships a proof file beside its implementation so downstream builds verify that evidence without redoing the proof."
+    },
+    {
+      "start": 227.0,
+      "end": 227.0,
+      "text": "GLSL studies is a library of 454 procedural graphic studies in GLSL ES3.0"
+    },
+    {
+      "start": 234.0,
+      "end": 234.0,
+      "text": "for WebGL 2. Woven cloth, animal fur, glacial terrain, and atmospheric optics are all generated purely from math without external textures or meshes."
+    },
+    {
+      "start": 244.0,
+      "end": 244.0,
+      "text": "Each study pairs its shader source with a rendered preview. You get standalone fragment shaders driven by resolution and time uniforms alongside modular"
+    },
+    {
+      "start": 252.0,
+      "end": 252.0,
+      "text": "sculpt and material functions built on a shared common file."
+    },
+    {
+      "start": 257.0,
+      "end": 257.0,
+      "text": "Rusterizer turns a PNG logo or a scan sketch into an editable SVG. It traces the pixels into shapes you can resize"
+    },
+    {
+      "start": 264.0,
+      "end": 264.0,
+      "text": "and recolor. Where two colors meet, both shapes share the same edge, which helps prevent hairline gaps when you scale up"
+    },
+    {
+      "start": 271.0,
+      "end": 271.0,
+      "text": "the image. You can convert a file in the browser or run the command line tool with a preset for line art, photos or gradients."
+    },
+    {
+      "start": 280.0,
+      "end": 280.0,
+      "text": "Fast demp is a rust static decompiler that turns x86 64p and elf executables into cike pseudo code. It recovers C++"
+    },
+    {
+      "start": 288.0,
+      "end": 288.0,
+      "text": "classes from RTI and vtables and flags heristic guesses right in the output."
+    },
+    {
+      "start": 294.0,
+      "end": 294.0,
+      "text": "The author clocks it at 23 seconds on six cores for all 137,813 functions of the goat editor. Analysts"
+    },
+    {
+      "start": 302.0,
+      "end": 302.0,
+      "text": "and coding agents can query it over JSON or MCP and save custom types and function names beside the binary. Readyw"
+    },
+    {
+      "start": 309.0,
+      "end": 309.0,
+      "text": "is a Wayland compositor for Linux written in Zigg and built on WL roots."
+    },
+    {
+      "start": 314.0,
+      "end": 314.0,
+      "text": "It draws its own shell in a single process including the taskbar, start menu, settings, notifications, and lock and login screens. Windows Live on a"
+    },
+    {
+      "start": 323.0,
+      "end": 323.0,
+      "text": "canvas. You can pan and zoom and a JSON IPC tool let scripts control it. The author benchmarks it against LabWC to keep it just as lean."
+    },
+    {
+      "start": 332.0,
+      "end": 332.0,
+      "text": "Unlab lets you boot two Alpine Linux machines in a browser tab and connect them through a virtual Ethernet switch."
+    },
+    {
+      "start": 339.0,
+      "end": 339.0,
+      "text": "The machines run real Linux kernels in web assembly. Ping one from the other and the switch's packet capture shows the request going out and the reply"
+    },
+    {
+      "start": 347.0,
+      "end": 347.0,
+      "text": "coming back. Pull the virtual cable and the next ping times out. Reconnect it, ping again, and the reply reappears."
+    },
+    {
+      "start": 357.0,
+      "end": 357.0,
+      "text": "XM minimal is a Chrome extension that turns your X timeline into a single column with plain text labels for actions like reply and repost. You can"
+    },
+    {
+      "start": 367.0,
+      "end": 367.0,
+      "text": "set engagement counts to appear only on hover. Open a thread and the author's replies are marked while emoji only responses fold into one expandable line."
+    },
+    {
+      "start": 377.0,
+      "end": 377.0,
+      "text": "Back in your following feed, a marker shows where you stopped reading."
+    },
+    {
+      "start": 382.0,
+      "end": 382.0,
+      "text": "Pete is a fork of Neon that brings serverless Postgress to your own Kubernetes cluster. Its operator manages each database as a Kubernetes object."
+    },
+    {
+      "start": 391.0,
+      "end": 391.0,
+      "text": "Say a migration goes wrong, you can branch the database from just before the change and inspect the old state. The"
+    },
+    {
+      "start": 399.0,
+      "end": 399.0,
+      "text": "branch shares existing data and stores only its own changes. When it sits idle, its compute goes to sleep until the next"
+    },
+    {
+      "start": 405.0,
+      "end": 405.0,
+      "text": "connection wakes it. Splat to Model is a starter kit for turning a video walkthrough of a room into an editable"
+    },
+    {
+      "start": 413.0,
+      "end": 413.0,
+      "text": "Blender scene. You film overlapping views and revisit a few spots to correct camera drift. That gives you a 3D"
+    },
+    {
+      "start": 420.0,
+      "end": 420.0,
+      "text": "Gaussian splat that agents use as a reference, rebuilding the room one section at a time. Once the furniture is"
+    },
+    {
+      "start": 428.0,
+      "end": 428.0,
+      "text": "separate geometry, you can move a desk and check whether the door still opens."
+    },
+    {
+      "start": 433.0,
+      "end": 433.0,
+      "text": "The Golden Line is an endless steam train ride that runs in your browser on 3JS and web GPU. Code generates the"
+    },
+    {
+      "start": 441.0,
+      "end": 441.0,
+      "text": "countryside and even the sound of the engine. Take a window seat and watch the train lights come on at dusk or press D"
+    },
+    {
+      "start": 448.0,
+      "end": 448.0,
+      "text": "to let the cameras follow the route. As the train approaches a stone vioideuct, the camera scouts 36 viewpoints for a"
+    },
+    {
+      "start": 455.0,
+      "end": 455.0,
+      "text": "clear shot across the valley. OS1 is a voice first desktop assistant inspired by the film Her. You can keep talking"
+    },
+    {
+      "start": 464.0,
+      "end": 464.0,
+      "text": "while a background agent handles longer tasks on its own cloud computer. In the inbox, say open number one and OS1"
+    },
+    {
+      "start": 472.0,
+      "end": 472.0,
+      "text": "matches your words directly to the onscreen control. You can watch the agent work live and if it's controlling your Mac, say let me drive to take back control."
+    },
+    {
+      "start": 482.0,
+      "end": 482.0,
+      "text": "Orbit is a Mac OS web browser with a Rust shell built on GPUi Zed's UI framework that embeds Chromium through"
+    },
+    {
+      "start": 489.0,
+      "end": 489.0,
+      "text": "CF. Its window has a sidebar of spaces with pinned and open tabs plus a command bar. Calls pop out into a floating"
+    },
+    {
+      "start": 497.0,
+      "end": 497.0,
+      "text": "window. Video floats when you leave its tab and links you copy lose their tracking parameters. It also runs manifest v3 Chrome extensions."
+    },
+    {
+      "start": 506.0,
+      "end": 506.0,
+      "text": "Ratchet is a Rustliner and enforcer for agent guidance files like clawude.md, agents.mmd, and skill.mmd. It turns pros"
+    },
+    {
+      "start": 514.0,
+      "end": 514.0,
+      "text": "rules such as always use pnpm into deterministic checks and flags stale paths, broken links, and contradictions between files. Enforcement runs through"
+    },
+    {
+      "start": 523.0,
+      "end": 523.0,
+      "text": "each agent's native hooks. So, a command that breaks a rule gets denied with a fix."
+    },
+    {
+      "start": 528.0,
+      "end": 528.0,
+      "text": "Outrew gives excellent rules for checking React and Tailwind code against your design system. Say a coding agent puts a hard-coded 16 pixel top margin on"
+    },
+    {
+      "start": 537.0,
+      "end": 537.0,
+      "text": "a shared button and rounds it into a pill. Outrew suggests MT4 for the spacing and points the agent to a button"
+    },
+    {
+      "start": 545.0,
+      "end": 545.0,
+      "text": "variant for the shape. On an existing project, you can record current violations so only new ones fail the"
+    },
+    {
+      "start": 552.0,
+      "end": 552.0,
+      "text": "check. Capar is a menu bar manager for Mac OS 27 written in Swift. It hides"
+    },
+    {
+      "start": 559.0,
+      "end": 559.0,
+      "text": "menu bar icons from the apps you pick, including ones stuck behind the notch, and keeps them one click away in a panel under a Capiara icon. A keyboard"
+    },
+    {
+      "start": 568.0,
+      "end": 568.0,
+      "text": "shortcut opens the panel with search, and the Capiara shows a shield when a VPN is on. It asks only for accessibility permission with no analytics or accounts."
+    },
+    {
+      "start": 578.0,
+      "end": 578.0,
+      "text": "Aar lets security teams write one YAML rule to recognize a network service and reuse it across different scanners and"
+    },
+    {
+      "start": 586.0,
+      "end": 586.0,
+      "text": "search engines. A rule can look for clues in a page title, an HTTP header, or a TLS certificate. In the project's"
+    },
+    {
+      "start": 594.0,
+      "end": 594.0,
+      "text": "example, one test checks that the rule recognizes a rebranded security console."
+    },
+    {
+      "start": 599.0,
+      "end": 599.0,
+      "text": "A second checks that a vendor page with similar wording stays out of the results."
+    },
+    {
+      "start": 604.0,
+      "end": 604.0,
+      "text": "Nonhuman is a 700 token skill that puts any coding agent into an agent first mode. It cuts narration, recaps, extra"
+    },
+    {
+      "start": 612.0,
+      "end": 612.0,
+      "text": "comments, and wasted tool round trips by batching calls and reading each file once. What it never cuts is validation,"
+    },
+    {
+      "start": 620.0,
+      "end": 620.0,
+      "text": "O escaping, and bounds checks. On 16 real repository tasks, the author measured build cost at about 80% of"
+    },
+    {
+      "start": 627.0,
+      "end": 627.0,
+      "text": "running with no skill, and every task was still resolved."
+    },
+    {
+      "start": 632.0,
+      "end": 632.0,
+      "text": "Vienn Logos helps developers turn Vietnamese card statement entries into recognizable merchant names and logos."
+    },
+    {
+      "start": 638.0,
+      "end": 638.0,
+      "text": "give its matcher poss and it picks out GS25 so a budgeting app can show the store's logo beside the"
+    },
+    {
+      "start": 646.0,
+      "end": 646.0,
+      "text": "charge. It handles differences in accents and capitalization too. One command adds the logos you choose directly to your project as React view or spelt components."
+    },
+    {
+      "start": 657.0,
+      "end": 657.0,
+      "text": "Ebpf trace is a Linux profiler that shows where a program spends time waiting. When a thread blocks, it records how long it waited and traces"
+    },
+    {
+      "start": 666.0,
+      "end": 666.0,
+      "text": "the chain of threads that woke it up. It also tracks time the host spends blocked in CUDA or NCCL calls. By tying each"
+    },
+    {
+      "start": 674.0,
+      "end": 674.0,
+      "text": "weight to the active open telemetry span, you can see which part of a slow request took the hit. Zeta Zero trains humanoid robots to anticipate how a"
+    },
+    {
+      "start": 683.0,
+      "end": 683.0,
+      "text": "scene will change as they move. On the Unitry G1, the model predicts what its cameras will see and where its 29 body joints will be up to 0.6 seconds ahead."
+    },
+    {
+      "start": 694.0,
+      "end": 694.0,
+      "text": "One demo shows the robot clearing trash from a table. You can follow the task from across the room and from cameras on the robot's head and wrists."
+    },
+    {
+      "start": 704.0,
+      "end": 704.0,
+      "text": "Video RSI turns a text prompt into a video by first writing the shot as a 3JS scene. It runs the code and tracks how"
+    },
+    {
+      "start": 713.0,
+      "end": 713.0,
+      "text": "the objects and camera move. In one demo, the baseline model sends a bicycle wheel through a bridge deck. Video RSI"
+    },
+    {
+      "start": 721.0,
+      "end": 721.0,
+      "text": "keeps the wheel on the surface. The director learns from scenes that pass these checks, and a video model uses a rough render to produce the final shot."
+    },
+    {
+      "start": 730.0,
+      "end": 730.0,
+      "text": "Super Whisper Pods lets you use the AirPods microphone on Linux while your music stays in highquality stereo. It"
+    },
+    {
+      "start": 737.0,
+      "end": 737.0,
+      "text": "reads the mic through the AirPod's own protocol and makes it available to recording apps through pipewire."
+    },
+    {
+      "start": 744.0,
+      "end": 744.0,
+      "text": "From the desktop panel, you can check the charge on each bud in the case, switch listening modes, and set your music to pause when you take one bud"
+    },
+    {
+      "start": 753.0,
+      "end": 753.0,
+      "text": "out. Zar is a Rust archiver that keeps a history of changes inside the archive itself. In the project's demo, it packs"
+    },
+    {
+      "start": 761.0,
+      "end": 761.0,
+      "text": "the Linux kernel source tree, then saves an edited make file as a second commit."
+    },
+    {
+      "start": 767.0,
+      "end": 767.0,
+      "text": "You can browse both versions, pull just the original make file from the first commit, and verify it bite forbite. On"
+    },
+    {
+      "start": 774.0,
+      "end": 774.0,
+      "text": "Linux, you can also mount the archive as a readonly file system. Mergin is a desktop git client built in Rust with"
+    },
+    {
+      "start": 781.0,
+      "end": 781.0,
+      "text": "GPUi. Its live canvas puts your branch history, linked work trees, and uncommitted changes on one map. Click a"
+    },
+    {
+      "start": 789.0,
+      "end": 789.0,
+      "text": "changed file to see its diff side side by side or click a commit to inspect an earlier change. With remote watch, you can follow commits and edits on a Linux"
+    },
+    {
+      "start": 798.0,
+      "end": 798.0,
+      "text": "machine over tail scale through a readonly connection."
+    },
+    {
+      "start": 802.0,
+      "end": 802.0,
+      "text": "Token TV turns a Geek Magic Small TV desk clock into a pixel pet that reacts to Claude code and codecs. It connects"
+    },
+    {
+      "start": 810.0,
+      "end": 810.0,
+      "text": "over Wi-Fi, works with the clock's stock firmware, and shows your usage limits."
+    },
+    {
+      "start": 814.0,
+      "end": 814.0,
+      "text": "When Claude needs permission, the pet raises a hand. Delete a file and a little ghost floats by. In arcade mode, codeex appears as a cloud raining code"
+    },
+    {
+      "start": 823.0,
+      "end": 823.0,
+      "text": "onto a garden. Infino is a rust search library that stores documents and their search indexes together in ordinary"
+    },
+    {
+      "start": 831.0,
+      "end": 831.0,
+      "text": "parquet files. Search for disk full with a query embedding. And infino combines keyword matches with documents that"
+    },
+    {
+      "start": 838.0,
+      "end": 838.0,
+      "text": "describe the same problem in different words. You can keep those files on disk or in S3, then open them directly in duct DB to query the same data with SQL."
+    },
+    {
+      "start": 849.0,
+      "end": 849.0,
+      "text": "Fewer cuts token use in Claude code by shortening long tool outputs and keeping the full text in searchable memory. If"
+    },
+    {
+      "start": 857.0,
+      "end": 857.0,
+      "text": "you clear the chat after debugging a failing test, Claude can still look up the original error in the next session."
+    },
+    {
+      "start": 863.0,
+      "end": 863.0,
+      "text": "On nine benchmark tasks, the project reports that Opus 5.5 used 86% fewer tokens with fewer and answered every task correctly both ways."
+    }
+  ]
+}
