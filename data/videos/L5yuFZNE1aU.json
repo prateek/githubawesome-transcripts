@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "id": "L5yuFZNE1aU",
+  "title": "GitHub Trending monthly #13（2026.11）",
+  "url": "https://www.youtube.com/watch?v=L5yuFZNE1aU",
+  "channel_id": "UC9Rrud-8CaHokDtK9FszvRg",
+  "published": "2026-12-02",
+  "duration": 890,
+  "word_count": 2433,
+  "provenance": {
+    "language": "und",
+    "caption_kind": "unknown",
+    "fetched_at": "2026-12-03T07:50:23+00:00",
+    "metadata_sha256": "7c0a9d4532786db88c44872cb53e9495aadef9af714000e00d1f5d1959f5fe00",
+    "captions_sha256": "b55dd4b9c28cbb861fbd6485f7d9abf907e6f5cd7a94e37943fdf1ab770be54a",
+    "cleanup_version": "2"
+  },
+  "sections": [
+    {
+      "start": 0,
+      "title": "Introduction",
+      "repositories": [],
+      "id": "s001",
+      "end": 12,
+      "paragraphs": [
+        "November was a busy month on GitHub. Here are the 35 projects developers kept coming back to, including a few you'll remember from earlier episodes. Let's get into it."
+      ]
+    },
+    {
+      "start": 12,
+      "title": "kiri",
+      "repositories": [
+        "https://github.com/libracoder/kiri"
+      ],
+      "id": "s002",
+      "end": 37,
+      "paragraphs": [
+        "Cury is a Rust container runtime that runs Docker images on Mac OS, Windows, and Linux. Switch your Docker CLI to the Cury context, and you can bring up a project with your usual compose commands. The desktop app groups containers by project and shows their ports and local addresses. You get local HTTPS domains, a built-in enro style tunnel, one command Kubernetes, and a native desktop guey."
+      ]
+    },
+    {
+      "start": 37,
+      "title": "rust-anything",
+      "repositories": [
+        "https://github.com/erkamyaman/rust-anything"
+      ],
+      "id": "s003",
+      "end": 60,
+      "paragraphs": [
+        "Rust anything helps you move a slow part of your app to Rust one function at a time. It runs the original code on sample inputs and records what it returns, what it prints, and which errors it throws. Your coding agent writes the Rust version, then Rust anything replays those same inputs. Once every recorded case matches and the checks pass, you can switch that function over. Phone Box turns an old Android phone into a touchscreen control"
+      ]
+    },
+    {
+      "start": 60,
+      "title": "phonebox",
+      "repositories": [
+        "https://github.com/ersinkoc/phonebox"
+      ],
+      "id": "s004",
+      "end": 86,
+      "paragraphs": [
+        "panel for your computer. Pair it over USB or Wi-Fi, then drag widgets into place in your browser. You can put CPU usage and music controls on one page and your coding sessions on another. If clawed code pauses for permission while you're working in a different window, you can approve or deny the request right from your phone. Linger is an"
+      ]
+    },
+    {
+      "start": 86,
+      "title": "linger",
+      "repositories": [
+        "https://github.com/simplexai-labs/linger"
+      ],
+      "id": "s005",
+      "end": 110,
+      "paragraphs": [
+        "open-source personal AI assistant that runs on your computer. It picks a model that fits your hardware, then builds a searchable local wiki from the email, chats, and meetings you connect. Say a client asks for a revised quote. Linger can pull up the price and seat count you discussed last week, draft a follow-up, and wait for your approval before sending it. Exact is an app framework"
+      ]
+    },
+    {
+      "start": 110,
+      "title": "exact",
+      "repositories": [
+        "https://github.com/expo/exact"
+      ],
+      "id": "s006",
+      "end": 135,
+      "paragraphs": [
+        "from Expo. You describe the interface in a language called contract and write the app logic in Typescript or Rust. Its demo storefront shows what that looks like in practice. The same product page uses browser elements on the web, UI kit on iPhone, and AppKit on Mac. A coding agent can tap through all three versions and check what appears on screen using the same test."
+      ]
+    },
+    {
+      "start": 135,
+      "title": "unkernel",
+      "repositories": [
+        "https://github.com/pithings/unkernel"
+      ],
+      "id": "s007",
+      "end": 160,
+      "paragraphs": [
+        "Unkernel runs Linux right in a browser tab. It compiles the kernel to web assembly and emulates the ARM processor for user programs. So Alpine and Debian packages run unchanged. Open the demo, install Python with Alpine's package manager, and write a script. Your files survive a refresh. Switch to Debian and you can even launch the Linux version of Firefox inside your browser."
+      ]
+    },
+    {
+      "start": 160,
+      "title": "fast-anything",
+      "repositories": [
+        "https://github.com/EL4CTEO/fast-anything"
+      ],
+      "id": "s008",
+      "end": 185,
+      "paragraphs": [
+        "Fast Anything finds where your app spends its time and gives your coding agent a single slow function to rewrite in Rust. It records real calls, keeps every fifth one hidden from the agent, and checks that the Rust version gives the same answers before switching it on. In the project's benchmark, a Python app that finds near duplicates went from almost 5 seconds to 42 milliseconds."
+      ]
+    },
+    {
+      "start": 185,
+      "title": "xnulinux",
+      "repositories": [
+        "https://github.com/AFK-surf/xnulinux"
+      ],
+      "id": "s009",
+      "end": 211,
+      "paragraphs": [
+        "X new Linux loads XNU, Apple's open source Mac OS kernel as a module inside 64-bit ARM Linux that lets Mac OS and Linux processes run on the same CPU cores with Linux supplying memory, storage, and networking. The project shows Safari browsing the Linux kernel repository from a Mac OS desktop hosted by Ibuntu. from terminal on that same desktop. You can SSH back into the Linux system underneath it. MR Office is a browserbased workspace and this repo holds the source for its open editors."
+      ]
+    },
+    {
+      "start": 211,
+      "title": "MROffice",
+      "repositories": [
+        "https://github.com/XinaTian/MROffice"
+      ],
+      "id": "s010",
+      "end": 236,
+      "paragraphs": [
+        "It includes a paged word processor, spreadsheets, presentations, a PDF editor that saves files back as they were opened, a handwriting editor for pen input, and a lightweight code editor. Each one is its own package, and a playground runs them together. An Electron shell turns them into a desktop app."
+      ]
+    },
+    {
+      "start": 236,
+      "title": "llm.asm",
+      "repositories": [
+        "https://github.com/alesha-pro/llm.asm"
+      ],
+      "id": "s011",
+      "end": 264,
+      "paragraphs": [
+        "LLM.ASM runs Quen 3's 600 million parameter language model on a CPU with an inference engine written entirely in x86 assembly. The engine takes up just 15 kilobytes with the model weights stored separately. There's even a bootable version that lets you start a PC from a USB stick and chat with Quen. Another demo trains a tiny GPT on Shakespeare and shows you the lines it generates as it learns."
+      ]
+    },
+    {
+      "start": 264,
+      "title": "opengame",
+      "repositories": [
+        "https://github.com/nexu-io/opengame"
+      ],
+      "id": "s012",
+      "end": 292,
+      "paragraphs": [
+        "OpenGame is an open- source game studio for AI coding agents like Claude Code and Codeex. It runs a local web app plus an MCP server with 12 tools that let an agent create, validate, simulate, and play test a game in headless Chrome, then capture a cover and record an MP4 trailer. It ships 25 templates from 3D to pixel art in landscape or vertical formats. Every game stays plain HTML and JavaScript you can remix."
+      ]
+    },
+    {
+      "start": 292,
+      "title": "yogurt",
+      "repositories": [
+        "https://github.com/FrigadeHQ/yogurt"
+      ],
+      "id": "s013",
+      "end": 317,
+      "paragraphs": [
+        "Yogurt is an open-source meeting notes app that records both sides of a call right on your computer. When you start a Zoom, Teams, or Google Meet call, it offers to record. Local AI models transcribe the conversation and turn it into a summary alongside your own notes. A week later, ask who agreed to move the launch date and yogurt searches across meetings and links you back to the source."
+      ]
+    },
+    {
+      "start": 317,
+      "title": "gputaskman",
+      "repositories": [
+        "https://github.com/shanselman/gputaskman"
+      ],
+      "id": "s014",
+      "end": 343,
+      "paragraphs": [
+        "GPU Taskman shows which processes are using your GPU memory right in the terminal. If your graphics card fills up while you're running a local language model, you can see how much memory the model process and your browser each occupy. For supported models, it goes a level deeper, estimating how much space goes to the model weights, the cache for earlier tokens, and temporary working buffers."
+      ]
+    },
+    {
+      "start": 343,
+      "title": "obsidian-prism",
+      "repositories": [
+        "https://github.com/RMvdesi/obsidian-prism"
+      ],
+      "id": "s015",
+      "end": 367,
+      "paragraphs": [
+        "Obsidian Prism gives Google's anti-gravity desktop app a new interface for choosing models and tracking usage. Pick a model from a periodic table, then adjust its reasoning effort with a slider. A small vial beside the chat box shows how much context you've used. Click it to see which tokens went to the main agent, which went to sub aents, and how much of your weekly quota is left."
+      ]
+    },
+    {
+      "start": 367,
+      "title": "f-ck_data_brokers",
+      "repositories": [
+        "https://github.com/gary23w/f-ck_data_brokers"
+      ],
+      "id": "s016",
+      "end": 394,
+      "paragraphs": [
+        "Faul data brokers is a free Python script that helps you ask data brokers to delete your personal information. It pulls broker contacts from public registries and drafts opt out letters in batches of 20 tailored to where you live. Send them from your own mailbox and it tracks who replies. If a broker sends you to a web form, the script lines up what to paste. If they go quiet, it drafts a follow-up."
+      ]
+    },
+    {
+      "start": 394,
+      "title": "chimera-vocal-synth",
+      "repositories": [
+        "https://github.com/jamesondh/chimera-vocal-synth"
+      ],
+      "id": "s017",
+      "end": 418,
+      "paragraphs": [
+        "Chimera is a browser synth that builds a voice by simulating air moving from the lungs through the vocal folds and mouth. Drag the tongue or open the jaw in a live cutaway of the head and you can hear the vowel change. Type a line of lyrics. Then play a melody on your keyboard. Each note sings the next syllable with consonants time to land just before the beat."
+      ]
+    },
+    {
+      "start": 418,
+      "title": "quiet-md",
+      "repositories": [
+        "https://github.com/s1dashu/quiet-md"
+      ],
+      "id": "s018",
+      "end": 443,
+      "paragraphs": [
+        "Quiet is a native notes app for Mac OS, Windows, and Linux that lets you write and sketch on the same page. Markdown shortcuts turn into headings and checklists as you type. Drop a whiteboard into a project note to sketch how the pieces fit together. Then link it to your meeting notes. Every sidebar folder lives on your disk, so you can sync the files with iCloud or track changes in Git."
+      ]
+    },
+    {
+      "start": 443,
+      "title": "cinecode",
+      "repositories": [
+        "https://github.com/sarpstar/cinecode"
+      ],
+      "id": "s019",
+      "end": 467,
+      "paragraphs": [
+        "Cinnode helps a coding agent turn a one-s sentence film idea into an MP4. You pick a look from ink drawings to 3D animation and review the first two scenes before the agent builds the rest. The agent writes the script, animates the shots in code, and designs the sound. Bring your own song and it can cut scenes to the measures and land visual accents on the beat. Cararium runs a Linux kernel inside an iPhone app. It compiles the kernel to native"
+      ]
+    },
+    {
+      "start": 467,
+      "title": "Kernarium",
+      "repositories": [
+        "https://github.com/imxieyi/Kernarium"
+      ],
+      "id": "s020",
+      "end": 493,
+      "paragraphs": [
+        "ARM 64 code, so it runs directly on the phone's processor while an emulator handles the programs running on top. Graphics calls go through a layer that translates Vulcan to Apple's Metal. That's how Enarium, an app built on Cararium, can boot a full Android system on an iPhone running iOS 26 or later."
+      ]
+    },
+    {
+      "start": 493,
+      "title": "100x-engineer-skill",
+      "repositories": [
+        "https://github.com/DeadInternetStudios/100x-engineer-skill"
+      ],
+      "id": "s021",
+      "end": 519,
+      "paragraphs": [
+        "100X Engineer gives coding agents like Claude Code and Codeex a way to check their work before calling a feature done. Take a bill splitter. Everyone's share has to add up to the original bill down to the scent. The skill checks that rule across a small model and shows the shortest sequence of steps that breaks it. Change the rounding code later and it flags the old result for a fresh check. Abyssal Garden fits an underwater world into a single HTML file under 100"
+      ]
+    },
+    {
+      "start": 519,
+      "title": "abyssal-garden",
+      "repositories": [
+        "https://github.com/Noniv/abyssal-garden"
+      ],
+      "id": "s022",
+      "end": 545,
+      "paragraphs": [
+        "kilob. Open it in a browser with web GPU and you can swim through swaying kelp, duck under a stone arch, and look up from a shipwreck as manta rays pass overhead. Your graphics card builds the seabed when the page opens, and the browser synthesizes the bubbles and distant whale calls as you swim."
+      ]
+    },
+    {
+      "start": 545,
+      "title": "agy-fast",
+      "repositories": [
+        "https://github.com/INK-Q/agy-fast"
+      ],
+      "id": "s023",
+      "end": 569,
+      "paragraphs": [
+        "AGFast is a local MCP plugin for Google Anagravity that batches common agent work into fewer tool calls. Instead of one call per search or edit, it runs multi-query searches, multifile edits, symbol outlines, and build checks in single steps, while Anagravity's own diff viewer and checkpoints stay untouched. A session hook hands the agent a small workspace snapshot up front."
+      ]
+    },
+    {
+      "start": 569,
+      "title": "inference-optimisation-skill",
+      "repositories": [
+        "https://github.com/sybil-solutions/inference-optimisation-skill"
+      ],
+      "id": "s024",
+      "end": 593,
+      "paragraphs": [
+        "Inference optimization is an agent skill for clawed code that hill climbs the speed of a local LLM server. It walks the agent through computing the theoretical ceiling, changing one thing at a time, measuring against interled controls, and logging every result, failures included. Each gain has to pass a long context retrieval check and fit under a memory cap. Terminal Mac runs an isolated Mac OS virtual machine right inside your terminal on Apple silicon via the native virtualization framework. Instead of"
+      ]
+    },
+    {
+      "start": 593,
+      "title": "terminal-mac",
+      "repositories": [
+        "https://github.com/govijr/terminal-mac"
+      ],
+      "id": "s025",
+      "end": 618,
+      "paragraphs": [
+        "letting computer use agents take over your host cursor and files, one command boots a clean Mac OS guest and streams its screen inline in Ghosty Kitty or iTerm 2. Agents drive clicks, drags, typing, and screenshots over a JSON CLI or MCP server."
+      ]
+    },
+    {
+      "start": 618,
+      "title": "mobile-agent-testers",
+      "repositories": [
+        "https://github.com/pierridotite/mobile-agent-testers"
+      ],
+      "id": "s026",
+      "end": 644,
+      "paragraphs": [
+        "Mobile Agent Testers gives each AI tester its own virtual iPhone or Android device on GitHub actions. You can send them all through the same task with different screen sizes, languages, and text settings. Each tester reports what got in the way with screenshots. In the project's local send run, one tester found it couldn't send a text message on an iPhone SE set to Swedish with the largest text size."
+      ]
+    },
+    {
+      "start": 644,
+      "title": "pinky",
+      "repositories": [
+        "https://github.com/DIYgod/pinky"
+      ],
+      "id": "s027",
+      "end": 668,
+      "paragraphs": [
+        "Pinky lets an AI agent like Claude Code, Codeex, or Cursor operate your real iPhone or Android phone over MCP while you watch from your computer. Risky steps like payments, trades, and transfers need your approval, enforced by Pinky's gateway rather than by instructions to the agent. Banking and password apps are hidden from agents by default, and you can take over anytime."
+      ]
+    },
+    {
+      "start": 668,
+      "title": "Arke",
+      "repositories": [
+        "https://github.com/Koimsurai/Arke"
+      ],
+      "id": "s028",
+      "end": 692,
+      "paragraphs": [
+        "AR is a Windows file explorer built in Rust that lets you keep working while a folder loads. Open a directory with 100,000 files and it sorts entries and builds thumbnails in the background so you can still scroll or switch tabs. Split a tab to compare two folders side by side. Then press space on a file to preview a PDF, an image, or rendered markdown."
+      ]
+    },
+    {
+      "start": 692,
+      "title": "Henge",
+      "repositories": [
+        "https://github.com/Leviidev/Henge"
+      ],
+      "id": "s029",
+      "end": 716,
+      "paragraphs": [
+        "Henge is an emulator that runs Mac OS on an iPhone or iPad built on its own JIT engine for MacArm 64 code rather than QMU. Mac OS draws to a virtual GPU and Henge replays those drawing commands with Metal so the devices own GPU draws the desktop. On iPad, the keyboard and mouse drive the Mac directly and a USBC display switches on automatically."
+      ]
+    },
+    {
+      "start": 716,
+      "title": "rustyfiles",
+      "repositories": [
+        "https://github.com/gelenmedya/rustyfiles"
+      ],
+      "id": "s030",
+      "end": 740,
+      "paragraphs": [
+        "Rusty Files is a file manager for Windows with a Mac version in beta. Open a zip like a folder in one pane. Put your project in the other and copy out just the files you need. You can keep browsing while it copies. In the project's Windows benchmark, Rusty Files copied 10,000 small files in under 2 seconds. File Explorer took about 26 seconds for the same job."
+      ]
+    },
+    {
+      "start": 740,
+      "title": "ram-altman",
+      "repositories": [
+        "https://github.com/IainKay/ram-altman"
+      ],
+      "id": "s031",
+      "end": 767,
+      "paragraphs": [
+        "Ram Alman is a satirical Linux bash script inspired by Sam Alman calling spare DAM in PCs quite terrible. Run from cron. It reads /proc mem info to factor in the page cache and log samples when over 10% of your RAM sits idle. It caps itself at one email a day across eight subject lines, 10 templates, and six signoffs. The recipient stays blank by default, and a dryr run flag previews emails in your terminal. SAN 3D is a Python library that lets coding agents build Blender models out of named parts."
+      ]
+    },
+    {
+      "start": 767,
+      "title": "sand3d",
+      "repositories": [
+        "https://github.com/Sandflow-ai/sand3d"
+      ],
+      "id": "s032",
+      "end": 791,
+      "paragraphs": [
+        "Its washing machine example takes 38 lines, including the joints that let the drum spin, the detergent drawer slide out, and the door swing open with its glass and handle attached. To change how far the door opens, you edit the angle on the hinge, and rerun the script."
+      ]
+    },
+    {
+      "start": 791,
+      "title": "poki",
+      "repositories": [
+        "https://github.com/JosssphZhou/poki"
+      ],
+      "id": "s033",
+      "end": 815,
+      "paragraphs": [
+        "Pokey is an open-source AI agent that uses your iPhone by reading the screen, tapping buttons, and typing into apps. Ask it for beef noodle soup and it can work through Uber Eats, then pause at checkout for you to approve the payment. You can save a routine and start it later by voice. Once you've set it up from a Mac or PC, the phone can handle the task on its own. Papercraft is an agent skill that teaches your coding agent to build games, scenes, web pages,"
+      ]
+    },
+    {
+      "start": 815,
+      "title": "papercraft",
+      "repositories": [
+        "https://github.com/xikhar/papercraft"
+      ],
+      "id": "s034",
+      "end": 839,
+      "paragraphs": [
+        "and animations in a handcrafted pop-up paper style. Any subject becomes printed cards stock pieces that fold up on hinges with layered shadows, a tilt shift lens, and soft paper sounds. It ships 3.js and canvas 2D templates, plus code for hinges, lighting, and weather."
+      ]
+    },
+    {
+      "start": 839,
+      "title": "vork",
+      "repositories": [
+        "https://github.com/voyager-so/vork"
+      ],
+      "id": "s035",
+      "end": 865,
+      "paragraphs": [
+        "Vorc is a headless 3D and VFX engine made for AI agents written in Rust and Slang and rendering on the GPU through Vulcan or Metal. There's no editor at all. An agent writes a scene as code, renders it, looks at the image, and revises. Scenes can customize camera rays, materials, and even how light travels. The examples range from a bird flock and a black hole to effects composited onto real footage."
+      ]
+    },
+    {
+      "start": 865,
+      "title": "nospeaker",
+      "repositories": [
+        "https://github.com/os6/nospeaker"
+      ],
+      "id": "s036",
+      "end": 890,
+      "paragraphs": [
+        "No speaker makes a MacBook's trackpad talk using its haptic motor instead of the speakers, so it still speaks even when the Mac is muted. The Mac OS say command renders the text. Then every 10 milliseconds, the tool pulls out two formants, loudness and pitch, and plays them as sign tones through the force touch motor. It's one swift file with no dependencies."
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "November was a busy month on GitHub."
+    },
+    {
+      "start": 2.0,
+      "end": 2.0,
+      "text": "Here are the 35 projects developers kept coming back to, including a few you'll remember from earlier episodes. Let's get into it."
+    },
+    {
+      "start": 12.0,
+      "end": 12.0,
+      "text": "Cury is a Rust container runtime that runs Docker images on Mac OS, Windows, and Linux. Switch your Docker CLI to the"
+    },
+    {
+      "start": 19.0,
+      "end": 19.0,
+      "text": "Cury context, and you can bring up a project with your usual compose commands. The desktop app groups containers by project and shows their"
+    },
+    {
+      "start": 27.0,
+      "end": 27.0,
+      "text": "ports and local addresses. You get local HTTPS domains, a built-in enro style tunnel, one command Kubernetes, and a native desktop guey."
+    },
+    {
+      "start": 37.0,
+      "end": 37.0,
+      "text": "Rust anything helps you move a slow part of your app to Rust one function at a time. It runs the original code on sample inputs and records what it"
+    },
+    {
+      "start": 46.0,
+      "end": 46.0,
+      "text": "returns, what it prints, and which errors it throws. Your coding agent writes the Rust version, then Rust anything replays those same inputs. Once"
+    },
+    {
+      "start": 55.0,
+      "end": 55.0,
+      "text": "every recorded case matches and the checks pass, you can switch that function over. Phone Box turns an old Android phone into a touchscreen control"
+    },
+    {
+      "start": 64.0,
+      "end": 64.0,
+      "text": "panel for your computer. Pair it over USB or Wi-Fi, then drag widgets into place in your browser. You can put CPU"
+    },
+    {
+      "start": 72.0,
+      "end": 72.0,
+      "text": "usage and music controls on one page and your coding sessions on another. If clawed code pauses for permission while"
+    },
+    {
+      "start": 80.0,
+      "end": 80.0,
+      "text": "you're working in a different window, you can approve or deny the request right from your phone. Linger is an"
+    },
+    {
+      "start": 87.0,
+      "end": 87.0,
+      "text": "open-source personal AI assistant that runs on your computer. It picks a model that fits your hardware, then builds a"
+    },
+    {
+      "start": 94.0,
+      "end": 94.0,
+      "text": "searchable local wiki from the email, chats, and meetings you connect. Say a client asks for a revised quote. Linger"
+    },
+    {
+      "start": 102.0,
+      "end": 102.0,
+      "text": "can pull up the price and seat count you discussed last week, draft a follow-up, and wait for your approval before sending it. Exact is an app framework"
+    },
+    {
+      "start": 112.0,
+      "end": 112.0,
+      "text": "from Expo. You describe the interface in a language called contract and write the app logic in Typescript or Rust. Its"
+    },
+    {
+      "start": 119.0,
+      "end": 119.0,
+      "text": "demo storefront shows what that looks like in practice. The same product page uses browser elements on the web, UI kit"
+    },
+    {
+      "start": 126.0,
+      "end": 126.0,
+      "text": "on iPhone, and AppKit on Mac. A coding agent can tap through all three versions and check what appears on screen using the same test."
+    },
+    {
+      "start": 135.0,
+      "end": 135.0,
+      "text": "Unkernel runs Linux right in a browser tab. It compiles the kernel to web assembly and emulates the ARM processor"
+    },
+    {
+      "start": 142.0,
+      "end": 142.0,
+      "text": "for user programs. So Alpine and Debian packages run unchanged. Open the demo, install Python with Alpine's package"
+    },
+    {
+      "start": 150.0,
+      "end": 150.0,
+      "text": "manager, and write a script. Your files survive a refresh. Switch to Debian and you can even launch the Linux version of Firefox inside your browser."
+    },
+    {
+      "start": 160.0,
+      "end": 160.0,
+      "text": "Fast Anything finds where your app spends its time and gives your coding agent a single slow function to rewrite in Rust. It records real calls, keeps"
+    },
+    {
+      "start": 170.0,
+      "end": 170.0,
+      "text": "every fifth one hidden from the agent, and checks that the Rust version gives the same answers before switching it on."
+    },
+    {
+      "start": 177.0,
+      "end": 177.0,
+      "text": "In the project's benchmark, a Python app that finds near duplicates went from almost 5 seconds to 42 milliseconds."
+    },
+    {
+      "start": 185.0,
+      "end": 185.0,
+      "text": "X new Linux loads XNU, Apple's open source Mac OS kernel as a module inside 64-bit ARM Linux that lets Mac OS and"
+    },
+    {
+      "start": 192.0,
+      "end": 192.0,
+      "text": "Linux processes run on the same CPU cores with Linux supplying memory, storage, and networking. The project shows Safari browsing the Linux kernel"
+    },
+    {
+      "start": 201.0,
+      "end": 201.0,
+      "text": "repository from a Mac OS desktop hosted by Ibuntu. from terminal on that same desktop. You can SSH back into the Linux"
+    },
+    {
+      "start": 209.0,
+      "end": 209.0,
+      "text": "system underneath it. MR Office is a browserbased workspace and this repo holds the source for its open editors."
+    },
+    {
+      "start": 217.0,
+      "end": 217.0,
+      "text": "It includes a paged word processor, spreadsheets, presentations, a PDF editor that saves files back as they"
+    },
+    {
+      "start": 224.0,
+      "end": 224.0,
+      "text": "were opened, a handwriting editor for pen input, and a lightweight code editor. Each one is its own package, and a playground runs them together. An"
+    },
+    {
+      "start": 233.0,
+      "end": 233.0,
+      "text": "Electron shell turns them into a desktop app."
+    },
+    {
+      "start": 236.0,
+      "end": 236.0,
+      "text": "LLM.ASM runs Quen 3's 600 million parameter language model on a CPU with an inference engine written entirely in"
+    },
+    {
+      "start": 244.0,
+      "end": 244.0,
+      "text": "x86 assembly. The engine takes up just 15 kilobytes with the model weights stored separately. There's even a"
+    },
+    {
+      "start": 251.0,
+      "end": 251.0,
+      "text": "bootable version that lets you start a PC from a USB stick and chat with Quen."
+    },
+    {
+      "start": 257.0,
+      "end": 257.0,
+      "text": "Another demo trains a tiny GPT on Shakespeare and shows you the lines it generates as it learns."
+    },
+    {
+      "start": 264.0,
+      "end": 264.0,
+      "text": "OpenGame is an open- source game studio for AI coding agents like Claude Code and Codeex. It runs a local web app plus"
+    },
+    {
+      "start": 272.0,
+      "end": 272.0,
+      "text": "an MCP server with 12 tools that let an agent create, validate, simulate, and play test a game in headless Chrome, then capture a cover and record an MP4"
+    },
+    {
+      "start": 281.0,
+      "end": 281.0,
+      "text": "trailer. It ships 25 templates from 3D to pixel art in landscape or vertical formats. Every game stays plain HTML and JavaScript you can remix."
+    },
+    {
+      "start": 292.0,
+      "end": 292.0,
+      "text": "Yogurt is an open-source meeting notes app that records both sides of a call right on your computer. When you start a"
+    },
+    {
+      "start": 299.0,
+      "end": 299.0,
+      "text": "Zoom, Teams, or Google Meet call, it offers to record. Local AI models transcribe the conversation and turn it into a summary alongside your own notes."
+    },
+    {
+      "start": 309.0,
+      "end": 309.0,
+      "text": "A week later, ask who agreed to move the launch date and yogurt searches across meetings and links you back to the source."
+    },
+    {
+      "start": 318.0,
+      "end": 318.0,
+      "text": "GPU Taskman shows which processes are using your GPU memory right in the terminal. If your graphics card fills up"
+    },
+    {
+      "start": 325.0,
+      "end": 325.0,
+      "text": "while you're running a local language model, you can see how much memory the model process and your browser each occupy. For supported models, it goes a"
+    },
+    {
+      "start": 334.0,
+      "end": 334.0,
+      "text": "level deeper, estimating how much space goes to the model weights, the cache for earlier tokens, and temporary working buffers."
+    },
+    {
+      "start": 343.0,
+      "end": 343.0,
+      "text": "Obsidian Prism gives Google's anti-gravity desktop app a new interface for choosing models and tracking usage."
+    },
+    {
+      "start": 350.0,
+      "end": 350.0,
+      "text": "Pick a model from a periodic table, then adjust its reasoning effort with a slider. A small vial beside the chat box shows how much context you've used."
+    },
+    {
+      "start": 360.0,
+      "end": 360.0,
+      "text": "Click it to see which tokens went to the main agent, which went to sub aents, and how much of your weekly quota is left."
+    },
+    {
+      "start": 368.0,
+      "end": 368.0,
+      "text": "Faul data brokers is a free Python script that helps you ask data brokers to delete your personal information. It pulls broker contacts from public"
+    },
+    {
+      "start": 376.0,
+      "end": 376.0,
+      "text": "registries and drafts opt out letters in batches of 20 tailored to where you live. Send them from your own mailbox"
+    },
+    {
+      "start": 384.0,
+      "end": 384.0,
+      "text": "and it tracks who replies. If a broker sends you to a web form, the script lines up what to paste. If they go quiet, it drafts a follow-up."
+    },
+    {
+      "start": 394.0,
+      "end": 394.0,
+      "text": "Chimera is a browser synth that builds a voice by simulating air moving from the lungs through the vocal folds and mouth."
+    },
+    {
+      "start": 401.0,
+      "end": 401.0,
+      "text": "Drag the tongue or open the jaw in a live cutaway of the head and you can hear the vowel change. Type a line of lyrics."
+    },
+    {
+      "start": 409.0,
+      "end": 409.0,
+      "text": "Then play a melody on your keyboard."
+    },
+    {
+      "start": 412.0,
+      "end": 412.0,
+      "text": "Each note sings the next syllable with consonants time to land just before the beat."
+    },
+    {
+      "start": 418.0,
+      "end": 418.0,
+      "text": "Quiet is a native notes app for Mac OS, Windows, and Linux that lets you write and sketch on the same page. Markdown"
+    },
+    {
+      "start": 425.0,
+      "end": 425.0,
+      "text": "shortcuts turn into headings and checklists as you type. Drop a whiteboard into a project note to sketch"
+    },
+    {
+      "start": 432.0,
+      "end": 432.0,
+      "text": "how the pieces fit together. Then link it to your meeting notes. Every sidebar folder lives on your disk, so you can sync the files with iCloud or track changes in Git."
+    },
+    {
+      "start": 443.0,
+      "end": 443.0,
+      "text": "Cinnode helps a coding agent turn a one-s sentence film idea into an MP4."
+    },
+    {
+      "start": 449.0,
+      "end": 449.0,
+      "text": "You pick a look from ink drawings to 3D animation and review the first two scenes before the agent builds the rest."
+    },
+    {
+      "start": 456.0,
+      "end": 456.0,
+      "text": "The agent writes the script, animates the shots in code, and designs the sound. Bring your own song and it can cut scenes to the measures and land"
+    },
+    {
+      "start": 465.0,
+      "end": 465.0,
+      "text": "visual accents on the beat. Cararium runs a Linux kernel inside an iPhone app. It compiles the kernel to native"
+    },
+    {
+      "start": 472.0,
+      "end": 472.0,
+      "text": "ARM 64 code, so it runs directly on the phone's processor while an emulator handles the programs running on top."
+    },
+    {
+      "start": 480.0,
+      "end": 480.0,
+      "text": "Graphics calls go through a layer that translates Vulcan to Apple's Metal."
+    },
+    {
+      "start": 484.0,
+      "end": 484.0,
+      "text": "That's how Enarium, an app built on Cararium, can boot a full Android system on an iPhone running iOS 26 or later."
+    },
+    {
+      "start": 493.0,
+      "end": 493.0,
+      "text": "100X Engineer gives coding agents like Claude Code and Codeex a way to check their work before calling a feature"
+    },
+    {
+      "start": 501.0,
+      "end": 501.0,
+      "text": "done. Take a bill splitter. Everyone's share has to add up to the original bill down to the scent. The skill checks that"
+    },
+    {
+      "start": 509.0,
+      "end": 509.0,
+      "text": "rule across a small model and shows the shortest sequence of steps that breaks it. Change the rounding code later and"
+    },
+    {
+      "start": 516.0,
+      "end": 516.0,
+      "text": "it flags the old result for a fresh check. Abyssal Garden fits an underwater world into a single HTML file under 100"
+    },
+    {
+      "start": 524.0,
+      "end": 524.0,
+      "text": "kilob. Open it in a browser with web GPU and you can swim through swaying kelp, duck under a stone arch, and look up"
+    },
+    {
+      "start": 533.0,
+      "end": 533.0,
+      "text": "from a shipwreck as manta rays pass overhead. Your graphics card builds the seabed when the page opens, and the browser synthesizes the bubbles and distant whale calls as you swim."
+    },
+    {
+      "start": 545.0,
+      "end": 545.0,
+      "text": "AGFast is a local MCP plugin for Google Anagravity that batches common agent work into fewer tool calls. Instead of"
+    },
+    {
+      "start": 552.0,
+      "end": 552.0,
+      "text": "one call per search or edit, it runs multi-query searches, multifile edits, symbol outlines, and build checks in"
+    },
+    {
+      "start": 560.0,
+      "end": 560.0,
+      "text": "single steps, while Anagravity's own diff viewer and checkpoints stay untouched. A session hook hands the agent a small workspace snapshot up front."
+    },
+    {
+      "start": 569.0,
+      "end": 569.0,
+      "text": "Inference optimization is an agent skill for clawed code that hill climbs the speed of a local LLM server. It walks the agent through computing the"
+    },
+    {
+      "start": 578.0,
+      "end": 578.0,
+      "text": "theoretical ceiling, changing one thing at a time, measuring against interled controls, and logging every result, failures included. Each gain has to pass"
+    },
+    {
+      "start": 587.0,
+      "end": 587.0,
+      "text": "a long context retrieval check and fit under a memory cap."
+    },
+    {
+      "start": 592.0,
+      "end": 592.0,
+      "text": "Terminal Mac runs an isolated Mac OS virtual machine right inside your terminal on Apple silicon via the native virtualization framework. Instead of"
+    },
+    {
+      "start": 601.0,
+      "end": 601.0,
+      "text": "letting computer use agents take over your host cursor and files, one command boots a clean Mac OS guest and streams its screen inline in Ghosty Kitty or"
+    },
+    {
+      "start": 610.0,
+      "end": 610.0,
+      "text": "iTerm 2. Agents drive clicks, drags, typing, and screenshots over a JSON CLI or MCP server."
+    },
+    {
+      "start": 618.0,
+      "end": 618.0,
+      "text": "Mobile Agent Testers gives each AI tester its own virtual iPhone or Android device on GitHub actions. You can send them all through the same task with"
+    },
+    {
+      "start": 627.0,
+      "end": 627.0,
+      "text": "different screen sizes, languages, and text settings. Each tester reports what got in the way with screenshots. In the"
+    },
+    {
+      "start": 635.0,
+      "end": 635.0,
+      "text": "project's local send run, one tester found it couldn't send a text message on an iPhone SE set to Swedish with the largest text size."
+    },
+    {
+      "start": 644.0,
+      "end": 644.0,
+      "text": "Pinky lets an AI agent like Claude Code, Codeex, or Cursor operate your real iPhone or Android phone over MCP while"
+    },
+    {
+      "start": 651.0,
+      "end": 651.0,
+      "text": "you watch from your computer. Risky steps like payments, trades, and transfers need your approval, enforced by Pinky's gateway rather than by"
+    },
+    {
+      "start": 659.0,
+      "end": 659.0,
+      "text": "instructions to the agent. Banking and password apps are hidden from agents by default, and you can take over anytime."
+    },
+    {
+      "start": 668.0,
+      "end": 668.0,
+      "text": "AR is a Windows file explorer built in Rust that lets you keep working while a folder loads. Open a directory with"
+    },
+    {
+      "start": 675.0,
+      "end": 675.0,
+      "text": "100,000 files and it sorts entries and builds thumbnails in the background so you can still scroll or switch tabs."
+    },
+    {
+      "start": 683.0,
+      "end": 683.0,
+      "text": "Split a tab to compare two folders side by side. Then press space on a file to preview a PDF, an image, or rendered markdown."
+    },
+    {
+      "start": 692.0,
+      "end": 692.0,
+      "text": "Henge is an emulator that runs Mac OS on an iPhone or iPad built on its own JIT engine for MacArm 64 code rather than"
+    },
+    {
+      "start": 700.0,
+      "end": 700.0,
+      "text": "QMU. Mac OS draws to a virtual GPU and Henge replays those drawing commands with Metal so the devices own GPU draws"
+    },
+    {
+      "start": 707.0,
+      "end": 707.0,
+      "text": "the desktop. On iPad, the keyboard and mouse drive the Mac directly and a USBC display switches on automatically."
+    },
+    {
+      "start": 716.0,
+      "end": 716.0,
+      "text": "Rusty Files is a file manager for Windows with a Mac version in beta. Open a zip like a folder in one pane. Put"
+    },
+    {
+      "start": 723.0,
+      "end": 723.0,
+      "text": "your project in the other and copy out just the files you need. You can keep browsing while it copies. In the project's Windows benchmark, Rusty Files"
+    },
+    {
+      "start": 732.0,
+      "end": 732.0,
+      "text": "copied 10,000 small files in under 2 seconds. File Explorer took about 26 seconds for the same job."
+    },
+    {
+      "start": 740.0,
+      "end": 740.0,
+      "text": "Ram Alman is a satirical Linux bash script inspired by Sam Alman calling spare DAM in PCs quite terrible. Run"
+    },
+    {
+      "start": 748.0,
+      "end": 748.0,
+      "text": "from cron. It reads /proc mem info to factor in the page cache and log samples when over 10% of your RAM sits idle. It"
+    },
+    {
+      "start": 755.0,
+      "end": 755.0,
+      "text": "caps itself at one email a day across eight subject lines, 10 templates, and six signoffs. The recipient stays blank"
+    },
+    {
+      "start": 763.0,
+      "end": 763.0,
+      "text": "by default, and a dryr run flag previews emails in your terminal. SAN 3D is a Python library that lets coding agents build Blender models out of named parts."
+    },
+    {
+      "start": 774.0,
+      "end": 774.0,
+      "text": "Its washing machine example takes 38 lines, including the joints that let the drum spin, the detergent drawer slide"
+    },
+    {
+      "start": 781.0,
+      "end": 781.0,
+      "text": "out, and the door swing open with its glass and handle attached. To change how far the door opens, you edit the angle on the hinge, and rerun the script."
+    },
+    {
+      "start": 791.0,
+      "end": 791.0,
+      "text": "Pokey is an open-source AI agent that uses your iPhone by reading the screen, tapping buttons, and typing into apps."
+    },
+    {
+      "start": 799.0,
+      "end": 799.0,
+      "text": "Ask it for beef noodle soup and it can work through Uber Eats, then pause at checkout for you to approve the payment."
+    },
+    {
+      "start": 806.0,
+      "end": 806.0,
+      "text": "You can save a routine and start it later by voice. Once you've set it up from a Mac or PC, the phone can handle"
+    },
+    {
+      "start": 813.0,
+      "end": 813.0,
+      "text": "the task on its own. Papercraft is an agent skill that teaches your coding agent to build games, scenes, web pages,"
+    },
+    {
+      "start": 821.0,
+      "end": 821.0,
+      "text": "and animations in a handcrafted pop-up paper style. Any subject becomes printed cards stock pieces that fold up on"
+    },
+    {
+      "start": 828.0,
+      "end": 828.0,
+      "text": "hinges with layered shadows, a tilt shift lens, and soft paper sounds. It ships 3.js and canvas 2D templates, plus code for hinges, lighting, and weather."
+    },
+    {
+      "start": 839.0,
+      "end": 839.0,
+      "text": "Vorc is a headless 3D and VFX engine made for AI agents written in Rust and Slang and rendering on the GPU through"
+    },
+    {
+      "start": 846.0,
+      "end": 846.0,
+      "text": "Vulcan or Metal. There's no editor at all. An agent writes a scene as code, renders it, looks at the image, and revises. Scenes can customize camera"
+    },
+    {
+      "start": 855.0,
+      "end": 855.0,
+      "text": "rays, materials, and even how light travels. The examples range from a bird flock and a black hole to effects composited onto real footage."
+    },
+    {
+      "start": 865.0,
+      "end": 865.0,
+      "text": "No speaker makes a MacBook's trackpad talk using its haptic motor instead of the speakers, so it still speaks even"
+    },
+    {
+      "start": 872.0,
+      "end": 872.0,
+      "text": "when the Mac is muted. The Mac OS say command renders the text. Then every 10 milliseconds, the tool pulls out two"
+    },
+    {
+      "start": 879.0,
+      "end": 879.0,
+      "text": "formants, loudness and pitch, and plays them as sign tones through the force touch motor. It's one swift file with no dependencies."
+    }
+  ]
+}
