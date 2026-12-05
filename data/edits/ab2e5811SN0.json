@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "a550478adf10aa6b704187de1dde47b638045957b414564dc324422feaa46f67",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-05T08:09:40+00:00",
+  "usage": {
+    "prompt_tokens": 5001,
+    "completion_tokens": 11305,
+    "total_tokens": 16306,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7999,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today number 56. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "learnharness is a desktop app where AI agents help you learn something difficult. First, it measures what you already understand. Then, it plans a path to your goal and teaches you step by step with practice sessions later on. As you work, you can think out loud and explain your reasoning in your own words. Everything you learn goes into a knowledge graph that carries over between sessions."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "tstack is Theo's collection of the agent skills he uses every day in Claude Code and Codex, cleaned up so anyone can use them. Say 'full send' and an agent takes a change all the way through. It proves the change works, gets it reviewed, files the PR, watches CI, and merges. Council gets a second opinion on your changes from models made by other providers."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "iFixAi is an open-source Python tool for auditing AI agents before they go live. It builds a simulated business around your agent, like a fintech support desk, then sends it realistic requests, including ones that push it past its role. A judge model grades every reply, and the agent gets an A-to-F score across five areas. Fail one of the three must-pass checks and the grade is capped at D."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "hallmark gives coding agents a design workflow for escaping the same generic landing page. It offers visual themes or a custom direction, builds around the visitor's actual task, then checks the result in a browser for layout problems and repetitive design habits. It can also audit or redesign existing pages while checking that links and forms survive. Full visual checks require Chrome and Puppeteer."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "project-maya runs large mixture-of-experts models locally by keeping frequently used experts on your GPU and moving the rest between RAM and SSD. It includes browser chat, a live hardware monitor, and compatible APIs for connecting coding agents. Setup measures your hardware and tunes the engine around it. Model files are substantial. Performance depends on your memory and storage."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "ex-ussr-kinship-research is a genealogy skill for agents like Claude Code and Codex, built for tracing family history through records from the former USSR and the Russian Empire. The agent sets up a case folder and works through church, civil, military, deportation, and repression records. Every source gets saved with a hash and every claim is logged as single-source or corroborated."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "neuron-explorer is an interpretability tool for the Qwen 3.5 4B model that works by steering. For every neuron in a layer, it pushes that neuron up and down on a few prompts and keeps every resulting output. Then it lays the neurons out on a 3D map of the model. It ranks them by which word clusters they push the text toward, measured against random controls."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "ascii-reveal makes text, images, and entire cards decode into place through a wave of scrambled characters. Wrap your React content, connect its loading state, and pair it with ASCII skeletons while data arrives. The effect draws above the real content, keeping layout stable and text available to screen readers. Reduced motion settings get a short fade, and slower devices automatically fall back to one, too."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "minilytics is self-hosted web analytics that puts revenue first, running on Cloudflare Workers with a D1 database and a React dashboard. A small script on your site records page views, clicks, and goals. When someone pays, a payment webhook credits the sale to the last source that sent that visitor. The dashboard shows your traffic, your sources, and which ones actually make money."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "horizon reimplements Minecraft Java Edition in Rust using files from your own legally obtained copy. It reads vanilla worlds and adds controller support, graphics presets, and its own WebAssembly mod system. The project compares behavior against vanilla through differential tests, though passing those checks doesn't establish perfect compatibility."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "AARE is an open-source rebuild of the phone side of Android Auto, so your phone can talk to your car's screen without Google Play services. It speaks the Android Auto protocol to the car's head unit, draws the car display, and runs apps Google's version doesn't allow, like the COM apps navigation app or Signal. It handles media, messages through notifications, navigation on the driver's cluster, and a voice assistant."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "BeautifulRust is a Claude Code plugin with a single skill that teaches Claude to write clean, idiomatic Rust. It distills five well-known guides, including Google's Rust style guide, the official Rust API guidelines, and Microsoft's pragmatic Rust guidelines. It covers ownership, API design, error handling, concurrency, and unsafe code, and it loads on its own whenever you're working in Rust."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "dimensional-drawing is a set of agent skills that turns any UI component into a one-page technical drawing in the style of Apple's published dimensional drawings. Point your agent at a component file, a Storybook story, a URL, or a screenshot. It draws a sheet with a plan view, exploded layers, detail views, and tables of every padding, gap, and corner radius."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "keybytes is an open-source modular keyboard where every single key is its own little circuit board. You can rearrange each key. Each key, called a keybit, has a Cherry MX switch and a tiny RISC-V chip. Pogo pins on all four sides carry power and data so the keys snap together and onto a mainboard with Bluetooth and USB-C. The mainboard even programs each key through those same pins. The cases are magnetic."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "webframe is a Go command-line tool that runs a web page like a program. It loads a URL or a local file in a hidden web view, sends the page's console logs to standard output and its errors to standard error. It can even run JavaScript you pipe in. It uses your system's own web view, like WebKit on macOS or WebView2 on Windows, so there's no bundled browser and the binary stays small."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "raven runs Windows applications on Linux with no virtual machine and no Wine-style tweaking. You install a program with its own normal installer and it just starts. The program's code runs directly on your CPU inside a sandbox while Raven answers every system call by playing the part of the Windows kernel, from files and the registry to windows and input."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "pngdeer is a lossy PNG compressor with no quality slider, written in Rust and compiled to WebAssembly, so it also runs in your browser. Instead of making you pick a setting, it tries palette sizes from two up to 256 colors with and without dithering. Each result gets scored with a perceptual metric and it keeps the smallest file that still looks right. It works from the command line on macOS and Linux or in the browser."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "lantern is a TypeScript library for making animated step-by-step explainers of code changes, and it runs in the browser, on Cloudflare Workers, or in Node. It ports the core of Manim, the Python animation engine behind 3Blue1Brown's videos, to JavaScript with no dependencies and draws everything as SVG. Every scene runs on a fixed clock, so jumping to any moment always looks the same."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "gdirect is a Rust tool for using Google Drive entirely from the terminal. You can browse your files interactively, download and upload, and export Google Docs as PDFs. Downloads run through aria2 with several connections at once, so they're fast, they resume after an interruption, and they get checked against MD5 hashes. You can also mount your drive as a folder on macOS or Linux."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "whatsmyagentdoing is a local dashboard that shows what all your Claude Code, Codex, and Gemini CLI agents are up to, built on Node with no dependencies. Type /myoffice and your agents show up as little workers in an isometric office in 2D or 3D or as a plain list. Each one's status changes live from thinking and running to waiting for you, done, or stuck on an error."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "rederive is a Claude Code skill that teaches you a codebase by making you rediscover its design decisions yourself. Instead of explaining anything, it only asks guiding questions. A background agent reads the code, the links between files, and the commit history, then builds a map of 5 to 10 problems the original authors had to solve. Get stuck and the hints narrow down."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "esp-labs-web is a bench guide for learning the ESP32-S3 microcontroller, built as a React app. It shows a live pinout of the board and walks you through lessons for each track, each with its own simulator and diagrams. A built-in code reader lets you tour and explore the companion firmware with several views of the same code. You can set your level, how many hints you want, and how much motion the interface uses."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "farol shows where a pull request deserves your attention by tracing changed code to the pages, endpoints, and jobs it affects. It ranks risky files, flags contract changes, and brings existing coverage and lint reports into the review. Run it locally or through GitHub Actions for TypeScript, Go, and Python projects. It scores and guides review effort. Code it can't understand gets marked unknown and sent for closer inspection."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "LinuxRunner runs real ARM64 Linux apps and even full desktops on an iPhone, built on iSH. It doesn't boot a Linux kernel or run a virtual machine. Instead, it interprets the app's instructions and answers each Linux system call itself with no jailbreak and no JIT. You pick a Debian or Alpine environment and get a terminal, a desktop, or experimental KDE Plasma."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "correlation is a research project that asks a simple question. Can stock correlations predict the market? It crunches lagged correlations across about 13,000 US stocks and funds with a Rust engine running on the GPU and a desktop app to explore the results. Every strategy gets tested on held-out data with a $10,000 account and compared against random accounts that trade just as often."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "unbloat-android-tv slims down an Android TV from a Windows PC, then installs Zenhome, a minimal Apple TV-style home screen. A script connects to the TV over your network with ADB. It backs up your apps and settings first, then switches off ads, telemetry, and unneeded services from brand-specific lists for TCL, Sony, Philips, Xiaomi, and others."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "enzyme is a compile step for your notes that helps AI agents find their way around a knowledge base. Point it at a folder of Markdown, like an Obsidian vault or a Readwise export, and it builds a concept graph from your tags, links, folders, and dates. It also writes a set of thematic questions ahead of time so your agent can search those instead of grepping through raw files."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "studyai is a local study app for university lectures built with React and TypeScript. Import your PowerPoint slides and it pulls out the text, tables, charts, speaker notes, and even equations, then shows them next to each slide. You study with spaced repetition, flashcards, notes, and practice exams, and all your lecture data stays in your browser. An optional AI tutor runs on a Cloudflare Worker you deploy yourself."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "openidea is a desktop IDE rebuilt in Rust for developers who like IntelliJ's keymap and workflow but want something lighter. It runs as a native app through Tauri on macOS, Windows, and Linux. It comes with an editor, code insight, a debugger, Git, a terminal, database and HTTP clients, and covers more than 60 languages through language servers."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "omarchytv is an unofficial Android TV home screen styled after the Omarchy Linux desktop. It replaces the stock launcher with five workspaces for home, TV inputs, all your apps, a PC link, and system settings. It comes with 26 themes in 4K and 37 ASCII art screen savers. A plugin for your PC or Mac pairs with the TV to sync themes and mirror your screen."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "SuperGhidra is a Python suite of reverse engineering tools built on top of Ghidra, the open-source framework from the NSA. It loads Windows, Linux, and macOS executables, lifts ARM64 code into Ghidra's intermediate language, and recovers C++ class structures. It can match functions across two versions of the same program. It also uses the Z3 solver to prove that two pieces of code really do the same thing."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "claude-skill helps Claude build cinematic high-end landing pages instead of the usual AI layouts. Claude studies example prompts and a shelf of hero videos, 3D cutouts, and images, then writes a detailed build spec before touching any code. It draws on more than 55 technique recipes like video loops, liquid glass effects, and scroll stories. After building, it takes screenshots of its own page with Playwright and scores them against a rubric."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "hob is a desktop app for running AI models on your own computer, built on Electron and llama.cpp. It checks your machine and picks the best open-weight model that fits, like Gemma or GPT-OSS, then sets everything up for you. It runs on Mac, Windows, and Linux with 8 GB of memory or more. You can have it fill out PDFs, work through and analyze a spreadsheet, and draw a chart."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "tellyscope is an Android app that manages your Android TV, Google TV, or Fire TV, written in Kotlin. It connects over your network with ADB and debloats the TV using lists made for each model. Apps get disabled, never uninstalled, and a protected list keeps critical system apps safe. You can also install apps, move files back and forth, and tweak settings like private DNS."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "This project is a searchable archive of the historical sources about Jesus of Nazareth, from New Testament and non-canonical gospels to Roman documents and archaeology, built as a static site with Python tools. The tools pull every reference out of a research dossier and mirror the source texts. Then they link a citation to a document only when that document actually contains the quoted passage."
+      ]
+    }
+  ]
+}

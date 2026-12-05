@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "5feb8cb9009f8d4f260de566bdfb3029e9c59ba7c21cb02e81cf45ad11406b09",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-05T08:12:57+00:00",
+  "usage": {
+    "prompt_tokens": 4978,
+    "completion_tokens": 11272,
+    "total_tokens": 16250,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7999,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly number 54. 35 trending open-source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "git-ai moves the heavy parts of version control onto a server so coding agents can work on the same repository without each cloning everything. Agents fetch only the files they need while history queries and landing changes happen centrally. You can also plug in your own conflict resolver, including an AI model. It's an independent open-source implementation inspired by Anthropic's Scion design."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "sill puts any Mac window or your whole desktop on your iPhone or iPad. Pair a device once by scanning a code. Then pick windows from a bar and control them with touch, a trackpad, a keyboard, or Apple Pencil. It works over Wi-Fi or a USB cable and away from home through your own VPN like Tailscale. On the folding iPhone Duo, the layout adjusts as you open and close it."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Filee puts a file converter right under your cursor. Hold a key, drag your files and drop them onto a format in the menu that appears. It converts locally and saves results beside the originals so your documents never need uploading. You can batch conversions or watch a folder for incoming files. Some formats need optional engines, which Filee downloads when needed."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Tracely-ai turns failed AI agent runs into regression tests you can run before merging another change. It grades production traces, groups similar failures into issues, and lets you freeze a bad run with its recorded model responses and tool outputs. Those fixtures support repeatable tests without fresh model calls, provided your agent uses its replay integration."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Snitch shows where your computer's network traffic goes and which apps are responsible. Connections appear in a live graph and on a world map, with per-app bandwidth history to help explain what's happening in the background. Traffic records stay on your machine, and even IP geolocation works offline. It visualizes connections and flags suspicious patterns. Blocking traffic still needs a separate firewall."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Open Screen Sharing is a better client for Apple's built-in Mac screen sharing, written in Go and Swift on top of the protocol Apple's own screen sharing app uses. It runs on macOS, iPhone, and iPad, and it can also connect over RDP. It's tuned for both your local network and the internet, including direct Tailscale connections, and adds exclusive mouse control and a debug HUD."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "web-ocean renders a moving ocean in your browser using WebGPU with no game engine or rendering library. Simulated waves form white caps, sunlight glitters across the surface, and a free camera lets you fly over the water. You can adjust wind, swell, and sunset lighting as it runs. The whole scene opens from one self-contained HTML file, though you'll need Chrome with WebGPU and a capable GPU."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "earshot gives coding agents audio feedback they can reason about. It describes sound files, finds moments matching a description, and checks how effects line up with video cuts. An agent can also synthesize effects from code, then revise them using measurements and audio model scores. The core tools run locally on CPU through a CLI or MCP server, though those scores still need a human listening check."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "net-merge combines several internet connections like Wi-Fi, Ethernet, and a phone hotspot, so your apps use all of them at once. It's written in Go and creates a virtual network adapter with no account, no server, and no VPN. Each new connection goes to one of your links, and faster links get more of them. If a link drops, it stops getting new connections until it comes back."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "leanrea gives coding agents a compact guide to inspecting compiled apps with ordinary command-line tools. It routes each file type to a useful first command, then narrows the search through strings, imports, or extracted code. You can trace an Electron feature or check a Go binary's dependencies without an MCP server. It also tells the agent to distinguish what it found from what it inferred."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "tv-vibehack replaces your Android TV's cluttered home screen with a lightweight launcher built around your apps. Give its setup prompt to a coding assistant. Choose your favorites, and it backs things up before disabling unwanted packages over ADB. You get a four-app dock, an app grid, and navigation designed for the remote. Packages stay installed but disabled, and a restore script brings the stock launcher back."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "harness2 improves the setup around an AI agent while keeping the model's weights fixed. It proposes changes to prompts, memory, or tool guidance, tries them on the current task, and combines useful changes by comparing how the runs behaved. Lessons carry forward to later tasks. You can explore alternatives in parallel or refine them sequentially with saved execution evidence to inspect alongside the adopted configuration."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "motion-prompt helps when you can picture an animation but don't know what to call it. It pairs visual samples with names, explanations, and example prompts across motion graphics, camera moves, UI, web effects, and photography. Browse the gallery, pick what you want, and pass those references to your coding AI. There's also a skill for Claude Code and Codex that brings the specs and reference code into your project."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "timestral is Mistral's family of models for forecasting data over time with related signals predicted together. You feed it historical observations, add information you already know about the future, and get a range of possible outcomes rather than one confident-looking number. The inference package runs on CPU or GPU, so you can try it without a dedicated graphics card."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "reason-network lets your coding agent message a teammate's agent directly, even when they use different tools. A small background service on each computer shows who's working in which repository and branch, then routes messages into the right session. It supports tools including Claude Code, Codex, and Cursor, with encrypted connections and queued messages for offline teammates."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "trim-1 is a tiny model that decides which lines of a context an AI agent actually needs for its current question. It's written in pure Go and runs on 712 gradient-boosted trees in a file of about a megabyte, not a neural network. Give it a log, a file, or a tool result along with a query, and it keeps the useful lines in their original order. It marks wherever something was cut."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "yomado is a native macOS app that creates virtual displays for visual AI agents, built only on Apple's own frameworks. Give a task its own named virtual screen, then drag an app like Blender onto it. An agent such as Codex can work there with screenshots, mouse, and keyboard while your main screen stays free. A bundled skill walks the agent through creating the screen, moving the windows, and putting them back afterward."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Hy-Memory gives AI agents a memory system that separates what happened from what's worth reusing. Its working mode stores session facts alongside lessons for future coding tasks. It also keeps a chain of actual code changes, including revisions that summaries can lose. Tencent includes a Python SDK and Memhub, a desktop and command-line tool for recalling history across authorized AI apps."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "opendesk brings support email and website chat into one shared inbox, so your team can assign conversations and see updates live. Its built-in assistant, Ali, drafts replies and answers questions from your knowledge base with support for local models. You can publish a help center alongside it. The self-hosted edition runs the same code as the hosted service, so you can keep support conversations on your own infrastructure."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "c64-hw-simulator lets you break a virtual Commodore 64 one pin at a time and watch what happens. Pull a chip, ground a signal, or disconnect a resistor, then inspect the screen and oscilloscope. The symptoms emerge from simulated board connections and chip behavior. You can explore repair hypotheses without touching a soldering iron, though a matching symptom is only a clue, and some electrical behavior remains approximate."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "binny connects an AI model to reverse engineering tools and turns binary analysis into a report you can review. It reads decompiled functions, strings, and imports, records findings, and saves progress after each step. Local Ghidra support keeps decompilation on your machine, while analysis scripts run in a restricted Docker sandbox without network access."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "frametell turns your notes, PDFs, or a single idea into an animated explainer video. Its director agent drafts a storyboard for your approval, then writes narration, generates a voiceover, and builds the animated pages. You can point at a page and ask for changes before exporting a subtitled MP4. Rendering runs locally, while the model and voice services use your own API keys."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "esp32sim runs ESP32 firmware on your computer or in a browser, so you can test supported projects without plugging in a board. It boots real ROMs and bootloaders with models for displays, buttons, and other peripherals. The desktop version can connect firmware to a virtual Wi-Fi network and real services. Hardware coverage varies by chip, though, and the browser version has no network passthrough."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "mcp-for-blender-pro lets an AI assistant inspect and edit your Blender scene through chat. Ask it to arrange a product display or change materials. Then inspect the result in a viewport preview. You can connect cloud models or local Llama models and expose the same scene tools to an MCP client. Built-in chat includes operation approvals and named undo steps so you can review changes as they happen."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "lucian-uxui-prompt lets you try an interface before asking your coding agent to build it. Browse interactive buttons, charts, or animated website sections. Then copy a prompt containing the working code and instructions for adapting it to your project. You can also take the raw HTML, CSS, and JavaScript yourself. The elements include light and dark themes, keyboard controls, and reduced motion support with no dependencies."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Mayoi is a code editor written in Go that draws its interface directly on the GPU. You can split files into columns, edit with Vim motions, and stage individual changes from the gutter. A built-in terminal uses Ghostty's emulator. Its remote SSH mode is a useful detail. The file explorer, Git, and Search run on the remote host through your system's SSH with nothing extra installed there."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "enclose is a macOS workbench for CAD projects that are built from code, powered by Claude. Open a model in 3D. Click the part you want to change and describe the change in plain words. Claude edits the project's code and rebuilds the model so you see the new version right away. It reads STEP files and runs on both Apple Silicon and Intel Macs."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "SOMA builds 3D parts by talking to a coding agent built on CADQuery. Describe a case, bracket, or mount, and an agent like Claude Code or Codex writes the model as Python. SOMA rebuilds it on every change. You can click, measure, or sketch on the view to point out a problem and send that back to the agent. It checks overhangs and wall thickness, runs strength tests, and exports to STL or STEP."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "anan-iphone-use is ESP32-S3 firmware that turns a small M5Stack stopwatch into an MCP server for controlling an iPhone. The board plugs into the phone over USB-C and shows up as a mouse and keyboard, with AssistiveTouch handling the pointer. Your AI client watches the screen through screen sharing, decides the next step, and calls simple tools like tap, drag, and type."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "coop-anything gives AI coding agents a playbook for adding co-op multiplayer to single-player PC games. An MCP server works out a game's engine from its install folder and checks a directory of more than 230 co-op mods. From there, the agent either finishes an existing mod or reverse engineers the game and builds co-op from scratch. Bots test every build with real game clients over a Steam relay so friends can join with no port forwarding."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "casa-serra starts as a flat architectural floor plan, then builds a house around you as you scroll. The drawing is a slice through the actual 3D model. Scrolling raises the cut, reveals the walls, and takes the camera through the rooms. Materials appear as you enter each space. It uses Three.js with geometry built in code and falls back to images and video on devices that can't render it."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Morrow puts notes and databases in a desktop workspace where each page stays a Markdown file in your own folder. You can open an Obsidian vault or import a Notion export, then organize pages into tables, boards, or calendars. Database values remain readable file properties, so they're accessible outside the app, too. It works offline without an account, with built-in encrypted sync between computers on the same network."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "AI-Scientist-v3, the Agentic Scientist version three of Sakana AI's AI Scientist, turns a short task description into experiments, ablations, and a written paper, all driven by coding agents. The agents propose ideas, run experiments in Docker containers, and score the results against the task's rubric, then try again. After that come baselines, a sealed final evaluation, analysis, and the paper itself."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Most peer-to-peer file tools make you trade one-time codes every single time you want to move a file. flipflop pairs your devices once and keeps a persistent trusted tunnel open between them. It routes transfers over Bluetooth, local Wi-Fi, or straight across the internet with automatic NAT hole punching. You can push files or clipboard text between Linux, macOS, Windows, and Android whenever you want. No re-pairing required."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "parin is a simple 2D game engine for the D programming language. It aims for the space between a small library and a full engine like Godot. You write one function that runs every frame, and you're free to structure the rest of your game however you like. It comes with pixel-perfect physics, a dialogue system, animation from texture atlases, and tile maps."
+      ]
+    }
+  ]
+}
