@@ -1,0 +1,1037 @@
+{
+  "schema_version": 1,
+  "id": "OQSoyClWaAs",
+  "title": "GitHub Trending Weekly #63: keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon, gora, walle",
+  "url": "https://www.youtube.com/watch?v=OQSoyClWaAs",
+  "channel_id": "UC9Rrud-8CaHokDtK9FszvRg",
+  "published": "2026-12-07",
+  "duration": 898,
+  "word_count": 2360,
+  "provenance": {
+    "language": "und",
+    "caption_kind": "unknown",
+    "fetched_at": "2026-12-08T18:48:36+00:00",
+    "metadata_sha256": "695a8fc17050d06ac217011599e6d26081487a45752c8220ce1a342437e13064",
+    "captions_sha256": "c71f055b6320259b9d6f6344cbb6ea61dc5130e86a9647a07a36848e26f337b6",
+    "cleanup_version": "2"
+  },
+  "sections": [
+    {
+      "start": 0,
+      "title": "Introduction",
+      "repositories": [],
+      "id": "s001",
+      "end": 11,
+      "paragraphs": [
+        "Welcome back to GitHub awesome. This is GitHub trending weekly number 63. 35 trending open source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "start": 11,
+      "title": "keystone",
+      "repositories": [
+        "https://github.com/seeARMS/keystone"
+      ],
+      "id": "s002",
+      "end": 33,
+      "paragraphs": [
+        "Keystone lets you search your security footage in plain English right inside UniFi Protect. Run it on a computer you already own and Protect recognizes it as a virtual AI key. Type red car today into the search bar or use a photo to find matching events. Search runs locally on your CPU and an optional vision model can describe what happened in each clip."
+      ]
+    },
+    {
+      "start": 33,
+      "title": "scarlet",
+      "repositories": [
+        "https://github.com/Forward-Future/scarlet"
+      ],
+      "id": "s003",
+      "end": 58,
+      "paragraphs": [
+        "Scarlet is an open- source desktop video editor you can direct in plain English. If you recorded the same intro three times, highlight the passage in the transcript and ask Scarlet to keep the last take and trim the pause before it. Play both versions to hear whether the cut sounds natural. Scarlet only rerenders the seconds around the edit and your original footage stays untouched."
+      ]
+    },
+    {
+      "start": 58,
+      "title": "tui",
+      "repositories": [
+        "https://github.com/vercel-labs/tui"
+      ],
+      "id": "s004",
+      "end": 85,
+      "paragraphs": [
+        "TUI is a Versel Labs experiment for building fast terminal apps in Typescript. You write one view function that draws the whole screen from your state and Tui handles keys, mouse, paste, unicode widths, and screen diff. It ships list boxes, tables, tabs, dialogues, charts, and even shaders. plus an MCP server that lets an agent drive a running app. Compiled to native, the team says it starts in about two milliseconds."
+      ]
+    },
+    {
+      "start": 85,
+      "title": "vibeOS",
+      "repositories": [
+        "https://github.com/DimitriFourny/vibeOS"
+      ],
+      "id": "s005",
+      "end": 113,
+      "paragraphs": [
+        "Vibos is an experimental ARM 64 operating system that according to its creator, AI agents wrote from scratch in Rust in 4 days. A human set the direction and a coordinator model reviewed changes and tested them in QMU. It runs only in that emulator, but its 10.8 8 m system image fits a graphical desktop, 42 programs, and even a coding agent that asks permission before editing files or running commands."
+      ]
+    },
+    {
+      "start": 113,
+      "title": "dictator-win",
+      "repositories": [
+        "https://github.com/sarvarbekabdupattoyev/dictator-win"
+      ],
+      "id": "s006",
+      "end": 136,
+      "paragraphs": [
+        "Dictator for Windows pairs voice typing with an AI assistant that can work across your PC and Telegram. Whisper transcribes speech locally and types it into the app you're using. You can also chat with the Hermes agent through your own Telegram bot. Ask it to draft a reply and set its permissions so it can read messages on its own, but needs your approval to send one."
+      ]
+    },
+    {
+      "start": 136,
+      "title": "Lyra",
+      "repositories": [
+        "https://github.com/luka0x12/Lyra"
+      ],
+      "id": "s007",
+      "end": 164,
+      "paragraphs": [
+        "Lyra is a 326 million parameter language model that a 14-year-old developer in Serbia trained from scratch on a single RTX 3060Ti. The run took about 180 hours and covered 6.4 billion tokens. The developer published the training code and documented the bugs along the way, including a restart that costs 10 hours of work. You can download the finished model and chat with it in your terminal."
+      ]
+    },
+    {
+      "start": 164,
+      "title": "pixelcore",
+      "repositories": [
+        "https://github.com/xikhar/pixelcore"
+      ],
+      "id": "s008",
+      "end": 190,
+      "paragraphs": [
+        "Pixel Core gives coding agents a WebGL engine for making pixel art games and animations. Give it a photo of your street and ask for a 6-second loop at dawn. The agent builds the scene in layers, and the engine calculates shadows and reflections before matching each frame to your color palette. You can preview the loop in a browser, check where it repeats, and export it as a GIF or MP4."
+      ]
+    },
+    {
+      "start": 190,
+      "title": "weavon",
+      "repositories": [
+        "https://github.com/weavon/weavon"
+      ],
+      "id": "s009",
+      "end": 214,
+      "paragraphs": [
+        "We document converter written in Rust that fits in a single executable. Write a book in Markdown, pull in a table from a spreadsheet, and build PDF, EPUB, Word, and HTML editions from the same project. Its built-in PDF engine renders equations and diagrams, and its pandock compatibility mode lets you keep using familiar commands and filters in your publishing scripts."
+      ]
+    },
+    {
+      "start": 214,
+      "title": "gora",
+      "repositories": [
+        "https://github.com/coytx/gora"
+      ],
+      "id": "s010",
+      "end": 239,
+      "paragraphs": [
+        "Gora is a self-hosted workspace for running coding agents in parallel. Give Claude code a bug to fix and codeex a feature to build. Each task can use its own git work tree so both agents can edit the same project independently. Close the app and they keep working on your server. When you return, the taskboard shows who needs an answer and which changes are ready to review. Open Daytona turns time on a shared slurm cluster into a pool of Linux sandboxes"
+      ]
+    },
+    {
+      "start": 239,
+      "title": "open-daytona",
+      "repositories": [
+        "https://github.com/andylizf/open-daytona"
+      ],
+      "id": "s011",
+      "end": 263,
+      "paragraphs": [
+        "for training AI agents. Point the Daytona Python SDK at your cluster, and each agent can start a sandbox, run commands, and discard it when the task is done. The sandboxes run under your regular user account using G Visor. When the cluster is busy, new requests wait until CPU capacity frees up. Bolt OS is a hobby operating system built from scratch in C and Assembly. Boot it in a"
+      ]
+    },
+    {
+      "start": 263,
+      "title": "boltossource",
+      "repositories": [
+        "https://github.com/adriantips/boltossource"
+      ],
+      "id": "s012",
+      "end": 287,
+      "paragraphs": [
+        "virtual machine and you get a graphical desktop where you can write a C program, compile it, and step through it in the built-in debugger. Its browser loads HTTPS sites over its own network stack. And the desktop ships with more than 40 apps, including Doom and a Game Boy emulator."
+      ]
+    },
+    {
+      "start": 287,
+      "title": "walle",
+      "repositories": [
+        "https://github.com/sidharthrajaram/walle"
+      ],
+      "id": "s013",
+      "end": 311,
+      "paragraphs": [
+        "Wall-E helps you reclaim disk space on your Mac after clawed code or codecs leaves behind old snapshots, temporary clones, and git work trees. Every 10 minutes, it updates a menu bar estimate of how much space you could free. Open a review to see what each item is, how big it is, and why wall flagged it. You choose what to delete, and it remembers which folders to protect."
+      ]
+    },
+    {
+      "start": 311,
+      "title": "ebpfos",
+      "repositories": [
+        "https://github.com/eunomia-bpf/ebpfos"
+      ],
+      "id": "s014",
+      "end": 338,
+      "paragraphs": [
+        "Ebos is a research prototype that lets one service on a Linux machine try a kernel change while its neighbors use the original code. It compiles Linux kernel functions into ebpf components and can switch versions while applications are running. In one test, changing how theuler woke up postgraql push throughput from about 34,000 to 40,500 transactions per second."
+      ]
+    },
+    {
+      "start": 338,
+      "title": "openboard",
+      "repositories": [
+        "https://github.com/igorsyrbu/openboard"
+      ],
+      "id": "s015",
+      "end": 362,
+      "paragraphs": [
+        "Openboard is a native Mac project manager that lets you and your coding agent use the same canban board. Ask codeex to add a card for a broken footer link. Label it as a bug and move it into progress. The card updates within a second and its history shows what changed and when. Openboard stores your projects in one SQLite file on your Mac and makes a daily JSON backup."
+      ]
+    },
+    {
+      "start": 362,
+      "title": "ari",
+      "repositories": [
+        "https://github.com/nichochar/ari"
+      ],
+      "id": "s016",
+      "end": 387,
+      "paragraphs": [
+        "Ari is an AI tutor for people who like working things out on paper. Tell it you want to learn physics in 20 minute sessions and it builds lessons and exercises around that goal. Work through a problem in your notebook. Then share a photo of the page for feedback on your steps. Ari can also draw an interactive graph so you can change a variable and ask why the curve moved."
+      ]
+    },
+    {
+      "start": 387,
+      "title": "designs.here",
+      "repositories": [
+        "https://github.com/designs-here/designs.here"
+      ],
+      "id": "s017",
+      "end": 412,
+      "paragraphs": [
+        "Designs. Here is a library of interface designs for React, HTML, and Figma, ranging from individual toggles to whole page sections and email templates. Pick a pricing section, switch it to dark mode, and try your brand color. The live preview runs the same code you copy into your project. You can also connect your coding agent through MCP and ask it to find and add a design for you."
+      ]
+    },
+    {
+      "start": 412,
+      "title": "HireReady",
+      "repositories": [
+        "https://github.com/Charliecl-Lau/HireReady"
+      ],
+      "id": "s018",
+      "end": 437,
+      "paragraphs": [
+        "Hireer Ready gives your AI agent a way to review your resume against public profiles from 50 people at a similar career stage. Its report goes bullet by bullet. If you wrote improved on boarding, it can ask what you changed and how you knew it worked. Once you confirm those details, it uses them to rewrite the bullet and exports your revised resume as an editable Word document."
+      ]
+    },
+    {
+      "start": 437,
+      "title": "tetheron",
+      "repositories": [
+        "https://github.com/tetheron/tetheron"
+      ],
+      "id": "s019",
+      "end": 463,
+      "paragraphs": [
+        "Tetheron lets you use your Android phone from your Linux desktop. Scan a QR code to pair them over your local network, and you can reply to texts, copy something on one device and paste it on the other, or drag a photo straight from your phone's gallery onto your desktop with a one-time USB debugging setup. You can also open phone apps in separate windows and use them with your keyboard and mouse. Design"
+      ]
+    },
+    {
+      "start": 463,
+      "title": "designtaste",
+      "repositories": [
+        "https://github.com/ethanplusai/designtaste"
+      ],
+      "id": "s020",
+      "end": 486,
+      "paragraphs": [
+        "Taste gives you and your coding agent a shared gallery of real websites to use as design references. Pick a few pages with the layout or typography you want. Save them to a mood board and give its ID to claude code or codeex. Through the project's MCP server, your agent can inspect the screenshots and design notes before it writes the CSS."
+      ]
+    },
+    {
+      "start": 486,
+      "title": "ConnectChats",
+      "repositories": [
+        "https://github.com/ConnectChats/ConnectChats"
+      ],
+      "id": "s021",
+      "end": 512,
+      "paragraphs": [
+        "Connect chats connects your chat apps to AI tools. Its public repo shows what happens to a message along the way. The Go backend receives the text and encrypts it before saving it. When you sign in with your pass key or authorize an AI app, a Cloudflare worker can decrypt the messages you request. A copied database still exposes contact names and timestamps, but the message text stays encrypted."
+      ]
+    },
+    {
+      "start": 512,
+      "title": "willphan-skills",
+      "repositories": [
+        "https://github.com/willdphan/willphan-skills"
+      ],
+      "id": "s022",
+      "end": 540,
+      "paragraphs": [
+        "Wilfan skills is a collection of agent skills for making and showing interface work. And its first skill is UI wireframe reveal. Give it a Figma frame or a still image and it renders an 8-second clip where the wireframe draws itself. Some pieces rise out as glass and the finished UI settles with its loader still moving. Frames are rendered one by one in headless Chrome. Output is 1080p at 60 frames per second."
+      ]
+    },
+    {
+      "start": 540,
+      "title": "lakeserve",
+      "repositories": [
+        "https://github.com/contrastdata/lakeserve"
+      ],
+      "id": "s023",
+      "end": 565,
+      "paragraphs": [
+        "Lakeserve is a Rustbased SQL engine that lets you query parquet, CSV, and JSON files directly from your terminal without running a database server. With one command, it becomes a local database backed by Apache iceberg. Existing PISpark clients can connect through Spark Connect without changing their code. You can also deploy it across multiple workers for larger workloads."
+      ]
+    },
+    {
+      "start": 565,
+      "title": "rust-blender-mcp",
+      "repositories": [
+        "https://github.com/EL4CTEO/rust-blender-mcp"
+      ],
+      "id": "s024",
+      "end": 594,
+      "paragraphs": [
+        "Rust Blender MCP is an MCP server written in Rust that lets an AI assistant control Blender through 26 type tools. So the model rarely has to write Python. It covers modeling, materials, UVs, baking, animation, rendering, and export. Every change is a transaction with one undo step, a scene diff in the reply, and roll back if it fails. The author measured a Python line at 2.6 6 milliseconds against 53 for an existing Blender MCP."
+      ]
+    },
+    {
+      "start": 594,
+      "title": "frex",
+      "repositories": [
+        "https://github.com/antonarhipov/frex"
+      ],
+      "id": "s025",
+      "end": 621,
+      "paragraphs": [
+        "FX brings an Intelligj style project explorer directly into the Rex terminal so you can review what your coding agent is doing without interrupting it. Modified files are color-coded by git status with added and deleted line counts. You can compare an entire branch against main, inspect individual diffs, preview markdown, and edit files in place. Everything stays inside the same terminal tab while your agent keeps working."
+      ]
+    },
+    {
+      "start": 621,
+      "title": "esp32-euicc",
+      "repositories": [
+        "https://github.com/cyyself/esp32-euicc"
+      ],
+      "id": "s026",
+      "end": 647,
+      "paragraphs": [
+        "SP32 EUICC turns an ESP32 S3 microcontroller into an ESIM, implementing the GSMA consumer EUICC standard in Rust. Wired to a phone, modem or card reader SIM contacts, it lets a profile manager download, enable, and delete profiles like a real ESIM. It ships with a public GSMA test certificates, so it works with test servers and your own setup, while commercial operators refuse it. Pawn is a chess transformer with just 940,000 parameters that picks its next move in a"
+      ]
+    },
+    {
+      "start": 647,
+      "title": "pawn",
+      "repositories": [
+        "https://github.com/d3xvn/pawn"
+      ],
+      "id": "s027",
+      "end": 673,
+      "paragraphs": [
+        "single forward pass without exploring possible future moves. It learns chess geometry through attention patterns and was trained on 180 million positions in about 10 hours on an M4 Pro MacBook. The developer reports 74.6% 6% accuracy on DeepMind's chess puzzle benchmark."
+      ]
+    },
+    {
+      "start": 673,
+      "title": "wasmdroid",
+      "repositories": [
+        "https://github.com/Aditya1404Sal/wasmdroid"
+      ],
+      "id": "s028",
+      "end": 698,
+      "paragraphs": [
+        "WAMDroid runs Android 17 directly inside your browser using a real Linux kernel compiled to web assembly. ARM 64 instructions are translated on the fly while Android's graphics are rendered through WebGL2. You can drop in an APK and run it locally without installing an emulator or renting a cloud phone. The browser caches the system image for subsequent visits."
+      ]
+    },
+    {
+      "start": 698,
+      "title": "Tokedex",
+      "repositories": [
+        "https://github.com/ArtificialAnalysis/Tokedex"
+      ],
+      "id": "s029",
+      "end": 724,
+      "paragraphs": [
+        "Tokidex is a self-hosted AI gateway from artificial analysis that routes requests across different model providers through a single API. You can automatically select the cheapest model that meets a specific intelligence benchmark or prioritize inference speed instead. It works with clawed code, codecs, and cursor, tracks request traces locally, and lets you set spending limits for individual teams."
+      ]
+    },
+    {
+      "start": 724,
+      "title": "ascii-reef",
+      "repositories": [
+        "https://github.com/a0s/ascii-reef"
+      ],
+      "id": "s030",
+      "end": 747,
+      "paragraphs": [
+        "Ask Reef is a Mac OS screen saver showing a clownfish in a sea anemone drawn entirely in text characters with a generated ambient soundtrack. It's written in Swift with a depth buffered rasterizer that draws into character cells and a metal shader for the glow. Now and then the fish swims up, looks at you, and heads back. And every display gets its own fish."
+      ]
+    },
+    {
+      "start": 747,
+      "title": "audio-extractor",
+      "repositories": [
+        "https://github.com/ojytebuwolakoru/audio-extractor"
+      ],
+      "id": "s031",
+      "end": 772,
+      "paragraphs": [
+        "Audio Extractor lets you pull the soundtrack from a local video directly inside Chrome. Drop in a recording. Choose MP3, wave, or M4A, and adjust the bit rate if needed. You can preview the video and extract a specific section by setting the start and end times. Everything runs offline without uploading your recordings to a server. The current input limit is 128 MBs per video."
+      ]
+    },
+    {
+      "start": 772,
+      "title": "claude-wrapped",
+      "repositories": [
+        "https://github.com/nateherkai/claude-wrapped"
+      ],
+      "id": "s032",
+      "end": 795,
+      "paragraphs": [
+        "Claude wrapped is a clawed code skill that turns your year of clawed history into a tap through year in review in the style of Spotify wrapped. Type the command and it scans the history already on your computer. Then builds an HTML page with your hours, top model, most used skills, and biggest day, plus a soundtrack. It ends with a vertical share card."
+      ]
+    },
+    {
+      "start": 795,
+      "title": "jolteon",
+      "repositories": [
+        "https://github.com/wrong-nebula/jolteon"
+      ],
+      "id": "s033",
+      "end": 822,
+      "paragraphs": [
+        "Jolon is a headless Rust 3D renderer built for AI agents, compiling to a roughly 1 megabyte CPU binary with zero crate dependencies or a 479 kilobyte web assembly bundle. It ships with an MCP server, a pipe DSL open PBR path tracing, and optional Metal and Vulcan GPU backends. In the repo's M1 benchmarks, a cold start 124 square still finishes in 348 milliseconds on CPU."
+      ]
+    },
+    {
+      "start": 822,
+      "title": "go-anything",
+      "repositories": [
+        "https://github.com/boracomet/go-anything"
+      ],
+      "id": "s034",
+      "end": 845,
+      "paragraphs": [
+        "Go anything helps coding agents migrate existing applications to Go without rewriting everything at once. It profiles your application, identifies expensive functions, and records their original behavior before handing the migration to clawed code or codeex. Each rewritten component must reproduce the recorded results before it replaces the original."
+      ]
+    },
+    {
+      "start": 845,
+      "title": "rtm",
+      "repositories": [
+        "https://github.com/dofastted/rtm"
+      ],
+      "id": "s035",
+      "end": 870,
+      "paragraphs": [
+        "Rust task manager replaces the default Windows task manager with a lightweight Rust executable. It keeps process information updated in the background, so there's less work to do when you open it during a system slowdown. A taskbar icon displays live CPU, memory, GPU, and disk usage. You can suspend processes, manage startup applications, and restore the original task manager anytime."
+      ]
+    },
+    {
+      "start": 870,
+      "title": "cosprite",
+      "repositories": [
+        "https://github.com/gracelungu/cosprite"
+      ],
+      "id": "s036",
+      "end": 898,
+      "paragraphs": [
+        "Cost is a local pixel art sprite editor where Claude Code, Codeex, or Gemini CLI does the drawing. The agent designs and animates art right in your project folder, and Cosbrite shows it in an editor with layers, frames, onion skin, a timeline, and undo. It exports PGs, sprite sheets, and GIFs with layouts for GDOTe, Unity, Unreal, and Phaser. It uses your own CLI signin and never asks for API keys. [music]"
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Welcome back to GitHub awesome. This is GitHub trending weekly number 63. 35 trending open source projects on GitHub right now. Let's go."
+    },
+    {
+      "start": 11.0,
+      "end": 11.0,
+      "text": "Keystone lets you search your security footage in plain English right inside UniFi Protect. Run it on a computer you"
+    },
+    {
+      "start": 17.0,
+      "end": 17.0,
+      "text": "already own and Protect recognizes it as a virtual AI key. Type red car today into the search bar or use a photo to"
+    },
+    {
+      "start": 25.0,
+      "end": 25.0,
+      "text": "find matching events. Search runs locally on your CPU and an optional vision model can describe what happened in each clip."
+    },
+    {
+      "start": 33.0,
+      "end": 33.0,
+      "text": "Scarlet is an open- source desktop video editor you can direct in plain English."
+    },
+    {
+      "start": 39.0,
+      "end": 39.0,
+      "text": "If you recorded the same intro three times, highlight the passage in the transcript and ask Scarlet to keep the last take and trim the pause before it."
+    },
+    {
+      "start": 48.0,
+      "end": 48.0,
+      "text": "Play both versions to hear whether the cut sounds natural. Scarlet only rerenders the seconds around the edit and your original footage stays untouched."
+    },
+    {
+      "start": 58.0,
+      "end": 58.0,
+      "text": "TUI is a Versel Labs experiment for building fast terminal apps in Typescript. You write one view function that draws the whole screen from your"
+    },
+    {
+      "start": 65.0,
+      "end": 65.0,
+      "text": "state and Tui handles keys, mouse, paste, unicode widths, and screen diff."
+    },
+    {
+      "start": 71.0,
+      "end": 71.0,
+      "text": "It ships list boxes, tables, tabs, dialogues, charts, and even shaders."
+    },
+    {
+      "start": 76.0,
+      "end": 76.0,
+      "text": "plus an MCP server that lets an agent drive a running app. Compiled to native, the team says it starts in about two milliseconds."
+    },
+    {
+      "start": 85.0,
+      "end": 85.0,
+      "text": "Vibos is an experimental ARM 64 operating system that according to its creator, AI agents wrote from scratch in"
+    },
+    {
+      "start": 92.0,
+      "end": 92.0,
+      "text": "Rust in 4 days. A human set the direction and a coordinator model reviewed changes and tested them in QMU."
+    },
+    {
+      "start": 100.0,
+      "end": 100.0,
+      "text": "It runs only in that emulator, but its 10.8 8 m system image fits a graphical desktop, 42 programs, and even a coding"
+    },
+    {
+      "start": 108.0,
+      "end": 108.0,
+      "text": "agent that asks permission before editing files or running commands."
+    },
+    {
+      "start": 113.0,
+      "end": 113.0,
+      "text": "Dictator for Windows pairs voice typing with an AI assistant that can work across your PC and Telegram. Whisper"
+    },
+    {
+      "start": 120.0,
+      "end": 120.0,
+      "text": "transcribes speech locally and types it into the app you're using. You can also chat with the Hermes agent through your own Telegram bot. Ask it to draft a"
+    },
+    {
+      "start": 129.0,
+      "end": 129.0,
+      "text": "reply and set its permissions so it can read messages on its own, but needs your approval to send one."
+    },
+    {
+      "start": 136.0,
+      "end": 136.0,
+      "text": "Lyra is a 326 million parameter language model that a 14-year-old developer in Serbia trained from scratch on a single RTX 3060Ti."
+    },
+    {
+      "start": 147.0,
+      "end": 147.0,
+      "text": "The run took about 180 hours and covered 6.4 billion tokens. The developer published the training code and"
+    },
+    {
+      "start": 154.0,
+      "end": 154.0,
+      "text": "documented the bugs along the way, including a restart that costs 10 hours of work. You can download the finished model and chat with it in your terminal."
+    },
+    {
+      "start": 164.0,
+      "end": 164.0,
+      "text": "Pixel Core gives coding agents a WebGL engine for making pixel art games and animations. Give it a photo of your"
+    },
+    {
+      "start": 171.0,
+      "end": 171.0,
+      "text": "street and ask for a 6-second loop at dawn. The agent builds the scene in layers, and the engine calculates shadows and reflections before matching"
+    },
+    {
+      "start": 180.0,
+      "end": 180.0,
+      "text": "each frame to your color palette. You can preview the loop in a browser, check where it repeats, and export it as a GIF or MP4."
+    },
+    {
+      "start": 190.0,
+      "end": 190.0,
+      "text": "We document converter written in Rust that fits in a single executable. Write a book in Markdown, pull in a table from"
+    },
+    {
+      "start": 197.0,
+      "end": 197.0,
+      "text": "a spreadsheet, and build PDF, EPUB, Word, and HTML editions from the same project. Its built-in PDF engine renders"
+    },
+    {
+      "start": 205.0,
+      "end": 205.0,
+      "text": "equations and diagrams, and its pandock compatibility mode lets you keep using familiar commands and filters in your publishing scripts."
+    },
+    {
+      "start": 214.0,
+      "end": 214.0,
+      "text": "Gora is a self-hosted workspace for running coding agents in parallel. Give Claude code a bug to fix and codeex a"
+    },
+    {
+      "start": 222.0,
+      "end": 222.0,
+      "text": "feature to build. Each task can use its own git work tree so both agents can edit the same project independently."
+    },
+    {
+      "start": 229.0,
+      "end": 229.0,
+      "text": "Close the app and they keep working on your server. When you return, the taskboard shows who needs an answer and"
+    },
+    {
+      "start": 236.0,
+      "end": 236.0,
+      "text": "which changes are ready to review. Open Daytona turns time on a shared slurm cluster into a pool of Linux sandboxes"
+    },
+    {
+      "start": 243.0,
+      "end": 243.0,
+      "text": "for training AI agents. Point the Daytona Python SDK at your cluster, and each agent can start a sandbox, run commands, and discard it when the task"
+    },
+    {
+      "start": 252.0,
+      "end": 252.0,
+      "text": "is done. The sandboxes run under your regular user account using G Visor. When the cluster is busy, new requests wait"
+    },
+    {
+      "start": 260.0,
+      "end": 260.0,
+      "text": "until CPU capacity frees up. Bolt OS is a hobby operating system built from scratch in C and Assembly. Boot it in a"
+    },
+    {
+      "start": 269.0,
+      "end": 269.0,
+      "text": "virtual machine and you get a graphical desktop where you can write a C program, compile it, and step through it in the built-in debugger. Its browser loads HTTPS sites over its own network stack."
+    },
+    {
+      "start": 281.0,
+      "end": 281.0,
+      "text": "And the desktop ships with more than 40 apps, including Doom and a Game Boy emulator."
+    },
+    {
+      "start": 287.0,
+      "end": 287.0,
+      "text": "Wall-E helps you reclaim disk space on your Mac after clawed code or codecs leaves behind old snapshots, temporary clones, and git work trees. Every 10"
+    },
+    {
+      "start": 297.0,
+      "end": 297.0,
+      "text": "minutes, it updates a menu bar estimate of how much space you could free. Open a review to see what each item is, how big"
+    },
+    {
+      "start": 304.0,
+      "end": 304.0,
+      "text": "it is, and why wall flagged it. You choose what to delete, and it remembers which folders to protect."
+    },
+    {
+      "start": 311.0,
+      "end": 311.0,
+      "text": "Ebos is a research prototype that lets one service on a Linux machine try a kernel change while its neighbors use"
+    },
+    {
+      "start": 318.0,
+      "end": 318.0,
+      "text": "the original code. It compiles Linux kernel functions into ebpf components and can switch versions while"
+    },
+    {
+      "start": 325.0,
+      "end": 325.0,
+      "text": "applications are running. In one test, changing how theuler woke up postgraql push throughput from about 34,000 to 40,500 transactions per second."
+    },
+    {
+      "start": 338.0,
+      "end": 338.0,
+      "text": "Openboard is a native Mac project manager that lets you and your coding agent use the same canban board. Ask"
+    },
+    {
+      "start": 345.0,
+      "end": 345.0,
+      "text": "codeex to add a card for a broken footer link. Label it as a bug and move it into progress. The card updates within a"
+    },
+    {
+      "start": 352.0,
+      "end": 352.0,
+      "text": "second and its history shows what changed and when. Openboard stores your projects in one SQLite file on your Mac and makes a daily JSON backup."
+    },
+    {
+      "start": 362.0,
+      "end": 362.0,
+      "text": "Ari is an AI tutor for people who like working things out on paper. Tell it you want to learn physics in 20 minute"
+    },
+    {
+      "start": 369.0,
+      "end": 369.0,
+      "text": "sessions and it builds lessons and exercises around that goal. Work through a problem in your notebook. Then share a"
+    },
+    {
+      "start": 377.0,
+      "end": 377.0,
+      "text": "photo of the page for feedback on your steps. Ari can also draw an interactive graph so you can change a variable and ask why the curve moved."
+    },
+    {
+      "start": 387.0,
+      "end": 387.0,
+      "text": "Designs. Here is a library of interface designs for React, HTML, and Figma, ranging from individual toggles to whole"
+    },
+    {
+      "start": 395.0,
+      "end": 395.0,
+      "text": "page sections and email templates. Pick a pricing section, switch it to dark mode, and try your brand color. The live"
+    },
+    {
+      "start": 403.0,
+      "end": 403.0,
+      "text": "preview runs the same code you copy into your project. You can also connect your coding agent through MCP and ask it to find and add a design for you."
+    },
+    {
+      "start": 412.0,
+      "end": 412.0,
+      "text": "Hireer Ready gives your AI agent a way to review your resume against public profiles from 50 people at a similar"
+    },
+    {
+      "start": 419.0,
+      "end": 419.0,
+      "text": "career stage. Its report goes bullet by bullet. If you wrote improved on boarding, it can ask what you changed"
+    },
+    {
+      "start": 426.0,
+      "end": 426.0,
+      "text": "and how you knew it worked. Once you confirm those details, it uses them to rewrite the bullet and exports your revised resume as an editable Word document."
+    },
+    {
+      "start": 437.0,
+      "end": 437.0,
+      "text": "Tetheron lets you use your Android phone from your Linux desktop."
+    },
+    {
+      "start": 441.0,
+      "end": 441.0,
+      "text": "Scan a QR code to pair them over your local network, and you can reply to texts, copy something on one device and"
+    },
+    {
+      "start": 449.0,
+      "end": 449.0,
+      "text": "paste it on the other, or drag a photo straight from your phone's gallery onto your desktop with a one-time USB"
+    },
+    {
+      "start": 456.0,
+      "end": 456.0,
+      "text": "debugging setup. You can also open phone apps in separate windows and use them with your keyboard and mouse. Design"
+    },
+    {
+      "start": 464.0,
+      "end": 464.0,
+      "text": "Taste gives you and your coding agent a shared gallery of real websites to use as design references. Pick a few pages with the layout or typography you want."
+    },
+    {
+      "start": 473.0,
+      "end": 473.0,
+      "text": "Save them to a mood board and give its ID to claude code or codeex. Through the project's MCP server, your agent can"
+    },
+    {
+      "start": 480.0,
+      "end": 480.0,
+      "text": "inspect the screenshots and design notes before it writes the CSS."
+    },
+    {
+      "start": 486.0,
+      "end": 486.0,
+      "text": "Connect chats connects your chat apps to AI tools. Its public repo shows what happens to a message along the way. The"
+    },
+    {
+      "start": 493.0,
+      "end": 493.0,
+      "text": "Go backend receives the text and encrypts it before saving it. When you sign in with your pass key or authorize an AI app, a Cloudflare worker can"
+    },
+    {
+      "start": 502.0,
+      "end": 502.0,
+      "text": "decrypt the messages you request. A copied database still exposes contact names and timestamps, but the message text stays encrypted."
+    },
+    {
+      "start": 512.0,
+      "end": 512.0,
+      "text": "Wilfan skills is a collection of agent skills for making and showing interface work. And its first skill is UI wireframe reveal."
+    },
+    {
+      "start": 521.0,
+      "end": 521.0,
+      "text": "Give it a Figma frame or a still image and it renders an 8-second clip where the wireframe draws itself. Some pieces"
+    },
+    {
+      "start": 528.0,
+      "end": 528.0,
+      "text": "rise out as glass and the finished UI settles with its loader still moving."
+    },
+    {
+      "start": 533.0,
+      "end": 533.0,
+      "text": "Frames are rendered one by one in headless Chrome. Output is 1080p at 60 frames per second."
+    },
+    {
+      "start": 540.0,
+      "end": 540.0,
+      "text": "Lakeserve is a Rustbased SQL engine that lets you query parquet, CSV, and JSON files directly from your terminal"
+    },
+    {
+      "start": 548.0,
+      "end": 548.0,
+      "text": "without running a database server. With one command, it becomes a local database backed by Apache iceberg. Existing"
+    },
+    {
+      "start": 556.0,
+      "end": 556.0,
+      "text": "PISpark clients can connect through Spark Connect without changing their code. You can also deploy it across multiple workers for larger workloads."
+    },
+    {
+      "start": 565.0,
+      "end": 565.0,
+      "text": "Rust Blender MCP is an MCP server written in Rust that lets an AI assistant control Blender through 26 type tools. So the model rarely has to"
+    },
+    {
+      "start": 573.0,
+      "end": 573.0,
+      "text": "write Python. It covers modeling, materials, UVs, baking, animation, rendering, and export. Every change is a"
+    },
+    {
+      "start": 581.0,
+      "end": 581.0,
+      "text": "transaction with one undo step, a scene diff in the reply, and roll back if it fails. The author measured a Python line"
+    },
+    {
+      "start": 588.0,
+      "end": 588.0,
+      "text": "at 2.6 6 milliseconds against 53 for an existing Blender MCP."
+    },
+    {
+      "start": 594.0,
+      "end": 594.0,
+      "text": "FX brings an Intelligj style project explorer directly into the Rex terminal so you can review what your coding agent is doing without interrupting it."
+    },
+    {
+      "start": 603.0,
+      "end": 603.0,
+      "text": "Modified files are color-coded by git status with added and deleted line counts. You can compare an entire branch"
+    },
+    {
+      "start": 610.0,
+      "end": 610.0,
+      "text": "against main, inspect individual diffs, preview markdown, and edit files in place. Everything stays inside the same"
+    },
+    {
+      "start": 618.0,
+      "end": 618.0,
+      "text": "terminal tab while your agent keeps working."
+    },
+    {
+      "start": 622.0,
+      "end": 622.0,
+      "text": "SP32 EUICC turns an ESP32 S3 microcontroller into an ESIM, implementing the GSMA consumer EUICC"
+    },
+    {
+      "start": 630.0,
+      "end": 630.0,
+      "text": "standard in Rust. Wired to a phone, modem or card reader SIM contacts, it lets a profile manager download, enable,"
+    },
+    {
+      "start": 637.0,
+      "end": 637.0,
+      "text": "and delete profiles like a real ESIM. It ships with a public GSMA test certificates, so it works with test servers and your own setup, while"
+    },
+    {
+      "start": 645.0,
+      "end": 645.0,
+      "text": "commercial operators refuse it. Pawn is a chess transformer with just 940,000 parameters that picks its next move in a"
+    },
+    {
+      "start": 654.0,
+      "end": 654.0,
+      "text": "single forward pass without exploring possible future moves. It learns chess geometry through attention patterns and"
+    },
+    {
+      "start": 661.0,
+      "end": 661.0,
+      "text": "was trained on 180 million positions in about 10 hours on an M4 Pro MacBook. The"
+    },
+    {
+      "start": 667.0,
+      "end": 667.0,
+      "text": "developer reports 74.6% 6% accuracy on DeepMind's chess puzzle benchmark."
+    },
+    {
+      "start": 673.0,
+      "end": 673.0,
+      "text": "WAMDroid runs Android 17 directly inside your browser using a real Linux kernel compiled to web assembly. ARM 64"
+    },
+    {
+      "start": 681.0,
+      "end": 681.0,
+      "text": "instructions are translated on the fly while Android's graphics are rendered through WebGL2."
+    },
+    {
+      "start": 687.0,
+      "end": 687.0,
+      "text": "You can drop in an APK and run it locally without installing an emulator or renting a cloud phone. The browser caches the system image for subsequent visits."
+    },
+    {
+      "start": 698.0,
+      "end": 698.0,
+      "text": "Tokidex is a self-hosted AI gateway from artificial analysis that routes requests across different model providers through"
+    },
+    {
+      "start": 705.0,
+      "end": 705.0,
+      "text": "a single API. You can automatically select the cheapest model that meets a specific intelligence benchmark or"
+    },
+    {
+      "start": 712.0,
+      "end": 712.0,
+      "text": "prioritize inference speed instead. It works with clawed code, codecs, and cursor, tracks request traces locally,"
+    },
+    {
+      "start": 720.0,
+      "end": 720.0,
+      "text": "and lets you set spending limits for individual teams."
+    },
+    {
+      "start": 724.0,
+      "end": 724.0,
+      "text": "Ask Reef is a Mac OS screen saver showing a clownfish in a sea anemone drawn entirely in text characters with a"
+    },
+    {
+      "start": 732.0,
+      "end": 732.0,
+      "text": "generated ambient soundtrack. It's written in Swift with a depth buffered rasterizer that draws into character cells and a metal shader for the glow."
+    },
+    {
+      "start": 740.0,
+      "end": 740.0,
+      "text": "Now and then the fish swims up, looks at you, and heads back. And every display gets its own fish."
+    },
+    {
+      "start": 747.0,
+      "end": 747.0,
+      "text": "Audio Extractor lets you pull the soundtrack from a local video directly inside Chrome. Drop in a recording."
+    },
+    {
+      "start": 753.0,
+      "end": 753.0,
+      "text": "Choose MP3, wave, or M4A, and adjust the bit rate if needed. You can preview the video and extract a specific section by setting the start and end times."
+    },
+    {
+      "start": 764.0,
+      "end": 764.0,
+      "text": "Everything runs offline without uploading your recordings to a server."
+    },
+    {
+      "start": 767.0,
+      "end": 767.0,
+      "text": "The current input limit is 128 MBs per video."
+    },
+    {
+      "start": 772.0,
+      "end": 772.0,
+      "text": "Claude wrapped is a clawed code skill that turns your year of clawed history into a tap through year in review in the"
+    },
+    {
+      "start": 779.0,
+      "end": 779.0,
+      "text": "style of Spotify wrapped. Type the command and it scans the history already on your computer. Then builds an HTML"
+    },
+    {
+      "start": 786.0,
+      "end": 786.0,
+      "text": "page with your hours, top model, most used skills, and biggest day, plus a soundtrack. It ends with a vertical share card."
+    },
+    {
+      "start": 795.0,
+      "end": 795.0,
+      "text": "Jolon is a headless Rust 3D renderer built for AI agents, compiling to a roughly 1 megabyte CPU binary with zero"
+    },
+    {
+      "start": 802.0,
+      "end": 802.0,
+      "text": "crate dependencies or a 479 kilobyte web assembly bundle. It ships with an MCP server, a pipe DSL open PBR path"
+    },
+    {
+      "start": 810.0,
+      "end": 810.0,
+      "text": "tracing, and optional Metal and Vulcan GPU backends. In the repo's M1 benchmarks, a cold start 124 square"
+    },
+    {
+      "start": 818.0,
+      "end": 818.0,
+      "text": "still finishes in 348 milliseconds on CPU."
+    },
+    {
+      "start": 822.0,
+      "end": 822.0,
+      "text": "Go anything helps coding agents migrate existing applications to Go without rewriting everything at once. It"
+    },
+    {
+      "start": 829.0,
+      "end": 829.0,
+      "text": "profiles your application, identifies expensive functions, and records their original behavior before handing the"
+    },
+    {
+      "start": 835.0,
+      "end": 835.0,
+      "text": "migration to clawed code or codeex. Each rewritten component must reproduce the recorded results before it replaces the original."
+    },
+    {
+      "start": 845.0,
+      "end": 845.0,
+      "text": "Rust task manager replaces the default Windows task manager with a lightweight Rust executable. It keeps process information updated in the background,"
+    },
+    {
+      "start": 853.0,
+      "end": 853.0,
+      "text": "so there's less work to do when you open it during a system slowdown. A taskbar icon displays live CPU, memory, GPU, and"
+    },
+    {
+      "start": 862.0,
+      "end": 862.0,
+      "text": "disk usage. You can suspend processes, manage startup applications, and restore the original task manager anytime."
+    },
+    {
+      "start": 870.0,
+      "end": 870.0,
+      "text": "Cost is a local pixel art sprite editor where Claude Code, Codeex, or Gemini CLI does the drawing. The agent designs and animates art right in your project"
+    },
+    {
+      "start": 878.0,
+      "end": 878.0,
+      "text": "folder, and Cosbrite shows it in an editor with layers, frames, onion skin, a timeline, and undo. It exports PGs,"
+    },
+    {
+      "start": 886.0,
+      "end": 886.0,
+      "text": "sprite sheets, and GIFs with layouts for GDOTe, Unity, Unreal, and Phaser. It uses your own CLI signin and never asks for API keys."
+    },
+    {
+      "start": 896.0,
+      "end": 896.0,
+      "text": "[music]"
+    }
+  ]
+}
