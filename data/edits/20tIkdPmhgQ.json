@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "e90f798579ba29a45f185c65ced4c40c06a3889018230d513b95bcb79fca8fa1",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-16T21:28:10+00:00",
+  "usage": {
+    "prompt_tokens": 5333,
+    "completion_tokens": 6041,
+    "total_tokens": 11374,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2423,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub awesome. This is GitHub trending weekly number 57. 35 trending open-source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Hop is a Windows app that installs Linux right next to Windows with no USB stick needed, built in C. It checks your PC first, then makes a small installer partition on your own drive and copies the Linux ISO onto it using the ISO's own signed bootloader. You restart once and you're in the Linux installer with a list of the choices you'll need to make. It downloads Ubuntu and Linux Mint from their official servers and checks each download."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Co-op Anything gives AI coding agents a playbook for turning single-player PC games into co-op games you can play with friends. An MCP server reads a game's install folder to work out its engine and checks a shared directory of more than 230 co-op mods. Then the agent either finishes a mod someone already started or builds co-op from scratch."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Nectar Link connects your Android phone to your Windows PC so you can stop picking up your phone every time a notification arrives. Reply to messages, move files, share your clipboard, or open phone apps in their own windows on your computer. The devices connect directly over your network or USB with no account required. Some features need wireless debugging set up on your phone first."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Omnidiff is a code diffing tool written in Rust that understands the structure of your code, not just its lines. It parses each file with Tree-sitter, so it can show that you renamed a function or moved a block instead of a wall of red and green lines. It handles 24 languages and falls back to a normal line diff for anything else. You can browse changes in an interactive terminal view, print plain output for scripts, or get JSON for your editor."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "T3 Code is Theo's open-source control panel for the AI coding agents running on your own machine. Sign into the agents you already use, like Codex, Claude Code, and run one command to start a local server. Then you manage all of them from one place, whether that's the web app, a desktop app, or the iOS and Android apps. It handles permission modes, multiple accounts, and source control, and it can run in the background."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "DSH Super Agent is a prototype of a proactive coding agent for a single GitHub repository built for DeepSeek Coder. When someone on your team asks for work on GitHub or on FishU if you connect it, it opens a work item and handles it in its own agent session and folder. Then it replies right where you asked, often with a pull request. It only acts when asked or when a team rule allows it."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Stack Diagram is an agent skill for Claude Code and Cursor that turns a one-sentence description of your tech stack into a clean architecture diagram. Say something like Next.js on Vercel talking to PostgreSQL and Stripe, and the agent builds the diagram, renders it, and checks it over before handing it back. It pulls each tool's official logo at build time and never redraws or recolors it."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "This repo holds Benji Taylor's design skills for coding agents, starting with Stage Show, which builds realistic product UI mockups in React. Ask for a still shot, a feature card, a cursor demo, or a bento grid, and the agent composes it using Stage Show's guidance on layout and motion. It comes with a starter kit and worked examples. Then it records what it built so the agent can watch its own mockup and fix what looks off."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Rejit in the Blaze repository makes rebuilding a Rust project after an edit take milliseconds instead of seconds. A background process keeps your whole project analyzed and compiled in memory using Rust Analyzer and the Cranelift code generator. When you change a function, only that function gets recompiled and it's patched straight into the program that's already built with no full relink."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "HAS Prepper Disk turns a Raspberry Pi into an offline library you can reach from your phone or laptop. It uses Internet-in-a-Box and Kiwix to serve downloaded Wikipedia articles, maps, and repair guides over the Pi's own Wi-Fi hotspot. Once the content is downloaded, you can browse it without an internet connection. You'll need a Raspberry Pi 5 and an SSD with room for the archive."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Who Are You is a privacy self-check that shows what a website can figure out about you just from your visit. Running on Cloudflare Workers. Open the page and scripts in your browser read your settings and fingerprints without asking for any permission. It writes a little portrait of you with your likely location, device, and browser. Then it grades 12 checks from A to F, flagging leaks like a time zone that doesn't match your IP with tips to fix each one."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "DuoDesk connects your computers and Android devices so they feel like one workspace. Move your mouse between a Mac and a Windows PC, copy text across devices, or use a tablet as a second screen. It can also bring your phone's calls, messages, and camera to your computer. Devices connect directly without a cloud account and you choose which features to turn on."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Uncut is a tiny headless coding agent written in Go and shipped as one static binary with no dependencies, made for shell pipelines, CI jobs, and containers. It works with any OpenAI-compatible endpoint, local models through Ollama included. There's no interface, no telemetry, and no plugins. Just one agent loop with four tools: read a file, write a file, replace text, and run a command."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "GoDraw is a native whiteboard app written in Go by Egoist, built in the style of tldraw and able to open and save the same tldraw files. There's no web view and no JavaScript, just a native interface built on his MYO framework. You get shapes, arrows, frames, and a highlighter with grouping, alignment, and full undo. Boards can have several pages, save automatically, and export to PNG or SVG."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Initialis generates ornate drop caps that look like they belong at the start of an old manuscript. Drag around to explore designs, pick a letter you like, and it fills the screen with variations. You can bookmark your favorites, preview one on a printed page, or download it as an image or animation. Each design is drawn in your browser and there's a library for adding one to your own website."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Open 3D Skills gives your coding agent a set of playbooks for building animated websites. It covers everything from Three.js scenes and scroll-driven films to interactive diagrams that pull machines apart. The package also helps the agent check layouts in real browsers and record the finished page as a video. Some effects need an external image or video generation service. The code-built 3D scenes don't."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Shim is a small terminal-based AI agent that connects your models, MCP tools, and agent skills in one place. You can use a hosted provider or a local model, then ask it to work on your code or manage its setup in plain language. It asks before editing files or running commands by default. The app itself is one binary, but you'll need to connect a model separately."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Neorex lets Neovim live inside the Rex terminal as real Rex PES written in Zig. One Neovim runs quietly in the background and powers every pane you open. So your buffers, registers, undo history, and language servers are all shared. When you split a window in Neovim, it opens as a proper Rex pane and closing that pane closes the window."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Teachable Figures is an agent skill for Claude Code and Codex that builds interactive figures for teaching where students learn by doing instead of just looking. Each lesson asks the learner to predict what will happen, change a cause, watch the effect, then explain a brand new case. The agent starts by writing down the idea, the common misconception, and the real behavior. Then it picks a style from simple SVG to full 3D."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Loose Leaf is shadcn UI drawn by hand, a React component library where every button, card, and input looks sketched on paper. It installs through the shadcn command line, so the components get copied straight into your project as code you own. There are 123 components, 61 ready-made blocks, plus hand-drawn icons, doodles, stickers, and its own handwritten font."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "GitKoi turns your GitHub activity into a pixel art koi fish that swims across your profile page, built in Rust. Every night, a GitHub action draws a fresh looping GIF for your profile README. The fish's colors come from the languages you code in, and it grows bigger as your contributions add up. Your streaks show up as markings on its body, and yesterday's activity decides how lively it swims."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Ghostman brings API testing into your terminal with keyboard shortcuts for sending requests and saving them into collections. Responses show up with formatted JSON, status codes, and timing details while your saved requests stay in local files. It also has a built-in webhook listener so you can catch a callback and inspect its headers and payload without leaving the terminal."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "FM1 Sampler turns an MVA FM1, a small music controller, into a sampler and eight-track looper powered by your Android phone. The FM1 gives you the keys, knobs, and its little screen while the phone does all the sound processing with audio code written from scratch. Record from the mic, import a file, or pick from the built-in library, then play it as melodic notes, chopped-up slices, or granular textures."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "LSM compiles Lean 4 programs ahead of time into WebAssembly, bringing a language built for mathematical proofs to the JavaScript world. Write your code in Lean. Run one build command and you get a WebAssembly file plus a small JavaScript launcher. The same code can run as a Node server, a serverless function on AWS Lambda or Cloudflare Workers, or an app in the browser."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "AnyScene builds photorealistic Blender scenes from a single paragraph with AI agents doing every step. The agent starts by generating reference images, then turns each prop into a 3D model through two different services and keeps whichever came out better. It scripts the room layout, sets up the lighting, and adds wear and grime so nothing looks too clean."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "BootGPT is a tiny language model that fits in a computer's 512-byte boot sector and runs before any operating system loads. The boot code is handwritten assembly running in 16-bit real mode, the way a 1980s PC starts up. It loads the model's weights from the disk sectors right after it, then does every calculation with plain integer math. The model was trained in Python on fake Linux startup logs."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Arken Protocol is a library for passwordless sign-in on web servers with a Rust cryptography core that plugs into Express and FastAPI. Instead of a password, each user has a private key and a public identity called a DID. When someone asks for a protected page, the server sends a one-time challenge. The user's app signs it with their key and sends it back, and the server checks that the signature matches the identity."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "The Koppar LTE modem is an open hardware circuit board that gives your computer its own phone line through a single USB-C cable. It's built around a Quectel LTE module, so your computer gets mobile data, text messages, and real voice calls. A small RP2040 chip on the board shows up as a USB sound card, so call audio goes through like an ordinary microphone and speaker."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Claude Animation Skills helps you create short animated videos without filming anything. Each skill makes a different style: a 3D cartoon what-if explainer, a stick figure explainer, minimal black-and-white line art, a 3D route on a map, an exploded view of an object, and an animated line graph. Under the hood, they use Three.js and GSAP with a local voice model reading the script and timing the animation to match."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Droy is an open-source AI assistant that runs on your Android phone, built on DeepSeek harness with a Kotlin interface. Give it a task and an agent plans the steps, reads what's on screen, taps, swipes, and types its way through your apps, then checks that it worked. It hands the phone back to you whenever a sign-in or verification code comes up, and you can stop it anytime."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "PyWolf3D is a remake of the classic Wolfenstein 3D, written from scratch in Python with Pygame, and the author wrote every line by hand with no AI help. It draws its fake 3D world the way the 1992 original did with a raycaster that casts one ray per column of the screen to find how far away each wall is. Sprites are scaled to look right at a distance and the music plays through an emulation of the old OPL sound chip generated live."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Nanolight is a Spotlight-style launcher for macOS written in Zig with no Electron, and the whole app is about 1 megabyte. Press a hotkey and start typing. It finds your apps even from initials or a typo, and the ones you open most rise to the top. It also does quick math, shows Google suggestions, and opens results right inside its panel. You can jump straight to a result with Command and a number."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Verdict is a tiny classifier that reads what happened when an AI agent ran a command and decides whether it actually worked. It looks at the command, the exit code, and the output, then labels the run as success, failure, blocked, or unknown. That matters because a command can exit cleanly and still fail to do its job. The whole model weighs about 200 kilobytes, answering in about half a millisecond with no network calls."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "AI Design Check is a set of 74 design rules, plus a checker for interfaces built by AI coding agents. Run it on your React, Vue, Svelte, or HTML files, and it points to the exact line where something breaks a rule, like a font size off your scale, an icon button with no label, or an emoji used as an icon. Other commands count duplicate button and card styles, and test your layout at phone width."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Skein is a control plane for running a swarm of local AI agents safely, written in Go as one static binary with no daemon and no database. You describe tasks in JSON with which ones depend on which, how many can run at once, and how long each one gets. Commands run directly, never through a hidden shell. Every batch of work belongs to an epoch."
+      ]
+    }
+  ]
+}
