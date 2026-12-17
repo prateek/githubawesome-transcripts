@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source_sha256": "760d5adb7c58e94a3e23736d77125067a96d4d3aad3479e55b956bda8130ac5c",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-17T06:33:49+00:00",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 751,
+    "total_tokens": 1096,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 633,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "This turns your face into a meme dispenser on video calls.",
+        "MediaPipe watches your expressions, and the moment you roll your eyes or throw the timeout gesture, it overlays the matching reaction and pipes the feed out as a virtual camera.",
+        "Zoom or Teams treat it as a webcam.",
+        "It calibrates to your resting face first, since everyone's neutral expression reads slightly different.",
+        "14 reactions built in, plus room for your own GIFs."
+      ]
+    }
+  ]
+}
