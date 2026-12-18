@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "e281a88ba299d380b0e68b65d284c52bd16ed9c547bfe7a6a1fdf74bded38719",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-18T05:41:52+00:00",
+  "usage": {
+    "prompt_tokens": 341,
+    "completion_tokens": 744,
+    "total_tokens": 1085,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 633,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "pgbot checks your Postgres database's health without touching it. No agent, no write access, just a read-only role and the stats views Postgres already tracks. It scores the database 0 to 100 and flags findings as critical, warning, note, or good. It keeps a local baseline so it knows what got worse since last time. It also knows the quirks of RDS, Supabase, and Neon."
+      ]
+    }
+  ]
+}

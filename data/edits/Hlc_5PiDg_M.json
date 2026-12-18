@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "d3b9e9a758edf51185ff8dd2aff12537eabf9bd2f697cf7628c1352878e54b46",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-18T05:43:13+00:00",
+  "usage": {
+    "prompt_tokens": 331,
+    "completion_tokens": 1125,
+    "total_tokens": 1456,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1020,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Try Omarchy packages the Omarchy Linux desktop as a native Mac app for Apple silicon running through Apple's hypervisor framework with Metal doing the rendering. It shares your Mac's camera, clipboard, and network ports with the guest OS. This fork's pitch is idle cost. Total idle CPU dropped from 71% of a core to 15%, mostly by moving interrupt handling into Apple's hypervisor."
+      ]
+    }
+  ]
+}
