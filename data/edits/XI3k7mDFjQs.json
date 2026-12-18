@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "9a5b2f2f97d78b94d00ef052649e82d2ce366f77fb46826bea4039eb14cb553b",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-18T13:16:13+00:00",
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 1974,
+    "total_tokens": 2323,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1859,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Headcount turns Claude Code into an org chart instead of one prompt. It ships 16 departments and 143 skills, engineering to legal, and each installs as its own plug-in. So a project loads only what it needs. Agents split by exclusive right surfaces, what they own, not by topic. So two agents can't quietly step on the same file. Security and legal sit above the rest as reviewers, and they can block a"
+      ]
+    }
+  ]
+}

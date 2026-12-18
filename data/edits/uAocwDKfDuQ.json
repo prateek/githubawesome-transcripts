@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "7b0286f0628c57ecc0d966996c41f2f16034d3024079e4f03c9059cf520f1777",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-18T13:15:42+00:00",
+  "usage": {
+    "prompt_tokens": 5293,
+    "completion_tokens": 9755,
+    "total_tokens": 15048,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6163,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly number 48. 35 trending open source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Reviewing a PR full of AI-generated changes means scrolling a diff trying to reconstruct what moved where. PR Lens drops an animated diagram into the pull request: one for architecture, one for data flow. Color-coded green for new, amber for changed, red for deleted. It scales up to a monorepo — six lanes and 37 nodes in their tests. Run it as a GitHub App with no API key or a CLI you can preview locally."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Bank MCP lets your AI assistant see your bank account read-only so you can just ask what you spent on groceries in August. It runs on PSD2, the open banking standard covering over 2,700 European banks. And you log into your bank's site to approve access. Your credentials never touch this server. It doesn't store balances or transactions, just consents and account IDs."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "You have no idea if ChatGPT or Claude mentions your product when someone asks for a recommendation or who gets named instead. niubigeo answers that. You give it a domain. It queries OpenAI, Anthropic, Gemini, Perplexity, DeepSeek, and shows how each one describes your brand, where it loses to a competitor, and which source got cited. Every conclusion links back to the real answer."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Coding assistants love to explain themselves before they tell you what to do. This skill flips that. It forces Claude Code to lead with the next concrete step, numbers the tasks, cuts the tangents, and gives you a real-time estimate instead of vague words. No more hope. This helps at the end either. Despite the name, you don't need an ADHD diagnosis to want responses that get to the point."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "This turns your face into a meme dispenser on video calls. MediaPipe watches your expressions and the moment you roll your eyes or throw the timeout gesture, it overlays the matching reaction and pipes the feed out as a virtual camera. So in Zoom or Teams it's treated as a webcam. It calibrates to your resting face first since everyone's neutral expression reads slightly different. 14 reactions built in plus room for your own GIFs."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "EverRoom is trying to fix the messiest part of using AI agents: context. Instead of dumping every file and chat into one prompt, it builds context rooms — scoped workspaces where an agent sees only what belongs to that project with provenance. Every document edit lands as a reviewable operation. You can inspect before it runs and everything stays local by default."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "OKF Agent Memory skips the vector database entirely. It stores agent memory as plain Markdown with YAML front matter inside your repo's knowledge folder. So every fact is a git diff away from audit or rollback. Search runs on local BM25 indexing and the maintainers clock search latency under 300 microseconds with zero embedding costs. It enforces a search-before-write habit so agents stop reinventing the same concepts."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Bot Crossing turns your coding agent sessions into a little astronaut colony. Each repository gets a plot and each session gets an astronaut whose behavior reflects whether it's working, stuck, or waiting for you. Click one to reopen the original thread. It reads local session files from Claude Code, Codex, and parts of Cursor without uploading them."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Spun is a Linux music player that turns album artwork into a CD with vinyl and cassette views, too. You can drop in local music or browse Apple Music through Cider, then search and rearrange your queue without switching apps. Cider still handles streaming and must stay running. It's built in Qt and C++ with a quiet Material Design 3 look that stays out of your way."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Anything2Explainer skips the choice between hiring a presenter and trusting a generative model to draw your diagram. Give it a topic or a document and it renders the whole video in code through Motion. So every frame is deterministic and every number traces to a source. It writes the voiceover, syncs subtitles word by word and runs a QC pass before final render. Cool Brushes is a drawing app built around one weird idea: six brushes that don't feel like brushes."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "There's Score, which paints in musical staff notation, Schematic for technical diagrams, and Gunplot, which draws in model kit components. Switch between any of them, and you're still on the same canvas. Nothing reloads, nothing resets. It's built on p5.js, bundled locally with no CDN dependency."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "MacTap turns knocking on your MacBook into a keyboard shortcut. It reads the motion sensor built into Apple silicon — M2 and later, or M1 Pro, Max, and Ultra — so it can tell a single knock from a double, left edge from right. Each pattern maps to an action with swappable presets for different workflows, plus per-app overrides. Tap classification runs entirely on device. Nothing leaves the machine."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Whiteboard Animator turns a finished whiteboard-style image into a video of someone drawing it one stroke at a time. It runs a bundled text detector so it writes actual words instead of tracing letters and orders the drawing the way a person would contain contents. Feed it a narration and it paces the strokes to match. It runs entirely on CPU. No GPU or API key needed, though Gemini is optional for picking regions automatically."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Flectar Mail skips the part where your email client is secretly a browser tab. It's written entirely in Rust and renders HTML email through its own pipeline instead of a web view. So nothing in your inbox gets a script engine to run in. The maintainers say it launches instantly on as little as 20 MB of RAM. It syncs Gmail, Outlook, and plain IMAP or JMAP, stores everything locally, and blocks remote images by default."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "INSLIB fuses your IMU with GPS, a barometer, and a magnetometer into one navigation solution written in pure C11 with zero dependencies. So it fits on a microcontroller. It runs a UDU common filter for stability, holds altitude through a GPS outage via the barometer and never allocates or recurses. Safe for a real control loop. Feed Galileo HAS or u-blox SPARTN corrections and the maintainers report accuracy down to a few centimeters. Tighter still with RTK."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "This repo skips the toy CRUD tutorial for a real flight booking backend split across five .NET services. Booking rights run through EventStoreDB with actual event sourcing and RabbitMQ plus Wolverine move events between services with durable inbox and outbox patterns, so messages process exactly once. The rest splits reads and writes across PostgreSQL and MongoDB under CQRS with gRPC for service calls. A full observability stack."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Hyalite skips the fake glass look everyone's used since 2020. Blur plus a translucent layer and actually bends light. It computes a distance field for each element's rounded corners and runs the refraction through real Snell's law physics. So straight lines curve at the edges like actual glass. It's one JavaScript file. No WebGL, no build step, just SVG filters and backdrop-filter."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Vintage LaTeX doesn't fake old paper with a filter. It rebuilds how 19th-century documents were actually typeset. 20 standalone LuaTeX and Metapost examples cover the long s, period ligatures, and lens ray tracing with diagrams that stay real searchable text instead of a flattened image. It runs on EB Garamond and the physics library and needs LuaTeX specifically. pdfLaTeX won't compile it."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Vistep turns things like JPEG compression or elevator scheduling into animated films you can pause and poke at. Each scene pairs a chapter video with its own calculation model. So adjusting a variable actually recalculates the visualization instead of replaying a canned animation. It runs entirely in the browser, no account or API key, with narration and captions in English and Chinese."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Your Dynamic Dashboard replaces your new tab with a command center that never phones home. Everything from search history to your to-do list stays local. It's built in vanilla JavaScript, no framework bloat, with a command palette on Ctrl+K, drag-and-drop tasks, live weather pulled from Open-Meteo, and a voice search mode they call Jarvis mode."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "macOS SysData goes after the system data bucket macOS never lets you actually see into. It scans roughly 180 items — simulator runtimes, Xcode caches, Docker volumes, old Time Machine snapshots — and tags each safe, review, or manual. Reviewable deletions go to trash first with 30 days to change your mind. The maintainer says killing booted simulators at shutdown cut their own teardown time from 33 seconds to under six seconds."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Dream Loop is an agent skill that builds toward a picture instead of a spec. It generates a target screenshot, builds the scene in Three.js, then hands the result to a critic sub-agent that compares it against the target and sends back notes, looping until it's satisfied. There's optional Blender support for custom 3D modeling. The demo, an isometric fantasy build called Vesper, took about an hour to build with GPT-4 Astra."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "tmax treats every tmux session on every machine you SSH into as one searchable list instead of a pile of separate ones. Hit prefix plus space and an FZF popup shows local and remote sessions together with Vim-style navigation, and it'll flag whether a Claude Code or Codex agent running in one is idle, working, or waiting on you. Remote sessions attach over SSH through tmux's control mode and reconnect automatically if the connection drops."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Bang Motion exists to stop AI agents from turning every video brief into a PowerPoint deck with fade transitions. It's an agent skill for openers, bumpers, and kinetic typography that enforces an anti-slide rule in code, so scenes get a moving camera and a persistent subject instead of a cut. Every frame is a pure function of time, so you can scrub it frame by frame."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Browser Use bypasses the usual Playwright wrapper and has the model write raw JavaScript straight into a persistent V8 isolate, which then talks to Chrome over the DevTools protocol directly. Sessions persist with saved login so follow-up queries pick up where the last one left off instead of starting a fresh browser. You can cap runs by cost, time, or step count, and it exports recordings and GIFs so you can actually see what the agent clicked."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Let's GPT-4 Astra act like a tech lead instead of just a coder. It plans the work, decides which of three sub-agent models actually needs to run it — Saul, Terra, or Luna — and won't merge anything until a fresh reviewer signs off. Every delegation shows its actual runtime settings and cost, plus a same-token price comparison, so you can see what that exact task would have cost on a different model."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Rolling Number animates numbers rolling or flipping to a new value. And if the value changes again mid-animation, it doesn't restart. It just interrupts and resumes toward the new target. It runs on CSS keyframes with sampled spring easing instead of a JavaScript animation loop. And it's accessible by default: screen readers get the plain formatted text while the animation stays decorative."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Mador bolts reactivity onto HTML you already have without making you adopt a framework. You get automatic dependency tracking and DOM bindings that update when state changes, batched so it doesn't thrash the page, and elements clean themselves up when they're removed from the DOM. There's no virtual DOM, no components, no build step, just a native ES module you drop in from npm or a CDN."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Tailtab gives every browser profile its own Tailscale node. So different profiles can sit on entirely different tailnets at once instead of sharing one connection. It only routes tailnet traffic through the tunnel, picks a separate exit node per profile, and lets you switch Tailscale accounts without reauthenticating each time. Everything runs through an authenticated loopback proxy, so nothing else on the machine can piggyback on the tunnel."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Super Astra hooks into the BizHawk emulator and lets you edit a running SNES game just by describing what you want changed. It digs through the game's memory — RAM, hardware domains, the CPU bus — to find the right values, and keeps a running notebook of what it's learned about that specific cartridge. You get checkpoints to test a hypothesis against a known game state, plus eight undo states if something breaks."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "OpenAI's Navier-Stokes and Euler publishes Lean proofs accompanying its reported results on when smooth fluid motion breaks down. The repository covers Navier-Stokes with external forcing and Euler without it — an important distinction when reading the headlines. You can build the formalizations using Lean and Mathlib with separate instructions for independent checking through comparator."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Gridline is a full spreadsheet app built in plain HTML, CSS, and JavaScript. No frameworks, no CDN, nothing running server-side. The formula engine has its own tokenizer and parser behind 83 functions, handles cross-sheet references, and renders the grid through WebGPU with a canvas 2D fallback. It opens CSV and partially reads XLSX, plus its own JSON-based Gridline format, and everything auto-saves locally in the browser."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "DeepSelect replaces PyTorch's stock TopK with a custom CUDA kernel built for DeepSeek's sparse attention and sampling. And the team says it's two to 20 times faster than the vanilla version depending on the scenario. It's tuned for two specific cases: a BF16 lightning-fast indexer path and an FP32 sampling path, and handles top-K values up to 4,096 across variable batch and vocabulary sizes."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Open Shaders wants to be the shadcn of shader code: a registry you install from the terminal instead of copy-pasting from some WebGL demo you'll never find again. It ships a live editor supporting both WebGL and WebGPU plus ready-made React components and JS modules, so a shader actually drops into a real site instead of staying a standalone demo."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "VolAnti detects drones by listening for propeller noise rather than radio transmissions. Four microphones feed a small processor that triggers audible, visual, and vibration alerts, then shares the warning with nearby units over LoRa. The repository includes firmware, hardware designs, and a simulator. It only detects and alerts. It cannot locate or stop a drone."
+      ]
+    }
+  ]
+}
