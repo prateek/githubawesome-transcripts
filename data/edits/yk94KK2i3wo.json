@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "d4fb7e17ef49d70fc2c85e7bbca797a085abb1eba1eea3a2853e1c672661655d",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-19T12:43:59+00:00",
+  "usage": {
+    "prompt_tokens": 395,
+    "completion_tokens": 2307,
+    "total_tokens": 2702,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2178,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Fitting a 27 billion parameter model onto one 24 GB gaming card usually means stopping at it loads. This recipe pushes past that to 417 tokens a second batched. And the wins are unglamorous in the best way. Qwen's untied embeddings ship as two unquantized 2.5 GB matrices nobody bothered with. So re-quantizing both to int 8 hands back 2.66 GB. And on this architecture, spare memory converts straight into batch"
+      ]
+    }
+  ]
+}
