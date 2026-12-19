@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "7ec5276689cefc6a8ed83e07dc56c67dcbb28116b77629dedd9e88b2ad630ca0",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-lightning:free",
+  "created_at": "2026-12-19T21:38:06+00:00",
+  "usage": {
+    "prompt_tokens": 322,
+    "completion_tokens": 2123,
+    "total_tokens": 2445,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2038,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Backpass treats agents.md like a model you improve from its own mistakes. It finds local coding agent transcripts, strips tool noise and obvious secrets, then looks for repeated failures that justify a small instruction change. Every proposal includes quotes from real sessions. New rules need evidence from at least two sessions, and nothing writes until you approve"
+      ]
+    }
+  ]
+}
