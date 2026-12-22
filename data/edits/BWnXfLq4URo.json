@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "ff52bedc7715f42b514086bee8245965d582d5dec46fb07fb587558e758077bc",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-22T14:24:32+00:00",
+  "usage": {
+    "prompt_tokens": 5089,
+    "completion_tokens": 6470,
+    "total_tokens": 11559,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3130,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly 65. 35 trending open-source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Humanoid brings 3D character sculpting, hair styling, and clothing design into a single browser editor. You can reshape facial features, comb and trim individual locks of hair, or draw sewing patterns and simulate how fabric drapes over the body. Change your character's proportions and immediately check how the outfit fits. It runs in Chrome with a required local companion app handling character files and cloth simulation."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Explainer Video is a skill for AI coding agents like Claude Code, Codex, and Cursor that turns a prompt into an explainer video with no AI video generation. Describe your topic, choose a visual style, and the agent builds each scene using Three.js and canvas. You can correct individual numbers, labels, or camera movements without regenerating the entire animation."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Infinitary lets you manage multiple AI coding agents through a single desktop app. Describe a project by voice or text, and a lead agent breaks it into tasks that Claude, Codex, or Copilot can tackle in parallel, each in its own working copy. Results come back as cards with screenshots, recordings, and test results. Agents can independently review each other's changes and ask for your approval before merging."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Omega is a TypeScript framework for building AI agents that can keep working for days or weeks. Give it a goal, a spending budget, and operating rules, and it distributes tasks among specialized agents working in parallel. Agents can wake up when Slack messages or webhooks arrive, recover from crashes, and retain knowledge across sessions. They can also refine their strategies based on verified results from previous tasks."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Open Sky lets you control your Mac, Windows, or Linux desktop using voice commands or text. It can open applications, locate buttons, scroll through websites, and type across different windows. You can even ask it to examine what's on your screen and point out specific details. It connects to ChatGPT and Gemini Live or runs entirely offline using Ollama for reasoning and Whisper for speech recognition."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "NVIDIA's Nanolize lets Claude, Codex, or Gemini rewrite large code bases into smaller versions that consume fewer tokens. You select the features you actually need and the agent rewrites the implementation while checking that those features still work. NVIDIA reports reducing React's token count by 85.6% while passing all 52 checks for the selected functionality."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Popost lets Claude, Codex, and over 20 AI agents turn social media posts into editable creative projects. Give it a reference video, your own footage, and a new topic, and it analyzes the pacing, layout, and motion to create your version. You can adjust individual layers, rewrite captions, and fine-tune the timeline directly in its editor. It also includes over 200 templates and runs locally."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Open AEO is a free toolkit for answer engine optimization, meaning getting your product recommended when buyers ask ChatGPT, Claude, or Perplexity what to use. A coding agent builds 20 to 30 buyer questions, runs them, and scores whether you're mentioned, cited, or actually recommended against competitors. It also checks AI claims about your pricing against your live site."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "DeskDive is a lightweight AI desktop assistant written in Rust, weighing just 17 megabytes. You can use voice or text to inspect errors, fill out forms, and control applications. Connect it to Claude Code or Codex through MCP, and your agent can reproduce browser bugs, fix the code, and visually verify the result. It also runs entirely offline with Llama and Whisper, and moving your mouse pauses the agent."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Caramel 2 is a text-to-speech model that runs entirely offline on Apple Silicon Macs. It includes two English voices and six speaking tones from thoughtful to excited. You can add pauses, hesitations, and stutters directly into your script. By default, it generates four takes and automatically selects the cleanest one. On an M3 Pro, streaming audio starts in about 200 milliseconds with 48 kHz WAV export available."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Freefall is a voice-controlled AI agent for macOS that watches your screen and operates your computer. Hold Control and Space, describe what you want, and it can start working while you're still talking. You can connect it to Claude, Gemini, or a local model. There's even a background mode that lets it work inside another app while you keep using your mouse."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "Blender Anything is a Claude Code skill that turns a phone video of a real place into a Blender scene at real scale with matched lighting. The agent marks corners and tile joints across frames, solves the camera path, builds the scene, then compares renders against the footage and fixes what's off. Every object is labeled measured, estimated, or guessed."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "PaperDraw lets Claude Code and Codex generate figures and tables directly from your LaTeX research paper. Four AI agents independently design the opening illustration, each choosing its own composition, colors, and visual structure. You pick your favorite, request revisions, and a separate agent proofreads the result before inserting it into your paper."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "nocamera turns your MacBook into a physical color picker without using the webcam. Hold a piece of fabric, paper, or a leaf against the screen. The display shines white light onto the object while the True Tone sensor measures the reflected light. A brief black flash lets it subtract ambient lighting. The resulting color is displayed on screen and its hex code is automatically copied to your clipboard."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Open Waka is a self-hostable AI employee for teams named Waka that works in web chat, Slack, WhatsApp, and Telegram. Each team shares one agent with common skills, docs, and connected apps, while each member's chat history stays private. Anything sensitive like sending, posting, deleting, or paying waits for a member's approval in chat."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "This toolkit configures Codex for GPT 6.3 Astra with 16 agent skills, 19 operating rules, and a dedicated model profile. It helps Codex turn vague requests into detailed specifications, coordinate multiple agents, verify completed work, and optimize performance overnight. A project wiki carries lessons between coding sessions so mistakes are less likely to repeat."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Stardive lets you control your iPhone by voice tapping, typing, and swiping across apps in real time. It starts processing your request after just two words and can open an app before you finish speaking. The Dynamic Island displays what it heard and what it's doing. Sending messages, making payments, or deleting files triggers a 3-second countdown, giving you time to cancel."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Physika lets AI coding agents create realistic destruction simulations in Blender. Describe a wrecking ball smashing through a concrete building, and Claude Code or Codex builds the scene, fractures the geometry, simulates collisions, and reviews individual frames to correct mistakes. Across eight benchmark scenes, the developers report simulation speeds between 2.4 and 21.9 times faster than Blender's built-in rigid body solver."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Tastelab lets you review design decisions before your AI coding agent writes production code. Claude Code or Codex sends interface mockups, animation options, and alternative wording to a local browser window. You can compare designs, rewrite text directly, or sketch changes on a canvas. Tastelab sends your feedback to the agent through MCP, so it can implement the design you've actually approved."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Sakana Code is an open-source coding agent from Sakana AI built in Rust with a core library that doesn't care which front end you use. You get an interactive terminal UI, headless scripting, permissions/commands, and plug-in SDKs. On Linux, it sandboxes the agent with Landlock, adding bubblewrap when available, and a doctor command checks whether your machine can enforce it."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Fibmalloc is a header-only C++23 memory allocator built around a Fibonacci forest aimed at game engines, servers, and compute workers. Small requests go to fixed slots. Midsize ones split into two smaller Fibonacci blocks and merge back when freed. Huge ones get their own mappings. Each thread works from its own memory windows."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Visi is a React component that gives your AI agent an animated face drawn with WebGL on a transparent canvas. Your app tells it when to listen, think, speak, or work, and feeds it a voice level so the mouth follows speech. A built-in tool lets the model set its own mood on three emotion axes and add a gesture. It ships 11 named feelings, 15 gestures, and 56 head and body combinations."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Rustyard is an open-source app store that helps you find Rust alternatives to software you already use. Search for VS Code and it suggests Zed; search for TeamViewer and it recommends RustDesk. Each comparison explains which features are supported and what's missing. It can also scan your installed applications, suggest replacements, and install them with one click."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Open Piano is a browser-based 3D piano that plays MIDI files on an open upright with the keys, hammers, and both hands animated to match the score. A fingering solver plans which finger hits each note, and the audio streams from 550 lossless samples across 16 velocity layers. AI agents can control it over MCP using ABC notation. It ships with 332 classical works by 25 composers."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Warehouse Twin lets you recreate warehouse operations in 3D using existing inventory and picking records. You can follow shipments from loading docks to storage, track cartons moving between workers, and compare robots against traditional picking carts using identical orders. The system clearly distinguishes recorded events from estimated travel routes."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "InSpatio-R2S2R trains robot manipulation policies in simulation and deploys them to physical arms with zero real-world demonstrations. It rebuilds a work cell from calibration data or phone photos, then collects randomized trajectories in Isaac Sim as the robot datasets. In the repo's dual-arm Piper tests, the trained policy reached 92.0% on training products and 80.0% on unseen objects."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Headerfant is a set of exercises for beginner C programmers where you build your own utility library one header at a time. Each header, from arenas and vectors to hashmaps, CSV, and sockets, comes with a documented API and unit tests that run under Valgrind. Finish the utilities and a Minesweeper-style terminal game compiles on top of them."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "This project recreates Manhattan entirely through Blender scripts without downloading a single 3D model or texture pack. Claude generated everything from rooftop water tanks and yellow taxis to 1,311 pedestrians whose strides match their walking speeds. The resulting 10-second film contains 7.5 million triangles and was rendered in 8K on a MacBook Air."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Mesh-2-Hair is a browser tool that turns a single mesh character bust like one from Trio or Meshy into a real 3D hair and facial hair groom. It separates green-masked skin, rebuilds the scalp, then sorts the hair into five zones from head hair to stubble and eyebrows. You can style it with seven Blender-style brushes while strands simulate at 60 hertz on WebGPU."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Disbar is a tiny native macOS utility that tidies the menu bar on your own Mac by hiding the persistent system and app protection override notice along with its fallback icon. It uses no screen capture, no overlays, and zero idle CPU, and System Integrity Protection stays on. The trade-off is that it relies on private Apple APIs, so an update could break it, and you lose that visual reminder."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Airglide is a native macOS and Windows desktop assistant modeled after ChatGPT Skydive. You talk or type to control apps or draw live charts and diagrams with speech recognized on your machine. Everyday requests like opening apps and pressing shortcuts run locally with no model call. For screen reading, you connect a cloud API key or local endpoint."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Weird Silicon explores running neural networks on hardware never designed for AI. One experiment compresses a 32-layer image denoising network into a standard H.264 video file, letting a hardware video decoder perform the computation. Another fine-tunes Qwen 38B by rearranging Linux memory mappings without modifying the original weights."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Meta's Code Proof lets Claude Code and Codex check whether your code actually behaves the way its documentation promises. Ask it to verify a parser or check whether a queue returns items in the correct order. It translates the relevant logic into Lean 4, attempts a mathematical proof, and tests any counterexamples against the original implementation."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "NoModem turns the Wi-Fi radio on a cheap ESP32-S3 into a software-defined LTE radio with no modem chip and no SIM card. The default firmware is a receive-only cell scanner that lists nearby bands, cell IDs, and operators, and a signal meter helps you aim an antenna. Transmitting stays off, and the author only tested it in a shielded lab with an authorized test cell."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "FigOS is an open-source operating system for round ESP32-S3 touchscreens with a clock face, app launcher, notifications, and quick settings modeled on Wear OS. You write apps in C against one header or install them over USB as WebAssembly without reflashing. A simulator runs it on macOS or Windows before you own a board. And FigOS Link pairs a device with your computer over Wi-Fi."
+      ]
+    }
+  ]
+}
