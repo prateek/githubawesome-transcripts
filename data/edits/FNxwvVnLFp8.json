@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "1fef3abfa32c3c8a68bc701e9ef6a34d61a540fc3a84f7902e371747ea9ebf72",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-23T06:42:00+00:00",
+  "usage": {
+    "prompt_tokens": 4873,
+    "completion_tokens": 11087,
+    "total_tokens": 15960,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7999,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today #48. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Reverify puts deterministic tools between an AI agent and any claim it makes about a binary. The model proposes an offset, instruction pattern, or behavior. The verifier checks the actual bytes and returns verified, refuted, or inconclusive with evidence. It also stores grounded facts and reputations in a local ledger that survives context resets. It is a dual-use reverse engineering toolkit, so use it only on binaries you own or have permission to analyze."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Keslr Connect lets your app recognize verified humans without building another signup maze. Its TypeScript packages handle OpenID Connect, Express guards, and network identity lookups. So services on Keslr can identify the member behind a device or require an explicit login when consent matters. The security defaults fail closed, including fixed RS256 and mandatory PKCE."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Anti-slop is a rules document that stops AI coding agents from shipping the same generic UI, gradients, glassmorphism, and marketing buzzwords. It's not a style guide. It doesn't tell the agent what colors or fonts to use. It filters out slop through 36 rules and a checklist with one verification question per rule. A pointer line in your AGENTS.md sends the agent to those rules when UI work is relevant across Claude Code or Codex."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "BoardUI gives React developers a design system built for AI products with chat, thinking states, agent logs, and the dashboard pieces around them. Its CLI copies components directly into your project, so you own the source instead of depending on a black-box package. The free repository includes 62 items, React Aria accessibility, and a working bring-your-own-key chat app."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "This repo is a complete machine-checked proof of Fermat's Last Theorem in Lean 4 with zero shortcuts, no sorry statements, no extra axioms, just Lean's three standard ones. It's independently verified twice, once by Lean's own kernel and once by Nanoda, a Rust implementation checking 152,000 declarations across 60,475 modules with zero errors. It's Anthropic's own artifact, unmaintained."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "FFmpeg Skill gives coding agents a practical video editor without sending footage to the cloud. It teaches a probe, edit, verify workflow and ships local scripts for cuts, captions, audio cleanup, color conversion, multicam sync, and delivery checks. You can describe a complete edit in project.json, rerender after changes, or expose the tools through MCP."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Tailwind class conflicts usually mean combining clsx with tailwind-merge. CN replaces both through the same familiar APIs, so existing projects can migrate without rewriting every component. It has zero dependencies, works across frameworks and runtimes, and supports custom Tailwind configurations. The maintainers report a 30x speedup for common component calls backed by reproducible benchmarks."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Anthropic's Commerce Agents is a reference blueprint for building two kinds of cloud-powered assistants: one that helps customers shop and another that helps staff run the back office. The same prompts, skills, tool contracts, and approval gates work across three runtimes with runnable examples for retail, travel, telecom, and entertainment. Merchant changes stay staged until a person approves them."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Chippy finds the storage clutter developers tend to forget: old build folders, package caches, Xcode data, downloads, and large files. The native macOS menu bar app is built with SwiftUI and Rust, runs entirely locally, and sends no telemetry. It explains each cleanup candidate before you choose trash or permanent deletion, then tracks reclaimed space with a playful chip counter."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "J-Space Cognition Suite is an agent skill that manages how models handle long tool-heavy tasks without changing their weights. It selects lightweight or persistent workflows, records durable task state, and adds checkpoints for verification and recovery. The optional Python controller keeps that state inside the project while modules load only when needed."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Try Omarchy for Windows runs the full Omarchy Linux desktop in a window without dual booting or setting up VirtualBox. A small Go launcher configures QEMU on Windows Hypervisor Platform, downloads a pre-built Arch image, and uses your GPU through VirGL and Venus Vulkan. When supported, your virtual disk, runtime, and settings stay inside one removable folder."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "M3E Canvas turns interface ideas into something an AI coding tool can actually follow. You drag Material 3 Expressive components onto phone or desktop screens, connect interactions, preview taps and swipes, then export the design as a structured prompt for Android or the web. Themes, layouts, and behavior notes travel with it, and everything saves in your browser."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Blip puts iMessage inside the Omarchy bar on Linux, while a Mac you already own handles Apple's side of the conversation. The Linux client reads and sends messages over a dedicated SSH connection with group chats, attachments, search notifications, and roughly two-second message updates. There's no hosted server, account, or Linux message cache."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Reef is infrastructure for agents that improve from real feedback while they keep serving requests. It records each interaction, matches later scores or comments to that run, produces a candidate update, evaluates it, and publishes only the version that passes your policy. The update can change model weights or the agent's prompts, rules, and skills."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "SlopMonster treats awkward AI copy like a code quality problem. Its Python linter scans pages, markdown, or plain text for familiar vocabulary, formulaic sentence shapes, punctuation tics, repetitive rhythms, and suspicious proof claims. A rewrite workflow then cleans the draft with a different model family and scores it again, while a GitHub Actions check can block weak copy from shipping."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Fable51 Worlds turns a text, image, or video brief into a walkable place built entirely with code. Agent swarms research the location, generate procedural assets, assemble everything in Three.js, then compare fixed camera views against real photographs. Because the result is source code rather than a baked video, you can inspect or edit individual pieces without regenerating the whole scene."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Flea is a keyboard-first Linux file manager built specifically for Omarchy. A Rust backend keeps the full directory, while the quick shell interface renders only the rows and thumbnails you can see, which makes huge folders more manageable. It includes grid and Miller column views, media previews, tabs, remote mounts, and an undo journal for file operations."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "GPUI Svelte lets you build GPU-rendered desktop interfaces with ordinary Svelte components, but without a web view. It replaces Svelte's DOM target with GPUI, the native UI framework behind Zed, while keeping familiar component syntax, reactive state, scoped styles, and hot reload. Pre-built native binaries mean you can try it without installing Rust, and demos run across macOS, Windows, and Linux."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Time Series Atlas organizes modern forecasting architectures into one map from classical baselines and linear models to transformers, diffusion, and pre-trained forecasters. Each directory explains the core mechanism, trade-offs, and original references without burying you in paper jargon. Four representative models include compact PyTorch implementations that train on synthetic data in under a minute on a laptop."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Superlocal is a desktop-focused email client with a provider-agnostic inbox SDK underneath. It combines multiple mailboxes into one keyboard-friendly view while keeping credentials, identities, and provider capabilities separate. Gmail and IMAP connections work today with sanitized HTML rendering, encrypted connection credentials, and local SQLite storage."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Pictaria Server turns your image library into a self-hosted photo curation system. It builds collection insights, groups similar shots into stacks with suggested keepers, and keeps smart albums synchronized from saved searches. Optional AI enrichment works with local Ollama or OpenAI-compatible models, while human review always wins."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Unreel is a streaming service where nothing is pre-recorded. A language model writes the next shot while a video model renders it live, so you're watching the show get written as it happens. Each clip starts from the last frame of the one before, so characters and lighting hold together instead of resetting. 14 original films, plus live channels doing absurdist rapid-cut news."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Kitter fixes the mess of copying the same agent skill into every project folder and forgetting which copy is actually current. It keeps one canonical version of each skill and links it into projects instead of duplicating it. So updating one copy updates everywhere it's installed. It also flags every skill an agent has loaded, managed or not, and estimates the context cost of each."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "FrontierHarness Eval tests how much the coding agent wrapper matters when the underlying model stays fixed. The maintainers ran Kimi K3 through 12 harness configurations on 30 software engineering tasks, publishing prompts, task metadata, and normalized results. Their headline finding is similar pass rates with costs differing by 17.5x."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Human Atlas lets you take apart a 3D human body in your browser. You can toggle anatomical systems, search for structures, and spread visible pieces into an exploded view to see how they fit together. Built with React and Three.js, it runs locally without accounts or API keys and deploys as a static site. Its anatomy comes from an adult male reference, so it doesn't represent every human variation."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Codenotch puts your coding assistant usage limits on the edge of your Mac screen. Hover to see reset times or check whether Claude is working or waiting for you. The panel folds away and can sit on any edge, including around the MacBook notch. Codex readings come from local logs. Claude uses an unpublished usage endpoint so that integration can break when the provider changes it."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Fable is a routing layer for Codex that won't let one model both plan and write the code. It splits the job into three tiers. One model plans and adjudicates. Another handles standard implementation. A third just grinds through the loops. Fable never touches your codebase itself. It hands Codex a bounded graph to validate and run. No proxies, no dashboards, nothing extra holding your credentials."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "AI Evaluation Framework compares models on accuracy, response time, and cost using answers you define as correct. Each field gets its own scoring rule, so an invoice number can require an exact match, while a total allows a small tolerance. It caches responses, so you can change scoring without paying for another run. The included cases and prices are placeholders, so replace them before trusting the comparison."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Choruz is basically Slack except your coding agents get their own seat at the table. Claude Code, Codex, whatever you're running gets a real CLI workspace instead of a sandbox chat window. So it keeps its actual tools intact. You get channels, threads, taskboards, and file sharing between humans and agents in one place, plus SSH and browser-based remote control."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Camera to Blender turns a photo of an object into a generated 3D model you can send straight into your scene. Open the camera interface on your phone, take a shot, and Tripo 3D builds the model. Optional Gemini Processing removes the background, while a Blender add-on handles the import. The relay runs on your computer, but generation uses external APIs, so you'll need a Tripo key."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "NoGraphicsAPI explores how small a graphics API can get using modern Vulkan extensions. Shaders follow GPU pointers directly while your application manages texture and sampler descriptors in GPU memory. That removes much of the usual binding machinery and synchronization focuses on memory hazards. It needs specific extensions and currently presents windows only on Windows."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Kugiri prepares text for animation by measuring where the browser actually wrapped it, then splitting it into lines, words, or characters. That preserves layouts such as balanced headings and vertical text while giving CSS, GSAP, or other animation tools individual elements to move. It has no dependencies, and you can restore the original markup. When fonts or container widths change, your code must split the text again."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Stop Stutter targets a specific cause of choppy game streaming on Macs: Apple's AWDL peer-to-peer Wi-Fi interface. It disables that interface while selected apps like Moonlight or GeForce Now are running, then restores it when they quit. Your regular Wi-Fi stays connected. It can help when AWDL causes latency spikes, but AirDrop and some Continuity features may be unavailable during play and unrelated stutter needs a different fix."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Agent Memory gives coding agents a shared memory store made of plain markdown files. Claude Code, Codex, and other agents can write and retrieve the same notes, while a rebuildable SQLite index handles search. Hooks capture memories at conversation boundaries, and a separate consolidation pass organizes them over time."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Your agent breaks something at 2 a.m. and the run is gone by morning. OrcaReplay records the whole execution bit for bit so you can replay it offline as many times as you want without burning a token. It captures things regular logs miss: shell exit codes, file writes. You can also fork a run at any checkpoint onto a different model keeping everything else the same."
+      ]
+    }
+  ]
+}
