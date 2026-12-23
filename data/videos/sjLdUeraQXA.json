@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "id": "sjLdUeraQXA",
+  "title": "GitHub Trending Weekly #66: blood, kuku-remote, spannercg, wingsuit, webxtract, open-ui, inboxctl",
+  "url": "https://www.youtube.com/watch?v=sjLdUeraQXA",
+  "channel_id": "UC9Rrud-8CaHokDtK9FszvRg",
+  "published": "2026-12-23",
+  "duration": 885,
+  "word_count": 2261,
+  "provenance": {
+    "language": "und",
+    "caption_kind": "unknown",
+    "fetched_at": "2026-12-23T23:15:05+00:00",
+    "metadata_sha256": "87a4568b5ad6c01fc9b6031350b158542813de32060c5d921d052b2094d8a831",
+    "captions_sha256": "8f625dedcbcb42afdea4d4e75da3a9c2ca185e56b202a56ac0bfe4cd07982007",
+    "cleanup_version": "2"
+  },
+  "sections": [
+    {
+      "start": 0,
+      "title": "Introduction",
+      "repositories": [],
+      "id": "s001",
+      "end": 10,
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly 66 35 trending open- source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "start": 10,
+      "title": "blood",
+      "repositories": [
+        "https://github.com/anomalyco/blood"
+      ],
+      "id": "s002",
+      "end": 35,
+      "paragraphs": [
+        "Blood is a pre-alpha systems language that compiles to native code and web assembly. It checks ownership at compile time without a garbage collector or lifetime parameters. Functions declare services like the file system or clock so tests can swap them for in-memory fakes. The repo reports checking a oneline change across its 3.6 million lines took about 2 seconds."
+      ]
+    },
+    {
+      "start": 35,
+      "title": "kuku-remote",
+      "repositories": [
+        "https://github.com/kukuvm/kuku-remote"
+      ],
+      "id": "s003",
+      "end": 63,
+      "paragraphs": [
+        "Cuckoo remote is a remote desktop application that lets you monitor up to 16 computers in a single grid. Doubleclick any screen to open a dedicated session streaming at up to 144 hertz. You can transfer files, access remote terminals without SSH, and control devices without root. It supports Windows, Mac OS, Linux, mobile devices, and browsers with end-to-end encryption and optional self-hosted relay servers."
+      ]
+    },
+    {
+      "start": 63,
+      "title": "spannercg",
+      "repositories": [
+        "https://github.com/cloudspannerecosystem/spannercg"
+      ],
+      "id": "s004",
+      "end": 89,
+      "paragraphs": [
+        "Spanner Code Graph gives AI coding agents a shared map of your team's code bases. Each repository is indexed once, allowing clawed code, codecs, and anti-gravity to trace function calls, inspect dependencies, and identify what might break when you change a function. Agents can even explore repositories you haven't cloned locally. The graph runs on Google Cloud Spanner or locally through Spanner Omni. Wingsuit lets you control your Mac through natural voice commands. Ask it to organize invoices by"
+      ]
+    },
+    {
+      "start": 89,
+      "title": "wingsuit",
+      "repositories": [
+        "https://github.com/loperdev/wingsuit"
+      ],
+      "id": "s005",
+      "end": 111,
+      "paragraphs": [
+        "company and amount, identify overdue payments, or reschedule a meeting and draft an email. Everyday commands like opening applications and arranging windows work without an AI model. More complex tasks can use claude, open AAI, open router, or a local model."
+      ]
+    },
+    {
+      "start": 111,
+      "title": "ChipCell",
+      "repositories": [
+        "https://github.com/whstudio123/ChipCell"
+      ],
+      "id": "s006",
+      "end": 137,
+      "paragraphs": [
+        "Chipsel squeezes an experimental LTE base station onto a single ESP32S31 microcontroller. To keep up with 4G timing, it replays predictable signals from precomputed tables, and its replies use only a narrow slice of the channel. One core handles radio timing while the other processes the data. This is strictly for a shielded authorized lab because it transmits on licensed spectrum."
+      ]
+    },
+    {
+      "start": 137,
+      "title": "webxtract",
+      "repositories": [
+        "https://github.com/taehnkim/webxtract"
+      ],
+      "id": "s007",
+      "end": 167,
+      "paragraphs": [
+        "Webstract is a small library that pulls the title, authors, date, and clean article text out of raw HTML with no language model. A streaming parser breaks the page into blocks. Then, seven tiny decision tree models packed into about 30 kilobytes decide what's what. It runs offline in node, browsers, or edge workers. On 500 unseen sites, the author reports all four fields correct 51.8% of the time against 29.2 for Trafalura."
+      ]
+    },
+    {
+      "start": 167,
+      "title": "P-Accept",
+      "repositories": [
+        "https://github.com/mikutyan4/P-Accept"
+      ],
+      "id": "s008",
+      "end": 192,
+      "paragraphs": [
+        "PX accept is a Python tool that estimates how likely your paper is to get into venues like Nurips, ICLR, or CVPR. Instead of asking a language model for scores, it ranks your draft against about 10 papers the venue accepted last year. Papers are blinded and shuffled, and each head-to-head runs in both directions to cut position bias. You get a PDF with feedback and one of five tiers."
+      ]
+    },
+    {
+      "start": 192,
+      "title": "open-ui",
+      "repositories": [
+        "https://github.com/21ar/open-ui"
+      ],
+      "id": "s009",
+      "end": 216,
+      "paragraphs": [
+        "Open UI is a design reference library that shows coding agents how good mobile interactions behave. Each recording comes with a design.md written for designers and AI agents alike. You point your agent at one AI.md file. It looks up matching examples in a JSON index, then adapts the pattern to your own components and tests touch, keyboard, and reduced motion. Inbox CTL is a keyboard-driven email client for Mac OS."
+      ]
+    },
+    {
+      "start": 216,
+      "title": "inboxctl",
+      "repositories": [
+        "https://github.com/exlee/inboxctl"
+      ],
+      "id": "s010",
+      "end": 241,
+      "paragraphs": [
+        "It syncs your IMAP, and POP 3 accounts into a local database, so search runs on your machine. One rule language handles both search and sorting, so one line can file every GitHub notification and mark it red. Press U to undo and the change is reverted on the server too. AI agents can read mail over MCP but only what you share. Bento combines clawed code, codeex and open code with a full IDE in a single window. Give it a list of tasks"
+      ]
+    },
+    {
+      "start": 241,
+      "title": "bento",
+      "repositories": [
+        "https://github.com/ThreeDotsLabs/bento"
+      ],
+      "id": "s011",
+      "end": 267,
+      "paragraphs": [
+        "and each agent gets its own git branch and work tree to work independently. You can monitor all active terminals, inspect code changes, and send lineby-line feedback directly to the responsible agent. It also supports remote Linux servers so agents keep working even after you close your laptop."
+      ]
+    },
+    {
+      "start": 267,
+      "title": "jillclimb",
+      "repositories": [
+        "https://github.com/openai/jillclimb"
+      ],
+      "id": "s012",
+      "end": 290,
+      "paragraphs": [
+        "OpenAI's Jill Climb is an experimental JavaScript and web assembly runtime written entirely in safe Rust without external dependencies. Developers can control access to files, clocks, and randomness while setting separate limits on computation and memory. Scripts can pause when resources run out and resume without repeating completed operations."
+      ]
+    },
+    {
+      "start": 290,
+      "title": "UiUi",
+      "repositories": [
+        "https://github.com/ktiays/UiUi"
+      ],
+      "id": "s013",
+      "end": 314,
+      "paragraphs": [
+        "UIUI is a C++20 framework that brings UI kits way of building interfaces to iOS, Mac OS, Android, and the web. You get familiar pieces like views, view controllers, navigation and collection views, plus blur and glass effects, spring animations, and rubber band scrolling. Each frame goes to a separate renderer that talks directly to Metal, Vulcan, WebGPU, or WebGL 2."
+      ]
+    },
+    {
+      "start": 314,
+      "title": "Ui_Nexus_Agent",
+      "repositories": [
+        "https://github.com/khangvicky/Ui_Nexus_Agent"
+      ],
+      "id": "s014",
+      "end": 339,
+      "paragraphs": [
+        "UI Nexus Agent lets AI chats on your Windows PC message each other by title. Give Claude the title of a codeex conversation, and it can ask what went wrong, share debugging results, or coordinate a fix without you copying messages between applications. An MCP server handles communication through local inboxes, and incoming messages can reach an active codec session while it's still working."
+      ]
+    },
+    {
+      "start": 339,
+      "title": "notype",
+      "repositories": [
+        "https://github.com/nishant-Tiwari24/notype"
+      ],
+      "id": "s015",
+      "end": 363,
+      "paragraphs": [
+        "No type turns your voice into clean punctuated text directly inside Mac applications. Hold the fin key, speak and release it to insert the result wherever your cursor is. It removes filler words and reads surrounding text to correct names, technical terms, and code identifiers. You can also build a custom vocabulary and run everything locally using OpenAI compatible models."
+      ]
+    },
+    {
+      "start": 363,
+      "title": "hypermouse",
+      "repositories": [
+        "https://github.com/Dazfasta/hypermouse"
+      ],
+      "id": "s016",
+      "end": 388,
+      "paragraphs": [
+        "Hypermouse lets you customize mouse buttons across Windows, Mac OS, and Linux. Even on a basic office mouse, press a button and it shows up, then map it to a shortcut, some text, a media key, or a script. Profiles switch with the window you're in, and a quick tap can do something different from a hold. Hold one button for hypershift, and every other button gets a second function."
+      ]
+    },
+    {
+      "start": 388,
+      "title": "hover",
+      "repositories": [
+        "https://github.com/promptadvisers/hover"
+      ],
+      "id": "s017",
+      "end": 413,
+      "paragraphs": [
+        "Hover is a floating desktop assistant that controls applications through voice or text. Instead of relying on screenshots, it often reads button names in your active window, finds the right one, then checks that the click did what you asked. In safety mode, sending, buying, or deleting needs your approval within 45 seconds. Do a task twice, and it offers to save it as a workflow."
+      ]
+    },
+    {
+      "start": 413,
+      "title": "proxy-server",
+      "repositories": [
+        "https://github.com/samiahraf/proxy-server"
+      ],
+      "id": "s018",
+      "end": 435,
+      "paragraphs": [
+        "Proxy server is a Python-based tool that collects public proxy listings from over 500 sources, removes duplicates, and checks which connections actually work. It verifies both TCP connectivity and HTTP responses, then stores the results in SQLite. A web dashboard lets you monitor availability, filter by country or protocol, and review activity history."
+      ]
+    },
+    {
+      "start": 435,
+      "title": "prisma-render",
+      "repositories": [
+        "https://github.com/Mdx2025/prisma-render"
+      ],
+      "id": "s019",
+      "end": 464,
+      "paragraphs": [
+        "Prisma is a C++ 20 rendering engine that lets developers and AI coding agents create photorealistic 3D images and animations entirely on the CPU. Model an espresso machine once, then generate a dozen different finishes by changing a single material while keeping the lighting and camera fixed. Scenes are stored as editable JSON files, so you can review changes in Git and export animated GB models without installing Blender."
+      ]
+    },
+    {
+      "start": 464,
+      "title": "skyfall",
+      "repositories": [
+        "https://github.com/PycKamil/skyfall"
+      ],
+      "id": "s020",
+      "end": 491,
+      "paragraphs": [
+        "Skyfall is a desktop assistant that runs locally on Apple Silicon Max using Google's Gemma model and Apple's neural engine. Describe a task by voice or text and it examines your screen, identifies controls, and proposes each action before proceeding. You can grant permission once, allow an application permanently, or simply ask it to show you what to do. Screenshots, conversations, and activity logs stay on your Mac."
+      ]
+    },
+    {
+      "start": 491,
+      "title": "caldera",
+      "repositories": [
+        "https://github.com/gokayfem/caldera"
+      ],
+      "id": "s021",
+      "end": 514,
+      "paragraphs": [
+        "Caldera turns a single AIenerated bath house image into 24 reusable 3D materials from hammered copper to veed. The developer combines sampled textures with custom GLSL shaders to generate six texture maps per material. An interactive browser viewer lets you rotate each surface, adjust lighting and roughness, and inspect individual maps."
+      ]
+    },
+    {
+      "start": 514,
+      "title": "tables",
+      "repositories": [
+        "https://github.com/taylorotwell/tables"
+      ],
+      "id": "s022",
+      "end": 539,
+      "paragraphs": [
+        "Tables is a native Mac OS spreadsheet app from Taylor Uwell, the creator of Laravel. Pitched as Apple Notes for Excel, it stays minimal but gives you more than 100 functions, including XLOOKUP, plus sorting, cell colors, and CSV import and export. A built-in MCP server lets Claude or Chat GPT create and edit tables while you watch. Command Z reverts an agent's edits one step at a time."
+      ]
+    },
+    {
+      "start": 539,
+      "title": "freedive",
+      "repositories": [
+        "https://github.com/LarryWg/freedive"
+      ],
+      "id": "s023",
+      "end": 572,
+      "paragraphs": [
+        "Free dive is an open-source Android assistant that you control by voice or text. Simple commands like starting a timer, converting units, or checking a time zone work offline with no account and no model download. The control app adds a floating mant that can tap, scroll, and type through Android's accessibility service and connects to your own model server. Patchbay turns your clawed code, codecs, and open code sessions into interactive graphs. You can see which tasks were delegated to sub agents, what commands they're running, and where they're waiting for your approval. Replay any prompt as an animation. Scrub through individual"
+      ]
+    },
+    {
+      "start": 572,
+      "title": "patchbay",
+      "repositories": [
+        "https://github.com/ktataa/patchbay"
+      ],
+      "id": "s024",
+      "end": 585,
+      "paragraphs": [
+        "actions, and identify work your agents keep repeating across sessions."
+      ]
+    },
+    {
+      "start": 585,
+      "title": "tempu",
+      "repositories": [
+        "https://github.com/ethanplusai/tempu"
+      ],
+      "id": "s025",
+      "end": 611,
+      "paragraphs": [
+        "Tempu is a Mac music editor with a chat panel next to the timeline, so you can make music with your own coding agent. Ask for a change and Claude codeex or a local model through Alama proposes edits to the score. You listen first, then keep or discard them. There's also a piano roll, vocal recording, and stem separation. When you're done, export wave, MIDI, or stems and carry on in Logic."
+      ]
+    },
+    {
+      "start": 611,
+      "title": "gym3d",
+      "repositories": [
+        "https://github.com/devteamdrew/gym3d"
+      ],
+      "id": "s026",
+      "end": 634,
+      "paragraphs": [
+        "Gym 3D gives you 66 pieces of gym equipment built entirely in code with 3JS and GLSL. Every machine comes at real world scale with moving parts you can control frame by frame. Pull down a lap bar and the weight stack follows the cable. You can even change the frame, upholstery, and metal finishes in real time. Then drop everything straight into your own 3D scene. Echo lets you control your Windows PC just by talking to it."
+      ]
+    },
+    {
+      "start": 634,
+      "title": "echo",
+      "repositories": [
+        "https://github.com/deegolol/echo"
+      ],
+      "id": "s027",
+      "end": 659,
+      "paragraphs": [
+        "Ask it to organize your downloads, fill out a form, or build an Excel spreadsheet. It uses Windows built-in automation tools first, then its own local vision model to find buttons on screen. Move your mouse and it pauses. It even asks for permission before sending messages, submitting forms, or deleting files."
+      ]
+    },
+    {
+      "start": 659,
+      "title": "antitype",
+      "repositories": [
+        "https://github.com/dominikbraun/antitype"
+      ],
+      "id": "s028",
+      "end": 683,
+      "paragraphs": [
+        "Anti-ype lets you create an AI clone of yourself. Give it a task on your Mac, then video call it from your phone to check on progress. A single photo becomes your live avatar, and a short voice sample lets Quen recreate your voice locally. Claude reads the screen and directs the mouse and keyboard. You can block sensitive apps or stop everything with a keyboard shortcut."
+      ]
+    },
+    {
+      "start": 683,
+      "title": "NemoSand",
+      "repositories": [
+        "https://github.com/RNA4219/NemoSand"
+      ],
+      "id": "s029",
+      "end": 708,
+      "paragraphs": [
+        "Neimosand is a research project that takes the memory table from one language model and plugs it into a completely different one. The donor is a Deepseek model. The receiver is a 95 billion parameter model and neither file gets changed. Because the two split text differently, a small bridge translates between them. It adds only about 153 megabytes of GPU memory."
+      ]
+    },
+    {
+      "start": 708,
+      "title": "papero-engine",
+      "repositories": [
+        "https://github.com/joshpuckett/papero-engine"
+      ],
+      "id": "s030",
+      "end": 734,
+      "paragraphs": [
+        "Peppo is a TypeScript library that cleans up scans and photos of printed pages right in your browser. It finds the sheet by its color and edges. Tries small rotations until the lines of text sit level, then evens out the margins and softens shadows. There's no AI model and no network calls so your pages never leave your device. For multi-page jobs, it matches margins across the whole set."
+      ]
+    },
+    {
+      "start": 734,
+      "title": "satoshi-portal",
+      "repositories": [
+        "https://github.com/JusticeGate/satoshi-portal"
+      ],
+      "id": "s031",
+      "end": 759,
+      "paragraphs": [
+        "Satoshi Portal takes you back to January 3rd, 2009 inside a retro CRT terminal where you can chat with an AI version of Satoshi Nakamoto. Ask why Bitcoin has a 21 million coin limit or how the Genesis block works. The character sticks to what was known in 2009. A tiny language model runs entirely on your phone or computer with no account or API key required."
+      ]
+    },
+    {
+      "start": 759,
+      "title": "TerpPilot",
+      "repositories": [
+        "https://github.com/OnlyTerp/TerpPilot"
+      ],
+      "id": "s032",
+      "end": 783,
+      "paragraphs": [
+        "Turpp Pilot is a voice assistant for Windows that operates your apps in the background while you keep using your mouse. Ask it to fill out an order, interrupt halfway to change the quantity, or have it ask codeex why your build failed and read the answer aloud. It starts planning while you're still speaking, waits until you finish before acting, and can run entirely on your own hardware."
+      ]
+    },
+    {
+      "start": 783,
+      "title": "Rustyrar",
+      "repositories": [
+        "https://github.com/Sujalx77/Rustyrar"
+      ],
+      "id": "s033",
+      "end": 808,
+      "paragraphs": [
+        "Rusty Roar is a lightweight archive manager built in Rust for Windows and Linux. You can preview images, read source code, and inspect files inside an archive before extracting anything. On Windows, just drag the files you need straight into Explorer. It supports encrypted ZIP and 7Z archives, lets you pause and resume extraction, and includes a command line tool for automating backups."
+      ]
+    },
+    {
+      "start": 808,
+      "title": "Harmonic-Reasoning",
+      "repositories": [
+        "https://github.com/houlong-xiong/Harmonic-Reasoning"
+      ],
+      "id": "s034",
+      "end": 834,
+      "paragraphs": [
+        "Imagine a robot reaching for a cup just as you slide it across the table. Harmonic reasoning trains robots to rethink their next move while they're still moving. In one configuration, the model plans 50 actions ahead, but executes just 10 at a time. As fresh camera frames arrive, it continuously adjusts the remaining movements, giving the robot a chance to correct its reach midmotion."
+      ]
+    },
+    {
+      "start": 834,
+      "title": "slopsans",
+      "repositories": [
+        "https://github.com/context-dot-dev/slopsans"
+      ],
+      "id": "s035",
+      "end": 857,
+      "paragraphs": [
+        "Slopands is a font that catches common AI writing cliches as you type. Write let that sink in and the phrase gets underlined. Change in to into, and the underline disappears. The matching rules are built directly into the font using open type features. Just switch your draft to slop sands. Rewrite anything that sounds generic, then switch back to your usual font."
+      ]
+    },
+    {
+      "start": 857,
+      "title": "grove",
+      "repositories": [
+        "https://github.com/charles-grove/grove"
+      ],
+      "id": "s036",
+      "end": 885,
+      "paragraphs": [
+        "Grove is a self-hosted AI workspace that learns from your corrections. Say its email writer keeps sounding too formal. Fix one reply and Grove turns that correction into a lesson, rewrites the tools instructions, then tests both versions against examples the new one hasn't seen. The update only goes live if it performs better. You can inspect every revision and roll back anytime."
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Welcome back to GitHub Awesome. This is GitHub Trending Weekly 66 35 trending open- source projects on GitHub right now. Let's go."
+    },
+    {
+      "start": 10.0,
+      "end": 10.0,
+      "text": "Blood is a pre-alpha systems language that compiles to native code and web assembly. It checks ownership at compile time without a garbage collector or"
+    },
+    {
+      "start": 19.0,
+      "end": 19.0,
+      "text": "lifetime parameters. Functions declare services like the file system or clock so tests can swap them for in-memory"
+    },
+    {
+      "start": 26.0,
+      "end": 26.0,
+      "text": "fakes. The repo reports checking a oneline change across its 3.6 million lines took about 2 seconds."
+    },
+    {
+      "start": 35.0,
+      "end": 35.0,
+      "text": "Cuckoo remote is a remote desktop application that lets you monitor up to 16 computers in a single grid."
+    },
+    {
+      "start": 42.0,
+      "end": 42.0,
+      "text": "Doubleclick any screen to open a dedicated session streaming at up to 144 hertz. You can transfer files, access"
+    },
+    {
+      "start": 49.0,
+      "end": 49.0,
+      "text": "remote terminals without SSH, and control devices without root. It supports Windows, Mac OS, Linux, mobile"
+    },
+    {
+      "start": 57.0,
+      "end": 57.0,
+      "text": "devices, and browsers with end-to-end encryption and optional self-hosted relay servers."
+    },
+    {
+      "start": 63.0,
+      "end": 63.0,
+      "text": "Spanner Code Graph gives AI coding agents a shared map of your team's code bases. Each repository is indexed once,"
+    },
+    {
+      "start": 70.0,
+      "end": 70.0,
+      "text": "allowing clawed code, codecs, and anti-gravity to trace function calls, inspect dependencies, and identify what might break when you change a function."
+    },
+    {
+      "start": 80.0,
+      "end": 80.0,
+      "text": "Agents can even explore repositories you haven't cloned locally. The graph runs on Google Cloud Spanner or locally"
+    },
+    {
+      "start": 86.0,
+      "end": 86.0,
+      "text": "through Spanner Omni. Wingsuit lets you control your Mac through natural voice commands. Ask it to organize invoices by"
+    },
+    {
+      "start": 94.0,
+      "end": 94.0,
+      "text": "company and amount, identify overdue payments, or reschedule a meeting and draft an email. Everyday commands like opening applications and arranging"
+    },
+    {
+      "start": 102.0,
+      "end": 102.0,
+      "text": "windows work without an AI model. More complex tasks can use claude, open AAI, open router, or a local model."
+    },
+    {
+      "start": 111.0,
+      "end": 111.0,
+      "text": "Chipsel squeezes an experimental LTE base station onto a single ESP32S31 microcontroller. To keep up with 4G"
+    },
+    {
+      "start": 119.0,
+      "end": 119.0,
+      "text": "timing, it replays predictable signals from precomputed tables, and its replies use only a narrow slice of the channel."
+    },
+    {
+      "start": 126.0,
+      "end": 126.0,
+      "text": "One core handles radio timing while the other processes the data. This is strictly for a shielded authorized lab"
+    },
+    {
+      "start": 134.0,
+      "end": 134.0,
+      "text": "because it transmits on licensed spectrum."
+    },
+    {
+      "start": 137.0,
+      "end": 137.0,
+      "text": "Webstract is a small library that pulls the title, authors, date, and clean article text out of raw HTML with no"
+    },
+    {
+      "start": 144.0,
+      "end": 144.0,
+      "text": "language model. A streaming parser breaks the page into blocks. Then, seven tiny decision tree models packed into about 30 kilobytes decide what's what."
+    },
+    {
+      "start": 153.0,
+      "end": 153.0,
+      "text": "It runs offline in node, browsers, or edge workers. On 500 unseen sites, the author reports all four fields correct"
+    },
+    {
+      "start": 161.0,
+      "end": 161.0,
+      "text": "51.8% of the time against 29.2 for Trafalura."
+    },
+    {
+      "start": 167.0,
+      "end": 167.0,
+      "text": "PX accept is a Python tool that estimates how likely your paper is to get into venues like Nurips, ICLR, or CVPR."
+    },
+    {
+      "start": 176.0,
+      "end": 176.0,
+      "text": "Instead of asking a language model for scores, it ranks your draft against about 10 papers the venue accepted last year. Papers are blinded and shuffled,"
+    },
+    {
+      "start": 184.0,
+      "end": 184.0,
+      "text": "and each head-to-head runs in both directions to cut position bias. You get a PDF with feedback and one of five tiers."
+    },
+    {
+      "start": 192.0,
+      "end": 192.0,
+      "text": "Open UI is a design reference library that shows coding agents how good mobile interactions behave. Each recording"
+    },
+    {
+      "start": 199.0,
+      "end": 199.0,
+      "text": "comes with a design.md written for designers and AI agents alike. You point your agent at one AI.md file. It looks"
+    },
+    {
+      "start": 207.0,
+      "end": 207.0,
+      "text": "up matching examples in a JSON index, then adapts the pattern to your own components and tests touch, keyboard,"
+    },
+    {
+      "start": 214.0,
+      "end": 214.0,
+      "text": "and reduced motion. Inbox CTL is a keyboard-driven email client for Mac OS."
+    },
+    {
+      "start": 220.0,
+      "end": 220.0,
+      "text": "It syncs your IMAP, and POP 3 accounts into a local database, so search runs on your machine. One rule language handles both search and"
+    },
+    {
+      "start": 228.0,
+      "end": 228.0,
+      "text": "sorting, so one line can file every GitHub notification and mark it red."
+    },
+    {
+      "start": 233.0,
+      "end": 233.0,
+      "text": "Press U to undo and the change is reverted on the server too. AI agents can read mail over MCP but only what you"
+    },
+    {
+      "start": 240.0,
+      "end": 240.0,
+      "text": "share. Bento combines clawed code, codeex and open code with a full IDE in a single window. Give it a list of tasks"
+    },
+    {
+      "start": 249.0,
+      "end": 249.0,
+      "text": "and each agent gets its own git branch and work tree to work independently. You can monitor all active terminals, inspect code changes, and send"
+    },
+    {
+      "start": 257.0,
+      "end": 257.0,
+      "text": "lineby-line feedback directly to the responsible agent. It also supports remote Linux servers so agents keep working even after you close your laptop."
+    },
+    {
+      "start": 267.0,
+      "end": 267.0,
+      "text": "OpenAI's Jill Climb is an experimental JavaScript and web assembly runtime written entirely in safe Rust without external dependencies."
+    },
+    {
+      "start": 276.0,
+      "end": 276.0,
+      "text": "Developers can control access to files, clocks, and randomness while setting separate limits on computation and memory. Scripts can pause when resources"
+    },
+    {
+      "start": 285.0,
+      "end": 285.0,
+      "text": "run out and resume without repeating completed operations."
+    },
+    {
+      "start": 290.0,
+      "end": 290.0,
+      "text": "UIUI is a C++20 framework that brings UI kits way of building interfaces to iOS, Mac OS, Android, and the web. You get"
+    },
+    {
+      "start": 298.0,
+      "end": 298.0,
+      "text": "familiar pieces like views, view controllers, navigation and collection views, plus blur and glass effects, spring animations, and rubber band"
+    },
+    {
+      "start": 305.0,
+      "end": 305.0,
+      "text": "scrolling. Each frame goes to a separate renderer that talks directly to Metal, Vulcan, WebGPU, or WebGL 2."
+    },
+    {
+      "start": 314.0,
+      "end": 314.0,
+      "text": "UI Nexus Agent lets AI chats on your Windows PC message each other by title."
+    },
+    {
+      "start": 320.0,
+      "end": 320.0,
+      "text": "Give Claude the title of a codeex conversation, and it can ask what went wrong, share debugging results, or coordinate a fix without you copying"
+    },
+    {
+      "start": 328.0,
+      "end": 328.0,
+      "text": "messages between applications. An MCP server handles communication through local inboxes, and incoming messages can"
+    },
+    {
+      "start": 336.0,
+      "end": 336.0,
+      "text": "reach an active codec session while it's still working."
+    },
+    {
+      "start": 339.0,
+      "end": 339.0,
+      "text": "No type turns your voice into clean punctuated text directly inside Mac applications. Hold the fin key, speak and release it to insert the result"
+    },
+    {
+      "start": 348.0,
+      "end": 348.0,
+      "text": "wherever your cursor is. It removes filler words and reads surrounding text to correct names, technical terms, and"
+    },
+    {
+      "start": 355.0,
+      "end": 355.0,
+      "text": "code identifiers. You can also build a custom vocabulary and run everything locally using OpenAI compatible models."
+    },
+    {
+      "start": 363.0,
+      "end": 363.0,
+      "text": "Hypermouse lets you customize mouse buttons across Windows, Mac OS, and Linux. Even on a basic office mouse,"
+    },
+    {
+      "start": 371.0,
+      "end": 371.0,
+      "text": "press a button and it shows up, then map it to a shortcut, some text, a media key, or a script. Profiles switch with"
+    },
+    {
+      "start": 378.0,
+      "end": 378.0,
+      "text": "the window you're in, and a quick tap can do something different from a hold."
+    },
+    {
+      "start": 382.0,
+      "end": 382.0,
+      "text": "Hold one button for hypershift, and every other button gets a second function."
+    },
+    {
+      "start": 388.0,
+      "end": 388.0,
+      "text": "Hover is a floating desktop assistant that controls applications through voice or text. Instead of relying on screenshots, it often reads button names"
+    },
+    {
+      "start": 396.0,
+      "end": 396.0,
+      "text": "in your active window, finds the right one, then checks that the click did what you asked. In safety mode, sending,"
+    },
+    {
+      "start": 403.0,
+      "end": 403.0,
+      "text": "buying, or deleting needs your approval within 45 seconds. Do a task twice, and it offers to save it as a workflow."
+    },
+    {
+      "start": 413.0,
+      "end": 413.0,
+      "text": "Proxy server is a Python-based tool that collects public proxy listings from over 500 sources, removes duplicates, and checks which connections actually work."
+    },
+    {
+      "start": 422.0,
+      "end": 422.0,
+      "text": "It verifies both TCP connectivity and HTTP responses, then stores the results in SQLite. A web dashboard lets you"
+    },
+    {
+      "start": 429.0,
+      "end": 429.0,
+      "text": "monitor availability, filter by country or protocol, and review activity history."
+    },
+    {
+      "start": 435.0,
+      "end": 435.0,
+      "text": "Prisma is a C++ 20 rendering engine that lets developers and AI coding agents create photorealistic 3D images and"
+    },
+    {
+      "start": 443.0,
+      "end": 443.0,
+      "text": "animations entirely on the CPU. Model an espresso machine once, then generate a dozen different finishes by changing a"
+    },
+    {
+      "start": 451.0,
+      "end": 451.0,
+      "text": "single material while keeping the lighting and camera fixed. Scenes are stored as editable JSON files, so you can review changes in Git and export"
+    },
+    {
+      "start": 460.0,
+      "end": 460.0,
+      "text": "animated GB models without installing Blender."
+    },
+    {
+      "start": 464.0,
+      "end": 464.0,
+      "text": "Skyfall is a desktop assistant that runs locally on Apple Silicon Max using Google's Gemma model and Apple's neural"
+    },
+    {
+      "start": 471.0,
+      "end": 471.0,
+      "text": "engine. Describe a task by voice or text and it examines your screen, identifies controls, and proposes each action"
+    },
+    {
+      "start": 479.0,
+      "end": 479.0,
+      "text": "before proceeding. You can grant permission once, allow an application permanently, or simply ask it to show you what to do. Screenshots,"
+    },
+    {
+      "start": 487.0,
+      "end": 487.0,
+      "text": "conversations, and activity logs stay on your Mac."
+    },
+    {
+      "start": 491.0,
+      "end": 491.0,
+      "text": "Caldera turns a single AIenerated bath house image into 24 reusable 3D materials from hammered copper to veed."
+    },
+    {
+      "start": 500.0,
+      "end": 500.0,
+      "text": "The developer combines sampled textures with custom GLSL shaders to generate six texture maps per material. An interactive browser viewer lets you"
+    },
+    {
+      "start": 508.0,
+      "end": 508.0,
+      "text": "rotate each surface, adjust lighting and roughness, and inspect individual maps."
+    },
+    {
+      "start": 514.0,
+      "end": 514.0,
+      "text": "Tables is a native Mac OS spreadsheet app from Taylor Uwell, the creator of Laravel. Pitched as Apple Notes for Excel, it stays minimal but gives you"
+    },
+    {
+      "start": 523.0,
+      "end": 523.0,
+      "text": "more than 100 functions, including XLOOKUP, plus sorting, cell colors, and CSV import and export. A built-in MCP"
+    },
+    {
+      "start": 531.0,
+      "end": 531.0,
+      "text": "server lets Claude or Chat GPT create and edit tables while you watch. Command Z reverts an agent's edits one step at a time."
+    },
+    {
+      "start": 539.0,
+      "end": 539.0,
+      "text": "Free dive is an open-source Android assistant that you control by voice or text. Simple commands like starting a"
+    },
+    {
+      "start": 547.0,
+      "end": 547.0,
+      "text": "timer, converting units, or checking a time zone work offline with no account and no model download. The control app"
+    },
+    {
+      "start": 555.0,
+      "end": 555.0,
+      "text": "adds a floating mant that can tap, scroll, and type through Android's accessibility service and connects to your own model server. Patchbay turns"
+    },
+    {
+      "start": 564.0,
+      "end": 564.0,
+      "text": "your clawed code, codecs, and open code sessions into interactive graphs. You can see which tasks were delegated to"
+    },
+    {
+      "start": 571.0,
+      "end": 571.0,
+      "text": "sub agents, what commands they're running, and where they're waiting for your approval. Replay any prompt as an animation. Scrub through individual"
+    },
+    {
+      "start": 579.0,
+      "end": 579.0,
+      "text": "actions, and identify work your agents keep repeating across sessions."
+    },
+    {
+      "start": 585.0,
+      "end": 585.0,
+      "text": "Tempu is a Mac music editor with a chat panel next to the timeline, so you can make music with your own coding agent."
+    },
+    {
+      "start": 592.0,
+      "end": 592.0,
+      "text": "Ask for a change and Claude codeex or a local model through Alama proposes edits to the score. You listen first, then"
+    },
+    {
+      "start": 600.0,
+      "end": 600.0,
+      "text": "keep or discard them. There's also a piano roll, vocal recording, and stem separation. When you're done, export wave, MIDI, or stems and carry on in Logic."
+    },
+    {
+      "start": 611.0,
+      "end": 611.0,
+      "text": "Gym 3D gives you 66 pieces of gym equipment built entirely in code with 3JS and GLSL. Every machine comes at"
+    },
+    {
+      "start": 619.0,
+      "end": 619.0,
+      "text": "real world scale with moving parts you can control frame by frame. Pull down a lap bar and the weight stack follows the cable. You can even change the frame,"
+    },
+    {
+      "start": 628.0,
+      "end": 628.0,
+      "text": "upholstery, and metal finishes in real time. Then drop everything straight into your own 3D scene. Echo lets you control your Windows PC just by talking to it."
+    },
+    {
+      "start": 639.0,
+      "end": 639.0,
+      "text": "Ask it to organize your downloads, fill out a form, or build an Excel spreadsheet. It uses Windows built-in automation tools first, then its own"
+    },
+    {
+      "start": 648.0,
+      "end": 648.0,
+      "text": "local vision model to find buttons on screen. Move your mouse and it pauses."
+    },
+    {
+      "start": 652.0,
+      "end": 652.0,
+      "text": "It even asks for permission before sending messages, submitting forms, or deleting files."
+    },
+    {
+      "start": 659.0,
+      "end": 659.0,
+      "text": "Anti-ype lets you create an AI clone of yourself. Give it a task on your Mac, then video call it from your phone to"
+    },
+    {
+      "start": 667.0,
+      "end": 667.0,
+      "text": "check on progress. A single photo becomes your live avatar, and a short voice sample lets Quen recreate your"
+    },
+    {
+      "start": 674.0,
+      "end": 674.0,
+      "text": "voice locally. Claude reads the screen and directs the mouse and keyboard. You can block sensitive apps or stop everything with a keyboard shortcut."
+    },
+    {
+      "start": 683.0,
+      "end": 683.0,
+      "text": "Neimosand is a research project that takes the memory table from one language model and plugs it into a completely different one. The donor is a Deepseek"
+    },
+    {
+      "start": 692.0,
+      "end": 692.0,
+      "text": "model. The receiver is a 95 billion parameter model and neither file gets changed. Because the two split text"
+    },
+    {
+      "start": 700.0,
+      "end": 700.0,
+      "text": "differently, a small bridge translates between them. It adds only about 153 megabytes of GPU memory."
+    },
+    {
+      "start": 708.0,
+      "end": 708.0,
+      "text": "Peppo is a TypeScript library that cleans up scans and photos of printed pages right in your browser. It finds"
+    },
+    {
+      "start": 716.0,
+      "end": 716.0,
+      "text": "the sheet by its color and edges. Tries small rotations until the lines of text sit level, then evens out the margins"
+    },
+    {
+      "start": 723.0,
+      "end": 723.0,
+      "text": "and softens shadows. There's no AI model and no network calls so your pages never leave your device. For multi-page jobs, it matches margins across the whole set."
+    },
+    {
+      "start": 734.0,
+      "end": 734.0,
+      "text": "Satoshi Portal takes you back to January 3rd, 2009 inside a retro CRT terminal where you can chat with an AI version of"
+    },
+    {
+      "start": 742.0,
+      "end": 742.0,
+      "text": "Satoshi Nakamoto. Ask why Bitcoin has a 21 million coin limit or how the Genesis block works. The character sticks to"
+    },
+    {
+      "start": 750.0,
+      "end": 750.0,
+      "text": "what was known in 2009. A tiny language model runs entirely on your phone or computer with no account or API key required."
+    },
+    {
+      "start": 759.0,
+      "end": 759.0,
+      "text": "Turpp Pilot is a voice assistant for Windows that operates your apps in the background while you keep using your mouse. Ask it to fill out an order,"
+    },
+    {
+      "start": 768.0,
+      "end": 768.0,
+      "text": "interrupt halfway to change the quantity, or have it ask codeex why your build failed and read the answer aloud."
+    },
+    {
+      "start": 775.0,
+      "end": 775.0,
+      "text": "It starts planning while you're still speaking, waits until you finish before acting, and can run entirely on your own hardware."
+    },
+    {
+      "start": 784.0,
+      "end": 784.0,
+      "text": "Rusty Roar is a lightweight archive manager built in Rust for Windows and Linux. You can preview images, read source code, and inspect files inside an"
+    },
+    {
+      "start": 792.0,
+      "end": 792.0,
+      "text": "archive before extracting anything. On Windows, just drag the files you need straight into Explorer. It supports"
+    },
+    {
+      "start": 800.0,
+      "end": 800.0,
+      "text": "encrypted ZIP and 7Z archives, lets you pause and resume extraction, and includes a command line tool for automating backups."
+    },
+    {
+      "start": 809.0,
+      "end": 809.0,
+      "text": "Imagine a robot reaching for a cup just as you slide it across the table."
+    },
+    {
+      "start": 813.0,
+      "end": 813.0,
+      "text": "Harmonic reasoning trains robots to rethink their next move while they're still moving. In one configuration, the"
+    },
+    {
+      "start": 820.0,
+      "end": 820.0,
+      "text": "model plans 50 actions ahead, but executes just 10 at a time. As fresh camera frames arrive, it continuously"
+    },
+    {
+      "start": 828.0,
+      "end": 828.0,
+      "text": "adjusts the remaining movements, giving the robot a chance to correct its reach midmotion."
+    },
+    {
+      "start": 834.0,
+      "end": 834.0,
+      "text": "Slopands is a font that catches common AI writing cliches as you type. Write let that sink in and the phrase gets"
+    },
+    {
+      "start": 841.0,
+      "end": 841.0,
+      "text": "underlined. Change in to into, and the underline disappears. The matching rules are built directly into the font using"
+    },
+    {
+      "start": 848.0,
+      "end": 848.0,
+      "text": "open type features. Just switch your draft to slop sands. Rewrite anything that sounds generic, then switch back to your usual font."
+    },
+    {
+      "start": 857.0,
+      "end": 857.0,
+      "text": "Grove is a self-hosted AI workspace that learns from your corrections. Say its email writer keeps sounding too formal."
+    },
+    {
+      "start": 864.0,
+      "end": 864.0,
+      "text": "Fix one reply and Grove turns that correction into a lesson, rewrites the tools instructions, then tests both versions against examples the new one"
+    },
+    {
+      "start": 873.0,
+      "end": 873.0,
+      "text": "hasn't seen. The update only goes live if it performs better. You can inspect every revision and roll back anytime."
+    }
+  ]
+}
