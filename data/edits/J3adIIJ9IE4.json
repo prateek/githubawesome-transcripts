@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "4626524c65dbee23279a039265e16d71b3451a70c4f710cde6f6ffc392804476",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-23T14:08:35+00:00",
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 1058,
+    "total_tokens": 1387,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 958,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Walgit puts a Git server in one binary backed by S3 or GCS with no database or elected leader. The bucket is the repository. Each server's disk is just a disposable cache. Pushes become immutable log entries while a compare-and-swap manifest decides which update wins, letting multiple instances share storage safely. It includes smart HTTP policies, web hooks, and a web UI."
+      ]
+    }
+  ]
+}
