@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "581fe7cdfaa0324ca9359bbf321adf6fedec641c6f0fcc09911620113b422035",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-25T19:12:57+00:00",
+  "usage": {
+    "prompt_tokens": 336,
+    "completion_tokens": 2388,
+    "total_tokens": 2724,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2278,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "OpenBot gives each agent its own container with its own Chromium login and workspace, so two co-workers aren't sharing a browser profile. Every tool call routes through one gateway that resolves the target, checks it against your rules, writes an audit row, and only then acts or refuses and names the rule. Any AGUI endpoint plugs in. It's alpha, ships with O disabled, and needs a CopilotKit intelligence license to"
+      ]
+    }
+  ]
+}
