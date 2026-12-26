@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "5c149321e7fbdaf804e9c42c932fba254ab41311f55bd89f6fee31d745fdceb3",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "created_at": "2026-12-26T13:49:34+00:00",
+  "usage": {
+    "prompt_tokens": 328,
+    "completion_tokens": 1007,
+    "total_tokens": 1335,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 913,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "fx is a compact coding agent written in Zig, shaped more like a Unix command than a terminal IDE. It can run interactively, answer one-shot requests, resume saved sessions, or embed inside another application as a native binary or WebAssembly module. Skills, MCP tools, sub agents, and scope permission rules extend the core without changing its shell-like interface."
+      ]
+    }
+  ]
+}
