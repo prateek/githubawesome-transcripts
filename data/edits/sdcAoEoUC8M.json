@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "44670ccab5d35e11e952c9df3f555ce5af7e4f9c9bc0c5e70f35a25781ef6f93",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "created_at": "2026-12-27T06:05:13+00:00",
+  "usage": {
+    "prompt_tokens": 334,
+    "completion_tokens": 733,
+    "total_tokens": 1067,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 618,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Book to Skill converts a technical book or documentation folder into an agent skill that loads only the chapter needed for a question. A local extractor cleans the source. Then the generator builds a compact skill file, chapter notes, glossary, patterns, and quick reference rules. It supports PDFs, EPUBs, Office documents, and plain text, with OCR required for scanned PDFs."
+      ]
+    }
+  ]
+}

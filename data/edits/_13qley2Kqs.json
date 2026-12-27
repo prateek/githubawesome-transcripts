@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "e286d7019fbb1a4efa79df60a1101a399ad0f412e944eb1a8aa42a5c06d348da",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "created_at": "2026-12-27T06:04:57+00:00",
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 844,
+    "total_tokens": 1182,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 725,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "PDFcn gives React developers a shadcn style component registry for generating PDFs without starting every document from raw layout primitives. You copy components into your codebase, customize themes, and props, then compose tables, forms, charts, invoices, and reports with either Tacumi or Form. The documentation renders live previews, so changes are visible before export. It's a component collection rather than a hosted editor."
+      ]
+    }
+  ]
+}
