@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "aa0d49698ff02ecd3aaf476993f7366d87a053c17e556b74cc47acb0a808e038",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-27T22:35:34+00:00",
+  "usage": {
+    "prompt_tokens": 4970,
+    "completion_tokens": 9888,
+    "total_tokens": 14858,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6649,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today 62: 35 trending open source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "WinRust rebuilds familiar parts of the Windows desktop in Rust. Press Alt Space to search across your NTFS drives or open its task manager to see which startup programs slowed your last boot. You can move the taskbar to the side and give it a Windows 98 look. Replacing Explorer is optional. If you do, the tabbed file manager lets you browse a zip like a folder and copy out just the file you need."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "OpenSet LLM runs Bonsai, a 27-billion-parameter language model entirely on an x86 CPU with 8 GB of available RAM. In the team's benchmark, an Intel Xeon virtual machine with eight virtual CPUs generated 17 to 20 tokens per second for a single user. You can chat with it in your browser or point an OpenAI-compatible app at the local server."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "This free Python script helps you ask data brokers to delete your personal information. It pulls a list of over 600 registered brokers and drafts 20 personalized requests at a time, ready to send from your own email. When a broker replies, paste the message into the tool and it drafts an answer. It also tracks who hasn't responded and prepares reminders so you can follow up weeks later."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "OpenGame gives coding agents like Claude Code and Codex a studio with 25 playable game templates. One is a speedboat race where you dodge reefs and jump waves on the way to eight checkpoints. You can play it first, then ask your agent to change the course or turn the stormy islands into a tropical lagoon. OpenGame can run automated play tests and publish a web link so someone else can try your version. Agy Fast helps Google Antigravity get through coding tasks with fewer trips back to the"
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "model. When a session starts, the plugin gives the agent a quick map of the repo, including its folders, git status, and available scripts. The agent can then run up to 20 searches in one local call. The project reports about 34% fewer model turns per 10 actions."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Clipy turns a screen recording into a bug report your teammate can watch and your coding agent can read. Hit record. Click the button that's acting up and explain what you expected to happen. Clipy pairs your words with timestamps and screenshots of key moments. Share the video link with your team or give Claude Code or Codex the Markdown file so it can see which button you meant."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "TDL Next is a Rust tool for removing Telegram media from your terminal. Say you want the videos from a chat's last 200 messages. You can export those messages, filter by file type and size, and download the matches in one batch. If the connection drops, it remembers which chunks finished. You can also open a Telegram video in VLC and skip to the part you want while it streams. Kido runs macOS command line tools inside tiny Darwin virtual machines on Apple Silicon Macs using Apple's virtualization framework. Each container"
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "gets its own kernel memory and disk and the team says it boots in about a second. Kido run starts a container. Kido makes an image and Kido push shares it through any OCI registry."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "V2 tracks video edits you make with Claude Code or Codex. Ask your agent to shorten the intro and it saves the new cut alongside the prompt that requested it. You can compare both cuts in your browser and leave a comment at the exact moment a transition feels rushed. If the first cut worked better, you can restore that whole version, including its footage, music, and code."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Blueprint is a Claude Code skill that turns a sketch or floor plan into a 3D house in Blender. In the courtyard example, Claude reads the dimensions from a pen drawing and writes a script that builds 2,444 separate parts down to the strips in the shoe screens. The animation opens on the original sketch. Beams, floorboards, and roof panels land on the paper before the camera takes you inside."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Tabernetes turns a browser tab into a worker node for Kubernetes. Open the page on your phone and tap Join. The cluster assigns your tab a pod and its program runs on a Linux kernel compiled to WebAssembly using your phone's CPU and memory. In one demo, the connected devices each render a few tiles of the same picture. You can see which pieces came from your phone."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "GGUF Radar is a Python scanner that finds poisoned chat templates and hidden payloads in LLM model files without ever running them. It audits chat templates as a syntax tree, checks for executables tacked onto the end of a GGUF file, and looks for data hidden in padding and gaps between tensors. For Hugging Face links, it reads only the header and tail."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Swipterm runs real ARM64 Linux kernels and distros inside an iPhone app with a terminal built on Ghostty's library. It boots unmodified kernels from built-in distros or your own root filesystem on a custom ARM64 emulator that the author says stays fast even without JIT. The app is written in Swift and Go, and you can try it through the public TestFlight beta."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Swarm sends end-to-end encrypted messages, files, and calls directly between devices. If you message someone who's offline, the message waits on your device until you're both reachable. That also works on an office network with no internet connection, so you can still call a co-worker or share your screen. One identity works across up to eight devices, and an incoming call rings all of them. UI Moments is a gallery of 144"
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "featured interface demos you can try in your browser. Turn a dial, swipe to confirm, or open the paper-fold loading animation and adjust its size, color, and timing. When it feels right, export it as standalone HTML or JSX for React. Each demo also has a copyable prompt that points your coding agent to the source and explains how to run it locally. Rust Glass brings Apple's"
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Liquid Glass look to Rust apps. Drag a slider and its handle lifts into a lens, bending the image underneath and changing shape as you speed up or slow down. The GPU renders the effect from whatever is behind the control, even another widget. In the showcase, you can drop in your own photo and adjust the glass while watching it distort the image."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Scroll Tide AI Studio gives Claude nine working websites to adapt in one storefront. Scrolling advances a 481-frame film with product cards appearing when the action pauses. Ask Claude for a site like that and it starts from the source, then swaps in your copy, colors, and media. It takes screenshots at five scroll positions on desktop and mobile to catch scenes that freeze halfway down the page."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Focus Clock is a Pomodoro timer that fits in one HTML file. Open it in your browser. Type the one thing you want to finish and start a 25-minute session. A ring shows your progress and the tab title shows how much time is left while you work in another tab. When you're ready for a break, pick five or 15 minutes. Everything runs locally, including the task you typed."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Little City is a browser game where a few blocks grow into a town and people move in. You can build it yourself or hit Grow a Town, then fly down and explore what popped up. There are over 80 special buildings and events to discover. And if you flatten the place, the residents rebuild it. The whole town looks hand-drawn, but every line is drawn in code. Kestryl shows which programs on"
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "your Windows PC are sending data, how much they send, and where it goes. If an unfamiliar app opens your browser's saved passwords and then uploads data, Kestryl connects those events and explains why they raised an alert. You can block the app's network access with one click. The block stays in Windows Firewall even after you quit Kestryl."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Persistent Agent is an always-on, goal-oriented Slack bot from LangChain built on managed deep agents and LangSmith. One shared agent serves the whole team and each person gets their own memory, schedules, goals, and app sign-ins. It checks goal progress hourly, runs playbooks like a morning brief, and pulls action items from meeting notes."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "100x Engineer Skill is a workflow for Claude Code, Cursor, and Codex built to push agents past almost-works code. It splits work into small blocks, writes six properties like preconditions, invariants, and liveness, and checks every reachable state against your real functions to print the shortest failing path. A second model reviews each round and overnight runs keep iterating until the clock is up. Ascii Sky paints a blue sky out of text characters on an HTML canvas. It includes day, Vice City-"
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "inspired sunset, night, and auto themes with cloud edges modeled on Alex Harri's ASCII rendering method. You can wire it up in vanilla JS with one mount sky call or drop in the React component. The repo also ships helper scripts to generate a sky from your own picture."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Generate Icons helps a coding agent draw original icons that fit your app. It reads your theme and existing icons to work out details like stroke width and corner radius. Before drawing the full set, it shows six to eight new icons beside your current ones in a mockup of your sidebar in light and dark mode. Once you approve the look, it builds the library as SVGs and components for your framework."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "XC Slot is a command line wrapper that speeds up Xcode builds when several coding agents work in parallel Git worktrees. Xcode only reuses build data at the same path. So every fresh worktree normally builds from scratch. XC Slot keeps a few build slots at fixed paths, mirrors your worktree into a free one, and rewrites only the files that changed."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Agent Desktop Fleet is a Go CLI and MCP server that runs many sandboxed Linux desktops on your machine for AI agents to use. Each desktop is a small Vim microVM with Firefox copied from a running template so it starts in about a second. Agents get tools to screenshot, click, type, and run commands while a local console shows every desktop live with a tiling Take Control button."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Lumreels turns a script into a vertical video by having an AI write the code for each scene. Give it a 30-second explainer and you can render the same words as paper cutouts, pixel art, or a low-poly game. It checks preview frames for problems like text spilling off screen, then renders an MP4 with music and optional English or Vietnamese narration. You can swap the voice without rendering the visuals again."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Android2Linux is a set of guides, scripts, and an agent skill for turning an Android phone into a Linux computer running postmarketOS or Ubuntu Touch with no Google account. You point an AI assistant at the repo and it reads per-phone folders, safety rules, and guides for flashing and modem debugging. The goal is a pocket machine for the terminal, SSH, and scripts."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Tab C runs each Linux container in a browser tab. It boots a Linux kernel compiled to WebAssembly inside Chromium while a helper on your computer reads files from the container image and handles network connections. In the Compose demo, a web server runs in one tab and Redis runs in another. Refresh the page and the server asks Redis to count one more visit."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Tether lets you leave your Android phone in your bag and use its SIM from your iPhone. Scan a QR code to pair the phones over an end-to-end encrypted Bluetooth connection. When a verification code lands on the Android, you can copy it on your iPhone. You can also text from either Android SIM and answer calls on the iPhone's usual call screen with two-way audio on supported Android phones."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Side by Side lets you see how the same website behaves in Firefox, Chromium, and Epiphany, a browser that uses WebKit. Paste a URL, and all three open side by side in one tab, each running in its own Linux virtual machine through WebAssembly. You can click through a menu, switch to a phone-sized view, and send a teammate a link that opens the same page with the same settings."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Jarvis is a desktop voice assistant that can see your screen. Hold a shortcut and ask where to click. It can answer out loud and draw a circle around the button or click it for you if you've enabled app control. Jarvis also reads your project notes. Each chat starts with your instructions so you can tell it which files to consult and where to save its research."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Sim Drop is a macOS app that puts every booted iOS simulator in the Finder sidebar as a folder. Each one holds a photos and videos folder and a downloads folder so you can drag files in and out like any other drive. A file provider extension handles the folders while a small helper imports photos through Xcode simctl. When a simulator shuts down, its folder disappears from Finder."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Lip Dictation lets you give Claude Code a prompt by silently mouthing words at your webcam. On an Apple Silicon Mac, press the camera button, mouth 'run the tests,' then hit stop. A local lip-reading model puts its best guess at your cursor, so you can edit it before sending. You can also record a few dozen phrases to teach the model how you form words. Effect Institute teaches Effect, a TypeScript library, through narrated lessons where the code changes as you"
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "listen. In one example, the moment the narrator says 'greet,' the message in the code changes from 'hi' to 'hello world.' You can build lessons the same way. Write a transcript in Markdown, record your narration, and pick the words that trigger each change on screen."
+      ]
+    }
+  ]
+}
