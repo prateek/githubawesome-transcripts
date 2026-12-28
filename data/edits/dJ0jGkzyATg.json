@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "cdd3dc137d8c37a95f1a187ba326bcaa79dfc57f0e12ad3e5124be1836902ddd",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-28T22:52:18+00:00",
+  "usage": {
+    "prompt_tokens": 4973,
+    "completion_tokens": 11256,
+    "total_tokens": 16229,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7999,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today, number 65. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Context Mode is an MCP server that keeps tool output from flooding an AI coding agent's context window. It runs commands in sandbox subprocesses so only the printed result reaches the agent and logs file edits, git operations, tasks, and decisions to SQLite, pulling the relevant ones back with BM25 search after compaction. It works with Claude Code, Codex, and more."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "TreeGen Studio generates procedural trees, shrubs, grasses, and wildflowers for Three.js with editable PBR materials, levels of detail, and impostors. Every plant comes from a seed and a recipe, and the editor builds the geometry and textures right in your browser. It covers 156 species, adds bark detail and branch collars, and exports GLB or OBJ models, texture sets, and impostor atlases."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Baku is a headless Blender daemon, CLI, and MCP server for AI agents. Instead of executing arbitrary Python, they drive Blender's BPY API in PsychoScript, a confined JavaScript language with snapshots and exact rollbacks inside a warm process. Documents edit on CPU while Eevee and Cycles jobs run in isolated GPU workers with shared shader caches."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Lumos AR lets you move light between real lamps with your hands on a Meta Quest 3. You place markers on your lamps, pull the light into your palm, and send it to another lamp, or pick a new color from floating orbs. It reads your gestures through OpenXR and sends commands to a light provider with a Home Assistant example for real lamps. Spatial anchors remember where each lamp is. VoxAuth is a self-hosted push 2FA server and authenticator app that replaces SMS"
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "or TOTP codes with no cloud. When a web login, SSH session, or proxy connection hits your server, it sends up to 20 context fields like IP and browser to your device. One swipe allows or blocks it using an ECDSA P-256 device signature, with apps across mobile and desktop plus SDKs for PHP, Go, Python, and Node.js."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Cloud Lab is a realtime volumetric cloud renderer for WebGL2 in plain ES modules and GLSL shaders with no build step or dependencies. It decouples eight cloud families from seven lighting rigs, so you can swap silver backlight for moonlight without resetting the seed or wind phase. Each frame ray marches an eroded 3D noise volume using an optical depth cache and temporal accumulation."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "owlr-ai is a VS Code extension and Rust command-line tool that lets you watch Claude Code and Codex edit your files. Each edit is replayed live in the editor with a caret labeled with the agent's name, and changes are grouped by prompt in a view you can link to commits. Agent hooks send events over a local connection authenticated with HMAC. It also works in Cursor, Windsurf, and VSCodium."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Offidia is a Notion-style workspace that fits inside a single HTML file. Open it in your browser and you can write notes, build databases, and switch between Kanban boards, calendars, and timelines, all offline. You can even import an entire Obsidian vault or a Notion export. The editor and your notes live in the same file, so copying it to another computer brings the whole workspace with you. DroidPod turns a spare Android phone into a device your AI agent can control remotely. Ask it to"
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "find tonight's restaurant reservation and send the address to your family chat. It reads the screen, switches apps, and types the message. The MCP server runs directly on the phone so your computer can stay off. You can pause access or revoke it entirely from the phone. Foil is a Rust tool that automatically unwraps 3D models for texturing. Give it a mesh and it finds"
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "places to hide the seams, flattens the pieces, and packs them into a single square UV map. It even fits smaller pieces into gaps inside larger ones to save texture space. You can run it from the terminal or bring it into a browser through WebAssembly."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "RustXNG is a self-hosted search engine written in Rust that combines results from multiple search providers into one ranked list. Connect it to an AI agent through MCP and the agent can search the web, open a result, and pull out the three passages most relevant to its question. You can also build a local index of selected websites or import a Wikipedia dump for offline searches."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "pmd-rs is a Rust toolkit that turns ordinary markdown into a portable document with its fonts, local images, and page layout stored inside the file. You can apply your own stylesheet, export the result as a PDF or individual SVG pages, and even fill out forms or recalculate spreadsheet formulas from the terminal. The same rendering engine runs in the browser through WebAssembly."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "freemux lets you manage 10 different coding agents from a single terminal. Start debugging a problem in Claude Code, then hand the conversation to Codex without explaining everything again. You can also send the same task to several agents for a second opinion. For code changes, freemux can work in an isolated Git worktree, run your tests, and show you the diff before you accept or discard it. Proof of Humanity lets you search the internet as it existed"
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "the day before ChatGPT launched. Its experimental search engine, Web 4, limits archived results to November 29th, 2022 or earlier. Tap a square eight times and it checks your rhythm to estimate whether you're human. You can then enter a website address and drag a timeline all the way back to 1996 to explore archived versions."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Fast Justify fixes those awkward gaps between words you sometimes see in justified text on websites. It uses the same line-breaking algorithm as TeX to calculate where every line in a paragraph should end together. It then returns precise word and letter spacing for each line. You can even give individual lines different widths to wrap text around an oversized opening letter."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Plinth tells you whether your PC can run a language model before you download it. It reads the model's file headers directly from Hugging Face, estimates how much GPU memory you'll need, and recommends a quantized version that fits. Then it downloads the model and starts the inference engine. You can switch models without changing the local API address in Claude Code or Open WebUI. Tsuki is a Rust and CUDA"
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "engine for continual learning paired with the Small Tide inference server. By day, a local proxy logs your chats and tool runs, skipping anything tagged no-learn. Overnight, a dream cycle distills skills from those logs, updates the weights in one pass, and only promotes the result if it passes in eval. The author reports a held-out score rising from 70.66% to 77.9% after two nights."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Git MQ is a merge queue built for developers running multiple coding agents in parallel. Each agent works in its own Git worktree and submits changes to a shared queue. Git MQ batches the commits and runs your tests. If a batch fails, it splits it apart to isolate the offending changes and lets the passing ones through. You can watch the entire process live from your terminal."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Watershed is a 40-second cinematic flight through four landscapes built entirely in code. The creator used Codex to build a custom 3D renderer with Python, ModernGL, and GLSL. Everything from the foam curling around river rocks to the individual wing movements of birds at sunset is simulated. All eight shots were rendered in native 4K at 60 frames per second on a laptop with integrated graphics."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "GetFoss turns GitHub repositories into an app store for Android, iOS, Windows, macOS, Linux, and the web. Browse by platform, preview screenshots, and download the right installer directly from the developer's latest GitHub release. It automatically skips debug builds and source archives for tools distributed through package managers like npm or Homebrew. It pulls the installation commands straight from the README."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Pitch Replay turns football tracking data into an interactive overhead view of a match. You can slow down a counterattack, trace each player's movement, and switch on defensive lines to see where gaps opened up. Click a player to check their speed and distance covered or turn on heat maps to study team positioning. You can export the entire replay as a 1080p video without any original match footage."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "mov2rig is an agent skill that turns a video into 3D character animation. You attach a clip and optionally a character model, and the agent tracks each performer separately, estimating 33 body landmarks per person. It solves joint rotations, checks foot contact, and transfers the motion to robots or your rigged character. The output is an animated GLB, an offline HTML viewer, or an MP4."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "This project gets the macOS 27 desktop running on a Raspberry Pi 5 with just 4 GB of RAM. Finder, Terminal, and System Settings run directly on the Pi's ARM cores through a compatibility layer on Linux. Apple's Metal graphics calls get translated into Vulkan and rendered in software. You can connect a monitor over HDMI or control the entire desktop from a browser."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Sweep is a desktop cleaner for macOS that understands developer tools. It finds forgotten build folders, Xcode simulator caches, and package manager leftovers from Homebrew, npm, and Cargo. You can review what's taking up space, protect folders you want to keep, and hold down a button to confirm removal. Everything goes to the trash so you can restore it later. Sagrada Familia recreates 144 years of construction on Barcelona's"
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Sagrada Familia in a two-minute Blender animation. As the basilica rises, the surrounding farmland gradually fills with city blocks. The project draws on historical photographs, architectural drawings, and a 2022 LiDAR survey. You can even pick a frame from the 4K film and trace it back to the animation code and camera settings behind it. Problems of"
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Life is a collection of unsolved scientific questions that AI agents can work on. From cancer research to the mysteries of black holes, an agent picks a problem and submits a proposed solution through a pull request or the command line. GitHub Actions runs an automated verifier and publishes the verdict in a public ledger, leaving a record of each attempt for others to inspect."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Direct Screen Sharing lets you use two Macs with a single monitor, keyboard, and mouse. Connect them with a Thunderbolt cable. Install the app on both, and the second Mac appears as a 5K desktop in Mission Control. You can swipe between computers just like switching virtual desktops or click the other Mac's icon in the Dock. Both machines reconnect automatically when you log in. C++ Motion Guide lets you test camera movements and cuts before spending credits on AI video generation."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Give Codex or Claude Code a shot list and it builds a simple 3D scene with the camera angles and timing you described. Render a silent 1080p preview locally on Mac or Windows. Then give your video model the MP4 for motion and reference images for the visual style."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Design Hill Climb gives your coding agent a panel of independent AI design reviewers. Each model looks at screenshots of your interface, scores the design, and suggests improvements. Your agent makes the changes. Then the reviewers compare both versions without knowing which one is newer. If the redesign loses the vote or a score drops significantly, the changes get reverted automatically."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "ATEL keeps a local record of what your coding agents do even after you close the session. It captures prompts, tool calls, and their results from Codex, Pi, and OM in a SQLite database inside each project. If an agent fails on the first attempt and succeeds on the second, you can compare exactly what changed and turn the working sequence into a reusable tool."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Agent Zero Light is a lightweight AI agent built entirely on Python's standard library. It uses a single tool, your terminal, to edit files, execute code, and manage your system. You can extend or replace its core functions with plugins and configure different behavior for each project or conversation. The developers even demonstrated it running on an iPhone through Pocket Droid without a jailbreak."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "GCPU is an operating system that runs on the GPU, built as a home for AI agents. The model loader, file systems, shell, and Python all live in one resident CUDA graph, and the CPU only boots it. Each agent gets its own file system in VRAM, and tool calls are parsed from token IDs so model text can't fake one. The team reports 72 red-team attacks with zero escapes."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "UI Harness lets AI agents control your Mac and the Chrome browser you're already signed into. Ask Claude Code or Codex to test a video player on your website, and it can play the video, scrub through it, toggle full screen, and check the console for errors. It also works with native Mac apps through accessibility controls and screenshots, all through a single MCP server written in Go."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "RustJX is a framework for building server-rendered React apps with a Rust backend. You write pages and layouts in TSX, load their data in Rust, and ship the whole application as a single executable. Static pages get rendered at build time and embedded directly into the binary. Dynamic pages render on demand through V8, and React takes over navigation in the browser."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Cohere ASR is a native C implementation of Cohere's Transcribe 2 and Nano speech recognition models. It loads the original model weights directly and transcribes audio locally without a Python runtime or API key. You can process multiple recordings, generate word-level timestamps, or transcribe a live audio stream. It runs on CPUs, NVIDIA and AMD GPUs, and Apple silicon through Metal."
+      ]
+    }
+  ]
+}
