@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "id": "50sh9BxlZjM",
+  "title": "GitHub Trending Weekly #67: bungee, tinydroid, blood-browser, PocketNT, ftlc, BUADive, Mirabase",
+  "url": "https://www.youtube.com/watch?v=50sh9BxlZjM",
+  "channel_id": "UC9Rrud-8CaHokDtK9FszvRg",
+  "published": "2026-12-29",
+  "duration": 898,
+  "word_count": 2304,
+  "provenance": {
+    "language": "und",
+    "caption_kind": "unknown",
+    "fetched_at": "2026-12-29T20:10:36+00:00",
+    "metadata_sha256": "73d0d8ed2b3c6efc28b6bb65563b0404b67da021a94504feac4df52057be7082",
+    "captions_sha256": "65e2624a971093244fc35981131631cbdac86c4e48590ceabf2dac3598250582",
+    "cleanup_version": "2"
+  },
+  "sections": [
+    {
+      "start": 0,
+      "title": "Introduction",
+      "repositories": [],
+      "id": "s001",
+      "end": 10,
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly 67. 35 trending open-source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "start": 10,
+      "title": "bungee",
+      "repositories": [
+        "https://github.com/sherwinvishesh/bungee"
+      ],
+      "id": "s002",
+      "end": 33,
+      "paragraphs": [
+        "Bungie is an open-source desktop AI agent with a rewind button. Ask it to rename a folder of photos in chronological order, and it records every change before making it. Changed your mind? Say snap back to undo the entire job or return to a specific step. Irreversible actions like sending messages or making payments require your approval first. Tiny Droid runs Android"
+      ]
+    },
+    {
+      "start": 33,
+      "title": "tinydroid",
+      "repositories": [
+        "https://github.com/zhinea/tinydroid"
+      ],
+      "id": "s003",
+      "end": 59,
+      "paragraphs": [
+        "apps on Windows, Linux, and even inside a browser without emulating an entire phone. It's essentially wine for Android, translating ARM instructions and handling system calls within a single process. Drag an APK into the window and start using it. Across 84 open- source apps, the developers reported average memory usage of just 25 megabytes, Android included. Blood browser is a headless browser built from scratch in Blood. It runs JavaScript,"
+      ]
+    },
+    {
+      "start": 59,
+      "title": "blood-browser",
+      "repositories": [
+        "https://github.com/context-dot-dev/blood-browser"
+      ],
+      "id": "s004",
+      "end": 83,
+      "paragraphs": [
+        "extracts clean markdown, captures screenshots, and works with Playwright, Puppeteer, and Selenium. In the project's benchmark, crawling 933 pages used just 29 megabytes of memory, compared with over a gigabyte for Chromium. A built-in MCP server lets coding agents use it directly."
+      ]
+    },
+    {
+      "start": 83,
+      "title": "PocketNT",
+      "repositories": [
+        "https://github.com/everettjf/PocketNT"
+      ],
+      "id": "s005",
+      "end": 108,
+      "paragraphs": [
+        "Pocket NT runs Windows applications directly on Android without a virtual machine. It's built for ARM versions of Windows apps. When a program asks Windows to do something, Pocket NT catches the request and answers it on the phone. You get the desktop file explorer and a start menu with Direct 3D11 running on the phone's GPU. It's only been tested on a Pixel 10 Pro. FTLC"
+      ]
+    },
+    {
+      "start": 108,
+      "title": "ftlc",
+      "repositories": [
+        "https://github.com/rysana-os/ftlc"
+      ],
+      "id": "s006",
+      "end": 132,
+      "paragraphs": [
+        "is a C and C++ compiler with its own runtime and standard library. It uses all your CPU cores and compiles directly to optimized machine code. The interesting part is its plug-in system. You can import SQL schemas, JSON files, or regular expressions directly into your source code, and the compiler turns them into type checked C++ before your program even runs."
+      ]
+    },
+    {
+      "start": 132,
+      "title": "BUADive",
+      "repositories": [
+        "https://github.com/AliSharjeell/BUADive"
+      ],
+      "id": "s007",
+      "end": 156,
+      "paragraphs": [
+        "Bua Dive is a Rustbased desktop agent that starts working before you finish speaking. Ask it to open YouTube and find a Rust tutorial and the browser can already be opening halfway through your sentence. Change your mind mid task and it adjusts the search without starting over. It runs on Windows, Mac OS, and Linux using your existing Chat GPT, Claude, or other supported subscriptions."
+      ]
+    },
+    {
+      "start": 156,
+      "title": "nb3-pixel-craft",
+      "repositories": [
+        "https://github.com/cayden970207/nb3-pixel-craft"
+      ],
+      "id": "s008",
+      "end": 181,
+      "paragraphs": [
+        "NB3 Pixelcraft turns your AI coding agent into a pixel art studio. Describe a cafe barista in a green apron and it generates a consistent character that can walk in eight directions, sit down, wave, or drink tea. You can swap outfits without rebuilding the character. It automatically aligns every frame to a pixel grid and exports a transparent PNG sprite sheet with animation metadata."
+      ]
+    },
+    {
+      "start": 181,
+      "title": "Mirabase",
+      "repositories": [
+        "https://github.com/mirabase/mirabase"
+      ],
+      "id": "s009",
+      "end": 205,
+      "paragraphs": [
+        "Mirbase is an open- source storage system for AI agents, a bit like Dropbox with a memory. Agents save files over an API or MCP, and every save creates a version you can compare or undo. It pulls facts out of those files as memories, and each one points to the exact sentence it came from. When the file changes, the memory follows. If nothing stored answers a question, it says so. Table extract turns messy tables from websites and textbased PDFs into structured JSON using a model just"
+      ]
+    },
+    {
+      "start": 205,
+      "title": "tablextract",
+      "repositories": [
+        "https://github.com/context-dot-dev/tablextract"
+      ],
+      "id": "s010",
+      "end": 232,
+      "paragraphs": [
+        "39 kilobytes in size. It handles merged cells and nested headers, keeping each value connected to the right row and column. In the project's benchmark, it processed a PDF page in just 40 milliseconds at the median. Everything runs offline in Node.js or your browser with no API key required."
+      ]
+    },
+    {
+      "start": 232,
+      "title": "Orbit",
+      "repositories": [
+        "https://github.com/ashhart/Orbit"
+      ],
+      "id": "s011",
+      "end": 259,
+      "paragraphs": [
+        "Orbit is a native iPhone and iPad app for controlling your own computers from anywhere. Save a computer once and Orbit uses Wi-Fi at home and tail scale when you're out. Control the screen by touch or use your phone as a trackpad. There's an SSH terminal, too, and long commands can keep running in T-M. A file browser moves files to and from the files app. Screen sharing runs through an SSH tunnel by default."
+      ]
+    },
+    {
+      "start": 259,
+      "title": "anime-pilot",
+      "repositories": [
+        "https://github.com/andrewtdiz/anime-pilot"
+      ],
+      "id": "s012",
+      "end": 285,
+      "paragraphs": [
+        "Anime Pilot is an open- source anime character built entirely from code with no Blender file and no downloaded model. The body, face, hair, and clothes come from tables of numbers measured from drawings. About 253,000 triangles in all. A shader draws the eyes so they stay sharp and can blink. Hair and coat move on springs at six paces from a stroll to a sprint. A Claude code skill explains the method."
+      ]
+    },
+    {
+      "start": 285,
+      "title": "PacketTriage",
+      "repositories": [
+        "https://github.com/devzeroo/PacketTriage"
+      ],
+      "id": "s013",
+      "end": 311,
+      "paragraphs": [
+        "Packet triage turns a network capture containing hundreds of thousands of packets into a plain English troubleshooting report. Drop in a pcap file and it checks over 300 signatures, maps connections between devices and builds an incident timeline. Each finding links back to the relevant packets complete with a wire filter to verify it yourself. Everything runs locally in your browser."
+      ]
+    },
+    {
+      "start": 311,
+      "title": "rattle",
+      "repositories": [
+        "https://github.com/rattle-foundation/rattle"
+      ],
+      "id": "s014",
+      "end": 334,
+      "paragraphs": [
+        "Rattle is a Rustlike programming language that lets you mathematically prove what your code does. Write a function that returns the larger of two numbers, then specify exactly what the result must satisfy. Swap the branches by mistake and Rattle shows you why the proof fails. Fix it and the built-in proof assistant can verify that guarantee across every valid input."
+      ]
+    },
+    {
+      "start": 334,
+      "title": "open-maker",
+      "repositories": [
+        "https://github.com/afterlight-engineering/open-maker"
+      ],
+      "id": "s015",
+      "end": 358,
+      "paragraphs": [
+        "OpenMaker is an open- source app that turns a plain description into a 3D model you can print on your Mac or PC. Say what you need or add a photo or sketch and your AI writes the design as a small program so key measurements become sliders. Click a spot to change it. Pull an assembly apart and check whether it will print well. Export to STL, 3MF, or step."
+      ]
+    },
+    {
+      "start": 358,
+      "title": "bloodql",
+      "repositories": [
+        "https://github.com/UrosNikolic/bloodql"
+      ],
+      "id": "s016",
+      "end": 385,
+      "paragraphs": [
+        "BloodQL is an open-source database client for Mac OS and Linux that lets you scroll through a million rows and explore hundreds of connected tables visually. It explains slow queries in plain English and can temporarily test a Postgress index to measure the speed up. Connect clawed code or codeex through MCP and they can build custom dashboards, even a nighttime city where each illuminated window represents a shipped order."
+      ]
+    },
+    {
+      "start": 385,
+      "title": "opencities",
+      "repositories": [
+        "https://github.com/william-wei-zhu/opencities"
+      ],
+      "id": "s017",
+      "end": 409,
+      "paragraphs": [
+        "Open Cities turns real cities and national parks into interactive 3D worlds you can explore together. Walk through the streets, drive around, or fly over landmarks on a magic carpet. Click any building to get a prompt for your coding agent to improve its design. Developers can also import entire neighborhoods into 3JS or embed a city on their website without an API key."
+      ]
+    },
+    {
+      "start": 409,
+      "title": "illustrate",
+      "repositories": [
+        "https://github.com/boraiks/illustrate"
+      ],
+      "id": "s018",
+      "end": 433,
+      "paragraphs": [
+        "Illustrate turns a simple prompt into an interactive explanation of how something works. Ask Claude Code about a jet engine, a water pump, or even the human heart. You can rotate the model, cut it open, and watch its internal parts move step by step. Every factual claim requires a source, and the finished result is a single HTML file under 2 megabytes that works offline."
+      ]
+    },
+    {
+      "start": 433,
+      "title": "esp32-space-observatory",
+      "repositories": [
+        "https://github.com/Keven-Crick/esp32-space-observatory"
+      ],
+      "id": "s019",
+      "end": 461,
+      "paragraphs": [
+        "A $6 ESP32 board and a sticker antenna on your window can pick up signals from satellites 360 km above Earth. ESP32 Space Observatory decodes public broadcasts from Starlink Direct to cell satellites and displays them on a live 3D map of the sky above you. It also measures Doppler shifts, signal delays, and satellite direction, all without a dedicated radio receiver or amplifier."
+      ]
+    },
+    {
+      "start": 461,
+      "title": "skylight",
+      "repositories": [
+        "https://github.com/COPPSARY/skylight"
+      ],
+      "id": "s020",
+      "end": 485,
+      "paragraphs": [
+        "Skylight brings the iPhone's dynamic island to Windows, Mac OS, and Linux. Hover over the floating bar to control music, read synced lyrics, search your clipboard, or answer permission requests from AI coding agents. You can drag files onto it for temporary storage, and even adopt a pixel pet that dances to your music, celebrate successful builds, and sulks when your tests fail."
+      ]
+    },
+    {
+      "start": 485,
+      "title": "spamml",
+      "repositories": [
+        "https://github.com/coworkinc/spamml"
+      ],
+      "id": "s021",
+      "end": 509,
+      "paragraphs": [
+        "Spam ML is a lightweight JavaScript model that checks emails for spam and fishing without sending them to an external server. It examines subject lines, message content, sender addresses, suspicious links, and attachment names, then returns a probability score, and reasons for suspicion. It runs in browsers, Node.js, and Cloudflare workers with zero dependencies."
+      ]
+    },
+    {
+      "start": 509,
+      "title": "excalidraw-rs",
+      "repositories": [
+        "https://github.com/Venom-a/excalidraw-rs"
+      ],
+      "id": "s022",
+      "end": 533,
+      "paragraphs": [
+        "Excaladraw RS brings Excaladraw's handdrawn whiteboard to Windows and Linux as a native Rust app with no browser underneath. Paste mermaid code and it turns into editable shapes or drop in spreadsheet data to generate charts. Each frame doubles as a presentation slide and you can export the whole thing to PowerPoint with shapes and text your teammates can still edit."
+      ]
+    },
+    {
+      "start": 533,
+      "title": "system-lens",
+      "repositories": [
+        "https://github.com/Itskorrah/system-lens"
+      ],
+      "id": "s023",
+      "end": 556,
+      "paragraphs": [
+        "System Lens helps you figure out why your Windows PC suddenly feels slower. It puts driver updates, app installations, crashes, and performance drops on a single timeline so you can see what changed just before things went wrong. It also maps out disc usage, finds duplicate files, and flags git repositories containing work you haven't pushed yet. If you switch between clawed code and codecs, you're probably maintaining several copies of the same coding rules."
+      ]
+    },
+    {
+      "start": 556,
+      "title": "dot-agents",
+      "repositories": [
+        "https://github.com/hidsp/dot-agents"
+      ],
+      "id": "s024",
+      "end": 581,
+      "paragraphs": [
+        "dot agents lets you write them once and generates the configuration files each tool expects. It supports 12 coding agents, syncs skills and MCP settings where supported and includes a diagnostic command that catches outdated configurations, missing executables, and environment variables."
+      ]
+    },
+    {
+      "start": 581,
+      "title": "slashfx",
+      "repositories": [
+        "https://github.com/KanghyuckMoon/slashfx"
+      ],
+      "id": "s025",
+      "end": 604,
+      "paragraphs": [
+        "Slash effects lets you create animated sword slash effects for games right in your browser. Pick a swing direction, then adjust sliders for glow, turbulence, weight, and fluidity. You can turn a fiery arc into a splash of water, or a burst of crystal shards with a live preview as you go. Export a transparent sprite sheet with animation timing data for Unity or God do. Nemo"
+      ]
+    },
+    {
+      "start": 604,
+      "title": "nemo-for-blender",
+      "repositories": [
+        "https://github.com/mysteropodes/nemo-for-blender"
+      ],
+      "id": "s026",
+      "end": 632,
+      "paragraphs": [
+        "Kit brings an After Effects style workflow into Blender, complete with a layer timeline, familiar keyboard shortcuts, and JavaScript expressions. Import a layered Photoshop file, animate the text, add particles, and mix everything with your existing 3D scene. Each composition is a native Blender scene, so you can send the project to someone who doesn't even have the extension installed, and they can still play and render it. Zero Dive is a voice and text desktop assistant for Windows and Mac OS, modeled after OpenAI"
+      ]
+    },
+    {
+      "start": 632,
+      "title": "zero-dive",
+      "repositories": [
+        "https://github.com/ZeroTheGOAT/zero-dive"
+      ],
+      "id": "s027",
+      "end": 658,
+      "paragraphs": [
+        "Skydive. It controls open apps with real clicks and typing or circles buttons on screen without pressing anything. By default, it reads OS accessibility trees as text first and only sends screenshots when needed. Every step is checked before finishing and actions like send or delete require approval."
+      ]
+    },
+    {
+      "start": 658,
+      "title": "konyok",
+      "repositories": [
+        "https://github.com/oy-ai/konyok"
+      ],
+      "id": "s028",
+      "end": 690,
+      "paragraphs": [
+        "Cog is a local Rust LLM engine for Apple Silicon Max built on cubectl and burn. It serves an open AI compatible API with prompt caching and multi-token prediction on metal by default. In the repo's M5 Ultra benchmark on Quen 435B A3B, it reached 1,036 tokens per second across 64 concurrent requests versus 44er92 for llama.cpp. You can pull gguff or safe tensors models from hugging face and a llama alongside Laura fine-tuning and YAML architecture plugins."
+      ]
+    },
+    {
+      "start": 690,
+      "title": "bookworm",
+      "repositories": [
+        "https://github.com/resarytrew/bookworm"
+      ],
+      "id": "s029",
+      "end": 715,
+      "paragraphs": [
+        "Bookworm turns your PDFs, epubs, and even comic books into physical looking 3D books right in your browser. Grab a page by the corner and it bends as you turn it. You can highlight passages, scribble handwritten notes in the margins, and even pull the library's chain to change the lighting. Your books stay on your device, and a virtual ribbon remembers where you left off."
+      ]
+    },
+    {
+      "start": 715,
+      "title": "live-weights",
+      "repositories": [
+        "https://github.com/Aero-by-AI/live-weights"
+      ],
+      "id": "s030",
+      "end": 738,
+      "paragraphs": [
+        "Live weights lets you edit a local language model's weights while it's running without retraining or reloading it. Ask a question, trace the answer through individual layers, change a few numbers, and compare the responses side by side. You can even test whether fixing one answer breaks others, undo your changes instantly, or export the modified weights to a separate guff file. Blood Motion turns web pages into"
+      ]
+    },
+    {
+      "start": 738,
+      "title": "bloodmotion",
+      "repositories": [
+        "https://github.com/bikinmotion/bloodmotion"
+      ],
+      "id": "s031",
+      "end": 765,
+      "paragraphs": [
+        "video without a browser. You build your video with HTML, CSS, and Gap animations in the hyperframes format, and an engine written in blood draws every frame. It exports MP4 or webm at up to 4K. Change one word, and it redraws only the frames that changed. In the author's test, a 60-second film rendered in about 16 seconds against at least 110 for hyperframes."
+      ]
+    },
+    {
+      "start": 765,
+      "title": "FigSmith",
+      "repositories": [
+        "https://github.com/jameshyojaelee/FigSmith"
+      ],
+      "id": "s032",
+      "end": 795,
+      "paragraphs": [
+        "Figsmith is an open-source illustration studio for scientific papers and animations. It comes with over 77,000 illustrations covering anatomy, biology, lab equipment, and chemical structures. Choose a journal preset, arrange your figures, and run a built-in reviewer that catches overlapping labels, tiny fonts, and color accessibility issues. You can export layered SVGs for Illustrator or animate the same figure for a conference presentation."
+      ]
+    },
+    {
+      "start": 795,
+      "title": "kiri",
+      "repositories": [
+        "https://github.com/ErikHellman/kiri"
+      ],
+      "id": "s033",
+      "end": 817,
+      "paragraphs": [
+        "Cury is a native Mac text editor that launches in about half a second. It can open multi- gigabyte log files in readonly mode. Search through them and follow new entries as they arrive. You can also edit remote files over SSH, browse CSVs as sortable tables, and preview markdowns side by side. Built-in Git Blame even shows who changed each line of code."
+      ]
+    },
+    {
+      "start": 817,
+      "title": "tahoeui",
+      "repositories": [
+        "https://github.com/bravohenry/tahoeui"
+      ],
+      "id": "s034",
+      "end": 845,
+      "paragraphs": [
+        "Tahoe UI is a React 19 and Tailwind 4 component kit where people and AI agents share the same controls. Its CLI copies 26 editable components into your app, including tabs, chat threads, and tool approval prompts. User clicks and agent actions call the same state setter, so you can adjust what an agent opens without another prompt. It ships a manifest for coding agents and connects to your model with AISDK."
+      ]
+    },
+    {
+      "start": 845,
+      "title": "rustpdf",
+      "repositories": [
+        "https://github.com/badgujarkunal93-blip/rustpdf"
+      ],
+      "id": "s035",
+      "end": 871,
+      "paragraphs": [
+        "Rust PDF packs 30 PDF tools into an offline app for Windows, Linux, and Android. Drag page thumbnails to rearrange a document, merge specific page ranges from different files, or set a target file size for compression. On Windows, its redaction tool creates an imageonly copy that strips out hidden text and metadata. Everything is processed on your device with no account or document uploads required."
+      ]
+    },
+    {
+      "start": 871,
+      "title": "DepBisect",
+      "repositories": [
+        "https://github.com/DoneitP1/DepBisect"
+      ],
+      "id": "s036",
+      "end": 898,
+      "paragraphs": [
+        "Dep Bisect is a Python tool that finds which dependency updates broke your tests. Say one pull request changes six packages and your tests fail. Dep BISC takes the old and new versions and tries different mixes, each in a fresh virtual environment. It keeps narrowing until removing any single change makes the tests pass. That way it can catch two updates that only break together."
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Welcome back to GitHub Awesome. This is GitHub Trending Weekly 67. 35 trending open-source projects on GitHub right now. Let's go."
+    },
+    {
+      "start": 10.0,
+      "end": 10.0,
+      "text": "Bungie is an open-source desktop AI agent with a rewind button. Ask it to rename a folder of photos in chronological order, and it records"
+    },
+    {
+      "start": 19.0,
+      "end": 19.0,
+      "text": "every change before making it. Changed your mind? Say snap back to undo the entire job or return to a specific step."
+    },
+    {
+      "start": 27.0,
+      "end": 27.0,
+      "text": "Irreversible actions like sending messages or making payments require your approval first. Tiny Droid runs Android"
+    },
+    {
+      "start": 35.0,
+      "end": 35.0,
+      "text": "apps on Windows, Linux, and even inside a browser without emulating an entire phone. It's essentially wine for"
+    },
+    {
+      "start": 42.0,
+      "end": 42.0,
+      "text": "Android, translating ARM instructions and handling system calls within a single process. Drag an APK into the"
+    },
+    {
+      "start": 49.0,
+      "end": 49.0,
+      "text": "window and start using it. Across 84 open- source apps, the developers reported average memory usage of just 25"
+    },
+    {
+      "start": 56.0,
+      "end": 56.0,
+      "text": "megabytes, Android included. Blood browser is a headless browser built from scratch in Blood. It runs JavaScript,"
+    },
+    {
+      "start": 64.0,
+      "end": 64.0,
+      "text": "extracts clean markdown, captures screenshots, and works with Playwright, Puppeteer, and Selenium. In the"
+    },
+    {
+      "start": 71.0,
+      "end": 71.0,
+      "text": "project's benchmark, crawling 933 pages used just 29 megabytes of memory, compared with over a gigabyte for"
+    },
+    {
+      "start": 77.0,
+      "end": 77.0,
+      "text": "Chromium. A built-in MCP server lets coding agents use it directly."
+    },
+    {
+      "start": 83.0,
+      "end": 83.0,
+      "text": "Pocket NT runs Windows applications directly on Android without a virtual machine. It's built for ARM versions of"
+    },
+    {
+      "start": 90.0,
+      "end": 90.0,
+      "text": "Windows apps. When a program asks Windows to do something, Pocket NT catches the request and answers it on the phone. You get the desktop file"
+    },
+    {
+      "start": 99.0,
+      "end": 99.0,
+      "text": "explorer and a start menu with Direct 3D11 running on the phone's GPU. It's only been tested on a Pixel 10 Pro. FTLC"
+    },
+    {
+      "start": 108.0,
+      "end": 108.0,
+      "text": "is a C and C++ compiler with its own runtime and standard library. It uses all your CPU cores and compiles directly"
+    },
+    {
+      "start": 116.0,
+      "end": 116.0,
+      "text": "to optimized machine code. The interesting part is its plug-in system."
+    },
+    {
+      "start": 120.0,
+      "end": 120.0,
+      "text": "You can import SQL schemas, JSON files, or regular expressions directly into your source code, and the compiler turns them into type checked C++ before your program even runs."
+    },
+    {
+      "start": 132.0,
+      "end": 132.0,
+      "text": "Bua Dive is a Rustbased desktop agent that starts working before you finish speaking. Ask it to open YouTube and find a Rust tutorial and the browser can"
+    },
+    {
+      "start": 141.0,
+      "end": 141.0,
+      "text": "already be opening halfway through your sentence. Change your mind mid task and it adjusts the search without starting over. It runs on Windows, Mac OS, and"
+    },
+    {
+      "start": 150.0,
+      "end": 150.0,
+      "text": "Linux using your existing Chat GPT, Claude, or other supported subscriptions."
+    },
+    {
+      "start": 156.0,
+      "end": 156.0,
+      "text": "NB3 Pixelcraft turns your AI coding agent into a pixel art studio."
+    },
+    {
+      "start": 162.0,
+      "end": 162.0,
+      "text": "Describe a cafe barista in a green apron and it generates a consistent character that can walk in eight directions, sit down, wave, or drink tea. You can swap"
+    },
+    {
+      "start": 171.0,
+      "end": 171.0,
+      "text": "outfits without rebuilding the character. It automatically aligns every frame to a pixel grid and exports a transparent PNG sprite sheet with animation metadata."
+    },
+    {
+      "start": 181.0,
+      "end": 181.0,
+      "text": "Mirbase is an open- source storage system for AI agents, a bit like Dropbox with a memory. Agents save files over an"
+    },
+    {
+      "start": 188.0,
+      "end": 188.0,
+      "text": "API or MCP, and every save creates a version you can compare or undo. It pulls facts out of those files as"
+    },
+    {
+      "start": 195.0,
+      "end": 195.0,
+      "text": "memories, and each one points to the exact sentence it came from. When the file changes, the memory follows. If nothing stored answers a question, it"
+    },
+    {
+      "start": 204.0,
+      "end": 204.0,
+      "text": "says so. Table extract turns messy tables from websites and textbased PDFs into structured JSON using a model just"
+    },
+    {
+      "start": 212.0,
+      "end": 212.0,
+      "text": "39 kilobytes in size. It handles merged cells and nested headers, keeping each value connected to the right row and"
+    },
+    {
+      "start": 220.0,
+      "end": 220.0,
+      "text": "column. In the project's benchmark, it processed a PDF page in just 40 milliseconds at the median. Everything"
+    },
+    {
+      "start": 227.0,
+      "end": 227.0,
+      "text": "runs offline in Node.js or your browser with no API key required."
+    },
+    {
+      "start": 232.0,
+      "end": 232.0,
+      "text": "Orbit is a native iPhone and iPad app for controlling your own computers from anywhere. Save a computer once and Orbit"
+    },
+    {
+      "start": 239.0,
+      "end": 239.0,
+      "text": "uses Wi-Fi at home and tail scale when you're out. Control the screen by touch or use your phone as a trackpad. There's"
+    },
+    {
+      "start": 246.0,
+      "end": 246.0,
+      "text": "an SSH terminal, too, and long commands can keep running in T-M. A file browser moves files to and from the files app."
+    },
+    {
+      "start": 255.0,
+      "end": 255.0,
+      "text": "Screen sharing runs through an SSH tunnel by default."
+    },
+    {
+      "start": 259.0,
+      "end": 259.0,
+      "text": "Anime Pilot is an open- source anime character built entirely from code with no Blender file and no downloaded model."
+    },
+    {
+      "start": 266.0,
+      "end": 266.0,
+      "text": "The body, face, hair, and clothes come from tables of numbers measured from drawings. About 253,000 triangles in"
+    },
+    {
+      "start": 273.0,
+      "end": 273.0,
+      "text": "all. A shader draws the eyes so they stay sharp and can blink. Hair and coat move on springs at six paces from a"
+    },
+    {
+      "start": 281.0,
+      "end": 281.0,
+      "text": "stroll to a sprint. A Claude code skill explains the method."
+    },
+    {
+      "start": 285.0,
+      "end": 285.0,
+      "text": "Packet triage turns a network capture containing hundreds of thousands of packets into a plain English troubleshooting report. Drop in a pcap"
+    },
+    {
+      "start": 294.0,
+      "end": 294.0,
+      "text": "file and it checks over 300 signatures, maps connections between devices and builds an incident timeline. Each"
+    },
+    {
+      "start": 302.0,
+      "end": 302.0,
+      "text": "finding links back to the relevant packets complete with a wire filter to verify it yourself. Everything runs locally in your browser."
+    },
+    {
+      "start": 311.0,
+      "end": 311.0,
+      "text": "Rattle is a Rustlike programming language that lets you mathematically prove what your code does. Write a function that returns the larger of two"
+    },
+    {
+      "start": 319.0,
+      "end": 319.0,
+      "text": "numbers, then specify exactly what the result must satisfy. Swap the branches by mistake and Rattle shows you why the"
+    },
+    {
+      "start": 327.0,
+      "end": 327.0,
+      "text": "proof fails. Fix it and the built-in proof assistant can verify that guarantee across every valid input."
+    },
+    {
+      "start": 334.0,
+      "end": 334.0,
+      "text": "OpenMaker is an open- source app that turns a plain description into a 3D model you can print on your Mac or PC."
+    },
+    {
+      "start": 341.0,
+      "end": 341.0,
+      "text": "Say what you need or add a photo or sketch and your AI writes the design as a small program so key measurements become sliders. Click a spot to change"
+    },
+    {
+      "start": 350.0,
+      "end": 350.0,
+      "text": "it. Pull an assembly apart and check whether it will print well. Export to STL, 3MF, or step."
+    },
+    {
+      "start": 358.0,
+      "end": 358.0,
+      "text": "BloodQL is an open-source database client for Mac OS and Linux that lets you scroll through a million rows and explore hundreds of connected tables"
+    },
+    {
+      "start": 367.0,
+      "end": 367.0,
+      "text": "visually. It explains slow queries in plain English and can temporarily test a Postgress index to measure the speed up."
+    },
+    {
+      "start": 374.0,
+      "end": 374.0,
+      "text": "Connect clawed code or codeex through MCP and they can build custom dashboards, even a nighttime city where each illuminated window represents a shipped order."
+    },
+    {
+      "start": 385.0,
+      "end": 385.0,
+      "text": "Open Cities turns real cities and national parks into interactive 3D worlds you can explore together. Walk through the streets, drive around, or fly over landmarks on a magic carpet."
+    },
+    {
+      "start": 397.0,
+      "end": 397.0,
+      "text": "Click any building to get a prompt for your coding agent to improve its design."
+    },
+    {
+      "start": 401.0,
+      "end": 401.0,
+      "text": "Developers can also import entire neighborhoods into 3JS or embed a city on their website without an API key."
+    },
+    {
+      "start": 409.0,
+      "end": 409.0,
+      "text": "Illustrate turns a simple prompt into an interactive explanation of how something works. Ask Claude Code about a jet"
+    },
+    {
+      "start": 416.0,
+      "end": 416.0,
+      "text": "engine, a water pump, or even the human heart. You can rotate the model, cut it open, and watch its internal parts move"
+    },
+    {
+      "start": 424.0,
+      "end": 424.0,
+      "text": "step by step. Every factual claim requires a source, and the finished result is a single HTML file under 2 megabytes that works offline."
+    },
+    {
+      "start": 433.0,
+      "end": 433.0,
+      "text": "A $6 ESP32 board and a sticker antenna on your window can pick up signals from satellites 360 km above Earth. ESP32"
+    },
+    {
+      "start": 443.0,
+      "end": 443.0,
+      "text": "Space Observatory decodes public broadcasts from Starlink Direct to cell satellites and displays them on a live"
+    },
+    {
+      "start": 450.0,
+      "end": 450.0,
+      "text": "3D map of the sky above you. It also measures Doppler shifts, signal delays, and satellite direction, all without a dedicated radio receiver or amplifier."
+    },
+    {
+      "start": 461.0,
+      "end": 461.0,
+      "text": "Skylight brings the iPhone's dynamic island to Windows, Mac OS, and Linux."
+    },
+    {
+      "start": 466.0,
+      "end": 466.0,
+      "text": "Hover over the floating bar to control music, read synced lyrics, search your clipboard, or answer permission requests"
+    },
+    {
+      "start": 473.0,
+      "end": 473.0,
+      "text": "from AI coding agents. You can drag files onto it for temporary storage, and even adopt a pixel pet that dances to"
+    },
+    {
+      "start": 480.0,
+      "end": 480.0,
+      "text": "your music, celebrate successful builds, and sulks when your tests fail."
+    },
+    {
+      "start": 485.0,
+      "end": 485.0,
+      "text": "Spam ML is a lightweight JavaScript model that checks emails for spam and fishing without sending them to an external server. It examines subject"
+    },
+    {
+      "start": 494.0,
+      "end": 494.0,
+      "text": "lines, message content, sender addresses, suspicious links, and attachment names, then returns a probability score, and reasons for"
+    },
+    {
+      "start": 502.0,
+      "end": 502.0,
+      "text": "suspicion. It runs in browsers, Node.js, and Cloudflare workers with zero dependencies."
+    },
+    {
+      "start": 509.0,
+      "end": 509.0,
+      "text": "Excaladraw RS brings Excaladraw's handdrawn whiteboard to Windows and Linux as a native Rust app with no"
+    },
+    {
+      "start": 516.0,
+      "end": 516.0,
+      "text": "browser underneath. Paste mermaid code and it turns into editable shapes or drop in spreadsheet data to generate"
+    },
+    {
+      "start": 523.0,
+      "end": 523.0,
+      "text": "charts. Each frame doubles as a presentation slide and you can export the whole thing to PowerPoint with shapes and text your teammates can still edit."
+    },
+    {
+      "start": 533.0,
+      "end": 533.0,
+      "text": "System Lens helps you figure out why your Windows PC suddenly feels slower."
+    },
+    {
+      "start": 538.0,
+      "end": 538.0,
+      "text": "It puts driver updates, app installations, crashes, and performance drops on a single timeline so you can see what changed just before things went"
+    },
+    {
+      "start": 547.0,
+      "end": 547.0,
+      "text": "wrong. It also maps out disc usage, finds duplicate files, and flags git repositories containing work you haven't"
+    },
+    {
+      "start": 554.0,
+      "end": 554.0,
+      "text": "pushed yet. If you switch between clawed code and codecs, you're probably maintaining several copies of the same coding rules."
+    },
+    {
+      "start": 562.0,
+      "end": 562.0,
+      "text": "dot agents lets you write them once and generates the configuration files each tool expects. It supports 12 coding"
+    },
+    {
+      "start": 569.0,
+      "end": 569.0,
+      "text": "agents, syncs skills and MCP settings where supported and includes a diagnostic command that catches outdated configurations, missing executables, and environment variables."
+    },
+    {
+      "start": 581.0,
+      "end": 581.0,
+      "text": "Slash effects lets you create animated sword slash effects for games right in your browser. Pick a swing direction, then adjust sliders for glow,"
+    },
+    {
+      "start": 589.0,
+      "end": 589.0,
+      "text": "turbulence, weight, and fluidity. You can turn a fiery arc into a splash of water, or a burst of crystal shards with"
+    },
+    {
+      "start": 596.0,
+      "end": 596.0,
+      "text": "a live preview as you go. Export a transparent sprite sheet with animation timing data for Unity or God do. Nemo"
+    },
+    {
+      "start": 605.0,
+      "end": 605.0,
+      "text": "Kit brings an After Effects style workflow into Blender, complete with a layer timeline, familiar keyboard shortcuts, and JavaScript expressions."
+    },
+    {
+      "start": 614.0,
+      "end": 614.0,
+      "text": "Import a layered Photoshop file, animate the text, add particles, and mix everything with your existing 3D scene."
+    },
+    {
+      "start": 622.0,
+      "end": 622.0,
+      "text": "Each composition is a native Blender scene, so you can send the project to someone who doesn't even have the extension installed, and they can still"
+    },
+    {
+      "start": 630.0,
+      "end": 630.0,
+      "text": "play and render it. Zero Dive is a voice and text desktop assistant for Windows and Mac OS, modeled after OpenAI"
+    },
+    {
+      "start": 638.0,
+      "end": 638.0,
+      "text": "Skydive. It controls open apps with real clicks and typing or circles buttons on screen without pressing anything. By"
+    },
+    {
+      "start": 646.0,
+      "end": 646.0,
+      "text": "default, it reads OS accessibility trees as text first and only sends screenshots when needed. Every step is checked"
+    },
+    {
+      "start": 653.0,
+      "end": 653.0,
+      "text": "before finishing and actions like send or delete require approval."
+    },
+    {
+      "start": 658.0,
+      "end": 658.0,
+      "text": "Cog is a local Rust LLM engine for Apple Silicon Max built on cubectl and burn."
+    },
+    {
+      "start": 663.0,
+      "end": 663.0,
+      "text": "It serves an open AI compatible API with prompt caching and multi-token prediction on metal by default. In the repo's M5 Ultra benchmark on Quen 435B"
+    },
+    {
+      "start": 673.0,
+      "end": 673.0,
+      "text": "A3B, it reached 1,036 tokens per second across 64 concurrent requests versus 44er92 for llama.cpp."
+    },
+    {
+      "start": 681.0,
+      "end": 681.0,
+      "text": "You can pull gguff or safe tensors models from hugging face and a llama alongside Laura fine-tuning and YAML architecture plugins."
+    },
+    {
+      "start": 690.0,
+      "end": 690.0,
+      "text": "Bookworm turns your PDFs, epubs, and even comic books into physical looking 3D books right in your browser. Grab a"
+    },
+    {
+      "start": 698.0,
+      "end": 698.0,
+      "text": "page by the corner and it bends as you turn it. You can highlight passages, scribble handwritten notes in the margins, and even pull the library's"
+    },
+    {
+      "start": 707.0,
+      "end": 707.0,
+      "text": "chain to change the lighting. Your books stay on your device, and a virtual ribbon remembers where you left off."
+    },
+    {
+      "start": 715.0,
+      "end": 715.0,
+      "text": "Live weights lets you edit a local language model's weights while it's running without retraining or reloading it. Ask a question, trace the answer"
+    },
+    {
+      "start": 723.0,
+      "end": 723.0,
+      "text": "through individual layers, change a few numbers, and compare the responses side by side. You can even test whether fixing one answer breaks others, undo"
+    },
+    {
+      "start": 732.0,
+      "end": 732.0,
+      "text": "your changes instantly, or export the modified weights to a separate guff file. Blood Motion turns web pages into"
+    },
+    {
+      "start": 740.0,
+      "end": 740.0,
+      "text": "video without a browser. You build your video with HTML, CSS, and Gap animations in the hyperframes format, and an engine"
+    },
+    {
+      "start": 747.0,
+      "end": 747.0,
+      "text": "written in blood draws every frame. It exports MP4 or webm at up to 4K. Change one word, and it redraws only the frames"
+    },
+    {
+      "start": 756.0,
+      "end": 756.0,
+      "text": "that changed. In the author's test, a 60-second film rendered in about 16 seconds against at least 110 for hyperframes."
+    },
+    {
+      "start": 765.0,
+      "end": 765.0,
+      "text": "Figsmith is an open-source illustration studio for scientific papers and animations. It comes with over 77,000"
+    },
+    {
+      "start": 773.0,
+      "end": 773.0,
+      "text": "illustrations covering anatomy, biology, lab equipment, and chemical structures."
+    },
+    {
+      "start": 778.0,
+      "end": 778.0,
+      "text": "Choose a journal preset, arrange your figures, and run a built-in reviewer that catches overlapping labels, tiny fonts, and color accessibility issues."
+    },
+    {
+      "start": 788.0,
+      "end": 788.0,
+      "text": "You can export layered SVGs for Illustrator or animate the same figure for a conference presentation."
+    },
+    {
+      "start": 795.0,
+      "end": 795.0,
+      "text": "Cury is a native Mac text editor that launches in about half a second. It can open multi- gigabyte log files in"
+    },
+    {
+      "start": 802.0,
+      "end": 802.0,
+      "text": "readonly mode. Search through them and follow new entries as they arrive. You can also edit remote files over SSH, browse CSVs as sortable tables, and"
+    },
+    {
+      "start": 810.0,
+      "end": 810.0,
+      "text": "preview markdowns side by side. Built-in Git Blame even shows who changed each line of code."
+    },
+    {
+      "start": 817.0,
+      "end": 817.0,
+      "text": "Tahoe UI is a React 19 and Tailwind 4 component kit where people and AI agents share the same controls. Its CLI copies"
+    },
+    {
+      "start": 826.0,
+      "end": 826.0,
+      "text": "26 editable components into your app, including tabs, chat threads, and tool approval prompts. User clicks and agent"
+    },
+    {
+      "start": 833.0,
+      "end": 833.0,
+      "text": "actions call the same state setter, so you can adjust what an agent opens without another prompt. It ships a manifest for coding agents and connects to your model with AISDK."
+    },
+    {
+      "start": 845.0,
+      "end": 845.0,
+      "text": "Rust PDF packs 30 PDF tools into an offline app for Windows, Linux, and Android. Drag page thumbnails to"
+    },
+    {
+      "start": 852.0,
+      "end": 852.0,
+      "text": "rearrange a document, merge specific page ranges from different files, or set a target file size for compression. On"
+    },
+    {
+      "start": 859.0,
+      "end": 859.0,
+      "text": "Windows, its redaction tool creates an imageonly copy that strips out hidden text and metadata. Everything is processed on your device with no account or document uploads required."
+    },
+    {
+      "start": 871.0,
+      "end": 871.0,
+      "text": "Dep Bisect is a Python tool that finds which dependency updates broke your tests. Say one pull request changes six"
+    },
+    {
+      "start": 878.0,
+      "end": 878.0,
+      "text": "packages and your tests fail. Dep BISC takes the old and new versions and tries different mixes, each in a fresh virtual"
+    },
+    {
+      "start": 886.0,
+      "end": 886.0,
+      "text": "environment. It keeps narrowing until removing any single change makes the tests pass. That way it can catch two updates that only break together."
+    }
+  ]
+}
