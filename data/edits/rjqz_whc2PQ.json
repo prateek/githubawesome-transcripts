@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "652ec971918b72edc2aafa05ce8ac31c30d84165fb365f637072da17c6a9d266",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2026-12-29T07:48:27+00:00",
+  "usage": {
+    "prompt_tokens": 5020,
+    "completion_tokens": 10293,
+    "total_tokens": 15313,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6989,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Today number 49. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "SoL-Pi is NVIDIA's extension for cutting repeated work in the Pi coding agent. It can combine a file edit with its validation command, replace bulky repeated outputs with references the agent can retrieve, and shorten diagnostic logs while checking quotations against the originals. Everything is opt-in and Pi itself stays unmodified. The optional log reducer may send diagnostic content to a configured model."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "This is a Codex config that splits the work across a chain of command instead of one model doing everything. GPT-6 Astra sits on top as orchestrator deciding what needs doing, while GPT-5.6 Luna subagents explore the code, implement, test, research, or review it. Read-only roles like explorer and reviewer can't touch your files the way worker and tester can. Viserys gives AI coding"
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "agents a written engineering process from clarifying requirements to reviewing and shipping changes. Its Markdown workflows define steps and exit criteria for tasks like test-driven development, debugging, and migrations. Separate reviewer personas examine code quality, security, and performance, while shared checklists load only when needed."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Edge0 runs Mixture of Experts models on a Mac by streaming expert weights off the SSD instead of loading the whole model into RAM, which is how the 35-billion-parameter version gets by on just 2.9 GB of peak memory. A pre-router predicts which experts get used before it needs them. The maintainers say that's worth up to 59% more decode throughput, and a distilled LoRA adapter claws back most of the quality lost to 4-bit quantization."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Mac-Duo takes that iPhone Duo effect where the screen tilts and blurs as you close the lid and ports it to MacBooks that actually have a lid angle sensor. It captures your live screen with Screen Capture Kit and runs the perspective, blur, and dimming through Metal on the GPU, with adjustable angle settings sitting in the menu bar. It only works on the built-in display and needs screen recording permission granted first."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Zetta-Embodiment lets a robot fix itself while it works. Instead of retraining the whole policy, it freezes the base model and evolves small code-based critics and recovery skills on top of it whenever something goes wrong. There's an actual evolution protocol that diagnoses the failure, generates candidate fixes, and only keeps ones that pass staged validation gates with held-out test seeds. So, it's not just gaming its own benchmark."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Artemis drives a real Android phone or emulator off plain language instructions instead of brittle UI selectors, with a planner, operator, and checker doing the actual work. It runs in two speeds: Flash at three to five seconds a step, Pro at 15 to 40 when it needs to actually plan. It self-heals by clearing popups that would otherwise derail a test. And Google says it's held up through 10-plus hours of continuous exploratory testing."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Rune is a GPU-rendered IDE built entirely around the keyboard. No mouse-first design, just a character grid interface running editor, file tree, and workspace management through one composable environment. AI coding lives in a separate extension called Rune Agent instead of being baked into the core, so you can still do it all by hand if you want."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "YOINK is a terminal note app that checks how your predictions turned out. It stores everything as Markdown compatible with Obsidian, but lets you attach a deadline, confidence level, and testable condition to a note. When you run its settle command, it checks the source and records the outcome. You can then compare confidence with accuracy while also spotting notes you saved and never revisited."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "OpenSend is a self-hosted email platform that sits on top of Amazon SES, handling transactional mail, newsletters, and campaigns without making you build any of that from scratch. OAuth is Google-only, so there's no password system or team admin panel to maintain. And the dashboard, SDK, and MCP server all hit the same public API. It'll let you simulate a send before anything real goes out and logs every delivery with its status so you can filter through what failed."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Geiger runs one command, npx geiger scan, and inventories every AI agent, MCP server, plugin, and extension actually installed on your machine. Then tags each one with what it can touch: execute, hold secrets, broad file system, network. It never shows you actual credential values, just their shape, and it's entirely read-only, apart from an optional JSON export. You can snapshot a baseline and diff later scans against it to catch drift."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "DeepJIT handles the plumbing around compiling and running device kernels at runtime. DeepSeek's header-only C++ library gives NVIDIA CUDA GPUs and Huawei Ascend NPUs a shared compile, cache, and launch workflow. It can reuse compiled binaries across processes and machines and integrates with PyTorch's current device stream. It unifies the infrastructure, but your kernel code and compiler options still depend on the hardware backend."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "3D Viz Pro Max is an agent skill that turns a plain description into an actual Three.js scene. And the key part is it doesn't just generate code and guess. It captures the rendered frame with Playwright and checks its own output before calling it done. It ships with 223 recipes across 24 subject areas from anatomy to physics and 22 blueprint kits backed by real GPU-captured frames verified with SHA-256 hashes."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "trynix lets you try historical Nix packages in a Linux virtual machine running inside your browser tab. Pick a package and version and it fetches the pre-built package and its dependencies from Nix's cache, then gives you a shell. The environment lives in the URL so you can share it as a link. There's also a GitHub Action that turns pull request builds into browser previews for reviewers."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "MJBatch lets Python run batches of MuJoCo physics simulations across CPU cores. A C++ thread pool handles execution outside Python's global interpreter lock, while live arrays let you read states and update controls across the whole batch. You can also vary parameters like friction between simulations. The repository includes examples for robot learning, predictive control, and fitting physical parameters."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "This recreates the fold animation on the iPhone Duo entirely in the browser with Three.js. Only the cover half rotates while the rear camera half stays put, and it applies a dynamic blur up to 72 pixels that darkens and tracks the fold as it happens. You get three display modes: wallpaper, launcher, or your own uploaded image, plus drag to orbit and scroll to zoom controls."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "This project tested whether GPT-6 Astra can actually control a robot arm, not just reason about code. Running it directly on 10 Robo-Dojo manipulation tasks, five trials each, it scored 37.81 on average with a 26% success rate. But when they used it as a correction layer on top of an existing Pi0.5 policy, stepping in on just 14.4% of control steps, the combined score jumped to 62.6 with a birdview makes an AI agent show its work before it touches your"
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "codebase. It builds an evidence-linked map of your architecture, stable module IDs, who owns which files, and then has the agent declare what it plans to change against that map before any edit happens. The output is a single self-contained HTML file, no server, with side-by-side architecture, changes, and comparison views, plus light and dark themes."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Roam-Control simulates GPS location on your own iPhone for testing location-based features. The same thing Xcode Simulator does, but on real hardware with a proper Apple Maps interface. You can search a place, tap a spot on the map, or type coordinates directly, and it'll preview and step through an actual Apple Maps walking route with pause and reverse."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "argo9s brings a k9s-style terminal interface to Argo CD so you can watch application health and sync status without opening the browser. It connects through Kubernetes or Argo CD's API with filters and a resource tree for drilling into deployments and pods. You can inspect logs and live YAML from the keyboard. It starts read-only, enabling writes, adds actions like syncing applications and toggling automatic synchronization."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Life Recorder turns an iPhone into a continuous voice recorder that keeps running even with the screen locked or another app open, capturing audio in roughly 1-minute AAC chunks. It ships those over a local HTTPS connection, LAN by default, Private VPN if you need it over cellular, to a Mac that transcribes everything locally with whisper.cpp. No cloud service involved."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "DeepSeek Recipe translates different AI API formats into prompts DeepSeek models understand, then converts their outputs back into matching responses. Its Rust libraries and Python bindings cover messages, chat completions, and responses, including streaming and tool call parsing, giving developers shared conversion code instead of separate plumbing for each format."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "GPU Time takes something like Saturday 1 p.m. to 8 p.m. and turns it into an actual ISO date range with an RFC 5545 recurrence rule behind it, entirely on your machine. Nothing gets sent to a server. It runs on plain CPU by default, but switches over to WebGPU once a batch gets big enough, past 32 inputs or 512 tokens, and it's time-zone and daylight-saving-aware."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Cargo Pretty replaces Cargo's usual scrolling build log with a live terminal dashboard tracking up to six crates or tests at once with their own timers. And the progress bar is actually built from Cargo's real unit graph instead of a guess. Warnings collapse into a navigable panel, and failed tests get diffed output plus a keyboard shortcut to retry them without rerunning the whole suite."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Infinite World generates a persistent environment that actually remembers what happened, and you steer it with text, voice, or images instead of just typed prompts. Every scene it generates reflects the current state of the world, and branches you take stay branches. You can preview locally and replay back through past paths with cached video."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Phyzical connects browser-based robot demonstrations to training pipelines. The platform lets people move simulated robot arms, recording joint positions, actions, and object poses as demonstration data. This repository publishes the episode format, a sample task, and a dependency-free Python converter that writes ElizaOS-compatible SQLite records."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Lid Plane creates that lid fold illusion on a MacBook driven by the actual hinge sensor instead of guesswork, pulling the lid angle about 30 times a second and blurring the desktop progressively as you move it. Stop moving and an auto-anchor settles the effect after a pause. You can tune anywhere from 0.15 to 2 seconds. Your apps stay fully clickable and keep keyboard focus. Motion Panels gives"
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "resizable interfaces. Animated folding, collapsing, and snapping powered by Motion. Its resizing engine works directly with the DOM with a React adapter on top, so the core isn't tied to React. Panels can use pixel or percentage sizes, nest inside each other, and support keyboard controls and right-to-left layouts. The components come unstyled, or you can add a styled separator through its shadcn registry."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "This MacDuo app syncs desktop effects to your MacBook's actual lid position. And you get a choice of named transitions—Duo, roll, shutter, flex, iris—that all play out as you close it. It auto-clears after a stationary delay you can set between 1 and 5 seconds, and Escape or Control-Option-Command-F pauses the tracking entirely. It's pure Swift and Metal. No third-party runtime dependencies, no analytics. Everything stays local."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Mousiki is a terminal music player built for people who'd rather not touch a mouse. It plays your local library or pulls tracks in through yt-dlp for online search and streaming. And lyrics sync in real time with word-by-word highlighting as the song plays. There's a real FFT spectrum analyzer, waveform rendering, and album art right there in the terminal, plus shuffle, repeat, and queue management."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Mural is a native iPhone app for practicing languages through live AI conversations. You speak to an animated orb, get corrections, and use optional subtitles or word lookup when you're stuck. It revisits vocabulary in later conversations and keeps separate progress for each language. Learning records stay on your phone, but practice sends data to OpenAI."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Agent Launcher brings existing coding agent CLIs into one desktop workspace. It detects what's already there instead of forcing a reinstall and one-click installs whatever's missing. It manages multiple provider profiles with actual connectivity checks, remembers which project you were working in per session, and reads your local conversation history straight out of JSONL or SQLite, so you can resume or delete past sessions."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "MiniWatts taps into the same private power management sensors Apple uses internally to show you exactly what's happening during a charge. Real wattage coming out of the charger, how much of that's actually reaching the battery cell, and readings off all 30 temperature sensors in the phone. It even shows the USB PD handshake as it negotiates. Nothing leaves the device. There's no network connection at all."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "HKTex puts textures directly on a 3D mesh instead of flattening its surface into a UV map. It represents appearance with heat kernels that follow the surface, avoiding seams introduced by UV layouts. You can fit textures from an existing textured mesh or multiple images, then use them in physically based rendering. The repository includes optimization and comparison tools with a setup targeting Linux and an NVIDIA GPU."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "ResolveHQ is a help desk you run entirely on Cloudflare's own infrastructure instead of paying for Zendesk or Intercom. It's a shared inbox with ticket assignment, priority and status tracking, full text search, and proper multi-tenant roles—owner, admin, agent—across workspaces. Email threading follows RFC 5322. Attachments go through Cloudflare R2, and there's a public help center generated straight from your knowledge-based articles."
+      ]
+    }
+  ]
+}
