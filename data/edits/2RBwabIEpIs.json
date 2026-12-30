@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "5e83cb7f77aa4f82cfd7d90834e9e5562d760346aaf04130a29e105acbb8d256",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2026-12-30T06:52:12+00:00",
+  "usage": {
+    "prompt_tokens": 5168,
+    "completion_tokens": 8619,
+    "total_tokens": 13787,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5173,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub awesome. This is GitHub trending today number 66. 35 trending open source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Smooth replaces the Windows 11 taskbar, start menu, and alt tab switcher with a floating glass interface built in Rust. A pill in the middle expands into a music player, calendar, clipboard manager, and notification center. Take a screenshot and it lands there, ready to drag into a chat. You can even monitor Claude Code and Codex usage limits directly from the taskbar."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Alma brings your Claude Code, Codex, and AI agents into one chat interface. Whenever an agent needs permission or has a question, it jumps to the top of the list and sends a notification to your phone. You can approve commands, send files, and queue up the next task remotely. You can even open the original terminal or take control of your entire desktop from your phone."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Pectin is an experimental project that boots macOS bare metal on a Raspberry Pi 5 with no virtual machine. It drives GPU accelerated desktop graphics up to 120 fps on the VideoCore VII with dual displays and hardware HEVC playback. Wi-Fi, PCIe NVMe boot, and the 40 pin GPIO header work too. It runs off a spare drive prepared on an Apple silicon Mac, so unplugging it returns the Pi to normal."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Darkline is a free PDF editor built in Rust. You can edit the original text, replace images, rearrange pages, and permanently remove sensitive information. Built-in offline OCR turns scanned documents into searchable text with exports to Word, Excel, and Markdown. Everything runs locally, even in the browser, and an MCP server lets your coding agents automate the same operations."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "HyperBox is a desktop email client written in Rust that brings Gmail, Outlook, iCloud, and other accounts into one inbox. It renders HTML emails directly on your GPU and stores messages locally, so you can search, read, and write replies even without internet. It also combines your calendars, generates booking links, and lets Claude Code or Codex manage selected accounts through MCP."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Paywall Expert is an open-source skill for Claude Code that helps app developers decide what to charge. Give it the results of a price test, and it tells you to ship it, hold it, or roll it back with the revenue math. The numbers come from a Python script, not the model, and it says hold when the sample is too small. It can also review a paywall screenshot and flag App Store rejection risks."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Inferrex runs a 95 billion parameter language model on Apple silicon using roughly 23 GB of memory. The trick is that each token only needs a handful of the model's experts. Inferrex loads those from the SSD on demand and keeps frequently used ones in memory. Built in Rust and Metal. It also exposes OpenAI and Anthropic compatible APIs. So you can connect Claude Code directly to your local model."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Meta has open-sourced Asterisk, the design system behind more than 13,000 of its apps. It comes with over 150 accessible React components, customizable themes, and readymade page templates. Run one setup command and your coding agents get the same design guidelines your developers use. Need to change how a component works? A single command copies its full source code into your project for you to modify."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Voice Disco Codex Edition is an open-source music studio that runs in your browser. Say what you want to change and Codex edits the score while the browser plays it. You can also hum a melody or sing and it turns that into notes without calling Codex. A 3D tunnel reacts to the music and your voice as you go. Mix your tracks, then save the song as a wave file."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Blood Native lets you write iOS and Android apps in Blood, the new compiled language from Anomaly. Your code draws real native views through React Native's renderer, but React itself never runs, and you still use Expo to build and hot reload. There's no JSX and no JavaScript to write. In the author's simulator test, typing a letter to search 50,000 names took 7 milliseconds against 94 in standard React Native."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Text Glide is an open-source add-on that fixes text selection in PDF.js, Mozilla's PDF viewer for the web. Drag across an equation and you normally get a mess of overlapping boxes. Text Glide works out where every letter sits, sorts them into lines and columns, and draws one clean outline. Copied text comes out as paragraphs with hyphenated words rejoined."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "CLI Kit is an open-source set of progress bars and spinners for your terminal drawn entirely with ordinary typed characters. There are 24 progress bars and 23 spinners. Wrap a loop in Python or Node and pick a style or put a spinner on any shell command and see whether it worked. In logs and CI, it stops animating so your output stays clean. Every frame lives in one JSON file, ready to port to other languages."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Good Rag has nothing to do with AI search. It's an open-source typesetting tool for the web. And a rag is the uneven edge of a paragraph. Run one command in your project and it marks awkward edges and short last lines in red pen. Press fix all and it nudges line breaks and spacing within limits you set without changing a word. Copy the settings into Claude Code or Cursor to keep them."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Despite the name, Pirate Context Protocol isn't about piracy. It's an open protocol that lets AI agents use your app through an ordinary web link. You decide what each link can read or change. The agent opens it, sees which actions are available, and follows the next one. Any agent that can open a web page can use it. The server checks permissions on every call, and you can revoke a link anytime."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Talk to Fit 3D Exercises is an open-source library of 680 workout moves shown on a male or female 3D body instead of in video. Each one is a motion file of about 280 kilobytes drawn live so you can rotate the body, slow it down or focus on a single muscle. You can switch between good form and a common mistake. Colors show which muscles are working."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Viral Hook Launch turns your website into a 7-second product launch video. Give your coding agent a URL and it extracts your logo, brand colors, fonts, headlines, and screenshots. Your logo stays centered while 30 scenes rapidly switch around it, gradually slowing down for the final name reveal. Remotion renders the finished video at 1080p and 60 frames per second."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Someone treated that annoying last drop after a bathroom visit as a software bug. Last Drop uses a C++ fluid simulation to test different techniques on 1,000 virtual men, each with different anatomy and muscle strength. It runs over 20,000 simulations, visualizes where liquid gets trapped, and even turns the experiment into a playable game."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Project Genesis simulates entire 3D worlds where digital creatures evolve over generations. Each creature starts with 24 genes that determine its body shape, movement, eyesight, and appetite. Give it a stronger jaw, and it also has to carry the extra weight. Creatures hunt, reproduce, mutate, compete for food across environments ranging from sunless zero-gravity worlds where food floats through the air."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "iOSMux is an open-source toolkit that lets AI coding agents build and test iPhone apps from a Linux machine. The build runs on a Mac you connect to over SSH. Then the app goes onto your iPhone or iPad. One command runs the loop and hands the agent a screenshot plus a map of what's on screen. Locks stop agents from grabbing the same device. It's one Rust binary that doubles as an MCP server."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Firing Order lets you rev a V8, shift gears in a supercar, or fire up a fighter plane engine directly from your terminal. Every sound is generated live in C++ with zero pre-recorded samples. It simulates combustion, piston movement, and exhaust pressure waves 96,000 times per second. You can even move the virtual microphone into the cabin and record everything as a wave file."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Speechless lets you dictate on your Mac without making a sound. Hold the right option key, mouth your words, and watch the transcription appear beneath the camera notch. Release the key and the text gets pasted wherever your cursor is. Double tap for hands-free dictation. Lip reading and automatic punctuation run entirely on Apple silicon while your microphone stays off."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Dardo is a voice assistant that controls your Mac. Ask it to find a train, add the trip to your calendar, and message a friend. It turns those instructions into a checklist, operates your apps, and verifies each step. You can even teach it custom voice shortcuts that trigger several actions at once. Speech recognition runs locally with Claude, ChatGPT, or your own model handling the reasoning."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Slop Sans Everywhere brings AI cliche detection to Chrome and Firefox. Browse Reddit, read an article, or write in Google Docs, and overused phrases like \"I hope this helps\" get a red squiggly underline. The matching happens inside the font itself with no servers or network requests. You can toggle it per website and the highlights are writing hints, not proof of AI authorship."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Native Kit lets AI agents browse websites in the background on your Mac without moving your mouse or interrupting your work. It uses Apple's native WebKit to open tabs, click buttons, upload files, and capture screenshots. It also taps into Apple silicon's hardware video engine for transcoding and thumbnail generation. The entire SDK weighs just 2.2 megabytes and includes an MCP server."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Kronos can estimate when a video was recorded just by looking at flickering lights or listening to background electrical hum. It extracts tiny fluctuations in power grid frequency and matches them against historical measurements. In one demonstration, a silent 90-second clip of an orange wall produced a timestamp within 15 seconds of the camera's recorded time. Everything runs locally on your computer."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Naimer keyboard lets you type English using just 10 keys on your Mac. Each home row key represents an entire column of letters, so pressing 'gh' invokes a local language model that figures out what you meant and revises earlier words as the sentence develops. It even detects one-handed typing and automatically maps the other half of the keyboard onto your active hand."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Psyflow is a free offline dictation app for Mac that cleans up your speech as you talk. Say \"Monday at 6, wait no at 9:30\" and it types \"Monday at 9:30\". It removes filler words, formats numbers, and automatically adjusts your writing style for emails, chats, and code. Everything runs on your Mac's Neural Engine with no subscriptions or word limits."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "Botstack lets you deploy your own AI bots to Vercel with a single command. Pick a model and your messaging channels and it creates a private GitHub repository, sets up Postgres and Redis, and handles deployment. Your bots can chat through Slack, Telegram, iMessage, or the web, remember previous conversations, and interact with thousands of apps through Composio."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Reyk is an open-source typeface designed to stay readable at small sizes while keeping enough personality for oversized headlines. Its variable font lets you smoothly adjust both weight and slant from a single file. The repository includes desktop and web fonts and the original editable glyphs source so designers can customize individual letters and rebuild the entire font family."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Dekko turns an old iPhone, iPad, or Android phone into a touchscreen control panel for your computer. Stand it sideways on your desk, then open apps, change the volume, take a screenshot, or lock the screen with a tap. On standby, it shows a clock, the weather, and your next meeting with a join button. A popup tells you when an AI coding session finishes."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Madison is a self-hosted AI agent that monitors your Google and Meta ads. It flags campaigns that suddenly burn through their budgets or keep getting clicks without conversions. Ask what changed and it breaks down the numbers in chat. It also learns about your products, customers, and brand voice to draft new ad copy. By default, every change waits for your approval."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Cat Cursor replaces your mouse pointer with a tiny animated cat, fox, or bunny that reacts to every movement and click. You can throw a ball of yarn across the screen, customize its eyes, ears, tail, and accessories, or create a character from your own picture. On Mac, you can even give it superhero powers that trigger lightning, fire, or ice as you move."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Open Factory turns your existing codebase into a workspace for a team of AI coding agents. One command sets up a lead, a builder, and an independent reviewer. Give them a feature to build, and they write the code, run tests, review the changes, and merge when everything passes. Decisions involving money, permissions, deletions, or production deployments still wait for your approval."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Loop is an open-source design for a screenless fitness tracker that gives you access to your raw sensor data. It's designed to record pulse signals, ECG, motion, and skin temperature, then transfer everything over Bluetooth without a subscription. The repository includes circuit boards, case designs, firmware, and Python and JavaScript SDKs. The first physical wristband has yet to be built."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "Bloodshot is an open-source film studio where you create entire movies through code. Build 3D models, simulate fire and water, animate typography, position cameras, and mix sound in a single project. Each film compiles into a native executable of roughly 5 megabytes. Every frame renders independently, so you can preview a specific shot or distribute rendering across multiple machines."
+      ]
+    }
+  ]
+}
