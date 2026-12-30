@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "758fa7eea81ba55695e7bf248d7580469a0d9a249999378fd0693950218cb3d7",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "recursive/flint-v1.1:free",
+  "created_at": "2026-12-30T20:02:35+00:00",
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 2822,
+    "total_tokens": 3130,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "h3.c runs MiniMax's H3 video model on Apple Silicon in plain C and Metal. No Python and no PyTorch anywhere from the Reddus author. It generates video with synced stereo audio from a prompt, from first and last frame anchors, or from ordered image video and audio references. You'll still need the MiniMax H3 checkpoint, FFmpeg, and substantial unified memory with optimization focused on M3 Max and M5."
+      ]
+    }
+  ]
+}
