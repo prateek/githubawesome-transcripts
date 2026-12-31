@@ -1,0 +1,1632 @@
+{
+  "source_format": "youtube-transcript-panel-v1",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Welcome back to GitHub awesome. This is GitHub trending year 2026. 35 projects that owned the board this year and what I make of them. Now, let's get into it."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "Kicking things off at over half a million stars is Rea. It tackles a question every developer who's inherited"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "an old app knows well. What does this thing actually do? It helps you investigate software at different levels"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "from the behavior you see on screen down to the compiled binary. I'd use it to document a legacy app before a rewrite,"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "especially when the original source is long gone."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "OpenClaw was the first big story of 2026, and it changed names twice before January was over. The idea stuck. An"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "assistant that runs on your own computer and answers you in WhatsApp, Telegram, Slack, or iMessage. You can swap the model underneath while memory and"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "credentials stay on your hardware. It ends the year near 397,000 stars with a nonprofit foundation in charge."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "Matt PCO's skills repo is the set of agent instructions he uses every day. Specit wants to own your whole process."
+    },
+    {
+      "timestamp": "1:11",
+      "text": "These are small enough to edit or throw away. Start with GrillMe. It makes the agent interview you about a plan until"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "every open question is settled before any code exists. About 360,000 stars says a lot of developers wanted the same"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "thing this year. An agent that asks first."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "ECC used to be called everything cla and the old link still lands on the same repo. The shorter name fits because it"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "now has plugins for codeex encoder plus adapters for cursor, Gemini, and others."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "You get a full loop. Plan, test, implement, review, verify, remember. The current count is 72 agents and 329"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "skills. That's a lot to hand any model, so I'd install the parts you need and skip the rest. Deepseek is known for its"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "models, but in August, it released the software that sits around one. Deepseek harness is an agent runtime where everything is a plug-in. the model, the"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "tools, the sandbox, the agent loop, even the interface. While still iterating at breakneck developer preview speed, DSH"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "proved that an open hyper modular harness can rival closed commercial agentes."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "Superpowers is the one that stops your agent from typing. Ask for a feature and it backs up, works out a spec with you,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "and shows it in chunks short enough to read. Then it writes a plan, insists on a failing test first, and sends sub agents through the tasks, reviewing the"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "work as it goes. For a twoline fix, that's a lot of ceremony. For a feature you'll have to maintain, I'd take it."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "This repo is basically one file. Andre Karpathy posted about how coding models go wrong. They assume things, overbuild,"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "and touch code they shouldn't. Another developer turned that into a clawed MD with four rules. Think before coding."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "keep it simple, make surgical changes, and define what done looks like."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Carpathy didn't write the repo, despite the name. It still picked up about 44,000 stars, possibly the best stars per line ratio of the year."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "Once you run more than one coding agent, your terminal turns into a pile of tabs you're afraid to close. Orca is a"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "desktop app built for that. Each agent gets its own git work tree, so claude code and codeex can work side by side"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "without stepping on each other. You can comment on exact lines of a diff and send that back to the agent. The phone app pings you when one needs an answer."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Ponytail puts the laziest senior developer you know inside your coding agent. Before it writes anything, it climbs a ladder. Does this need to exist? Is it already in the codebase?"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "Does the standard library or the browser do it? Their example is a date picker that drops from 335 lines to 10. The"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "project reports 53% less code across 39 tasks. Those are its own benchmarks, but the method and the limits are published."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "Hermes agent from now's research goes after the same job as openclaw with a different bet. The agent should improve"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "the longer you use it. It searches past conversations, remembers your preferences, and turns a hard task into a reusable skill afterward. You can"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "reach it from Telegram, Discord, or Slack while it runs on a $5 server. If half this list seems to be skills, this"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "repo is a big part of the reason. It's Anthropic's own set of examples. A folder, a skill.md file, and whatever"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "scripts the job needs. The ones worth reading are the document skills for Word, PDF, PowerPoint, and Excel because"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "they power those features in Claude itself. Anthropic calls the repo educational and tells you to test before relying on it. I'd treat it as reference code for writing your own."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "Ask an agent how two parts of a big codebase connect and it starts grepping."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "Graphy builds the map first. It parses your code locally with tree sitter without a model into a graph your"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "assistant can query. Every connection is labeled as extracted from the source or inferred so you know which ones to"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "double check. Docs, PDFs, and video can join the same graph though that step does use a model. You also get a clickable version in the browser."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "Agency agents is a staffing agency made of prompt files. It grew out of a Reddit thread and now lists 284 specialists"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "from front-end developers to accessibility experts to a paid media auditor. Each one has a personality, a"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "process, and a set of things it has to deliver. There's a desktop now that installs them into clawed code, cursor, or codeex with a click. You don't need"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "284 co-workers. Pick three or four and let the rest go home. UIUX Pro Max goes after a narrow problem. Agents pick colors and fonts on vibes."
+    },
+    {
+      "timestamp": "6:04",
+      "text": "Tell it you're building a site for a spa and it looks up that industry, then returns a design system with a page pattern, pallet, type pairing, and a"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "list of things to avoid. Behind it are 194 pallets, 74 font pairings, and a reasoning rule for each product type."
+    },
+    {
+      "timestamp": "6:20",
+      "text": "It's closer to a very good lookup table than a designer, and I mean that kindly."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "Open Code cemented itself in 2026 as the premier communitydriven open-source coding agent. Rearchitected around a"
+    },
+    {
+      "timestamp": "6:34",
+      "text": "blazing fast Rust and Typescript core with over a thousand contributors, Open Code nails developer ergonomics,"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "especially its instant tab key toggle between a readonly plan agent for safe exploration and a full access build agent for execution."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "When Y Combinator CEO Gary Tan open-sourced his personal agent setup as GStack, it exploded overnight, packaging"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "sprint roles into slash commands from office hours, problem framing and multi-perspective CEO, engineering and design reviews to automated browser QA"
+    },
+    {
+      "timestamp": "7:06",
+      "text": "and a destructive command guard. Gstack treats prompt workflows like an executive team."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "Taste skill exists because you can spot an AI built landing page from across the room. Give it a brief and your own"
+    },
+    {
+      "timestamp": "7:20",
+      "text": "assets and it picks a layout, writes the copy, then opens the page in a browser to check the result. That last step matters because an agent working only"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "from code never sees what it made. It installs with one command and it's MIT licensed. Good taste doesn't fit in a text file, but better defaults do."
+    },
+    {
+      "timestamp": "7:40",
+      "text": "Specit is GitHub's own answer to vibe coding. You write down what you want and that spec carries through planning and"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "implementation. So the agent works from a document instead of your last chat message. There are separate processes"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "for fixing a bug and for deciding whether an idea deserves building at all. You can switch coding agents"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "without starting over. The cost is paperwork, so I'd save it for features more than one person has to understand."
+    },
+    {
+      "timestamp": "8:09",
+      "text": "Caveman started as a joke. make the agent talk like a caveman and pay for fewer words. The readme's react example"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "goes from 63 tokens to 20 with the same fix. It has grown into a toolkit that also shrinks logs and test output before"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "the model reads them. The project reports sessions 42.9% cheaper in its own 32 task benchmark. It also keeps a page of every case where caveman loses."
+    },
+    {
+      "timestamp": "8:35",
+      "text": "More projects should have that page."
+    },
+    {
+      "timestamp": "8:38",
+      "text": "Addi Osmani's agent skills borrow from Google's engineering culture and turn it into steps an agent has to follow. 26"
+    },
+    {
+      "timestamp": "8:46",
+      "text": "skills cover the path from first spec to shipping. My favorite detail is that each one includes a table of excuses"
+    },
+    {
+      "timestamp": "8:53",
+      "text": "agents use to skip work like I'll add tests later with a rebuttal ready."
+    },
+    {
+      "timestamp": "8:58",
+      "text": "There's an auto mode that runs the whole plan after one approval and it still tests and commits every task separately."
+    },
+    {
+      "timestamp": "9:06",
+      "text": "Paperclip's pitch is that if OpenClaw is an employee, Paperclip is the company."
+    },
+    {
+      "timestamp": "9:11",
+      "text": "You set a goal, hire agents into an org chart, and give each one a budget."
+    },
+    {
+      "timestamp": "9:16",
+      "text": "Claude Code, Codeex, and OpenClaw can all be on staff. On screen, it looks like a task manager. Whether a company"
+    },
+    {
+      "timestamp": "9:23",
+      "text": "of bots can make money is a separate question. The part I'd use today is the spending limit, which pauses the work before a runaway loop drains your account."
+    },
+    {
+      "timestamp": "9:33",
+      "text": "CC Switch solves a very specific annoyance, hand editing config files every time you change API providers in clawed code or codecs. It's a desktop"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "app that does it in one click from the system tray if you like. It now covers around 20 tools and you can add an MCP server once, then choose which of them"
+    },
+    {
+      "timestamp": "9:51",
+      "text": "get it. It tracks token usage and spending too. Nothing glamorous, just a pile of JSON you don't have to open again."
+    },
+    {
+      "timestamp": "9:59",
+      "text": "T3 code doesn't try to be another coding agent. It's one interface for the agents already on your machine. You start a"
+    },
+    {
+      "timestamp": "10:06",
+      "text": "thread at your desk, then approve the next step from your phone. It runs on your existing subscription or API key."
+    },
+    {
+      "timestamp": "10:13",
+      "text": "There are apps for desktop and mobile, and the code is MIT licensed. The readme also says the team has limited review"
+    },
+    {
+      "timestamp": "10:21",
+      "text": "time and prefers small focused fixes. I trust a project that tells you that upfront."
+    },
+    {
+      "timestamp": "10:27",
+      "text": "Hyperframes from Hey Genen treats a video like a web page. You write HTML, add timing attributes, animate it with GSAP, CSS or 3JS, and it renders an MP4."
+    },
+    {
+      "timestamp": "10:39",
+      "text": "Remotion does this with React. Here you don't need it. The same input gives the same frames every time. So you can test a video the way you test code. Agents"
+    },
+    {
+      "timestamp": "10:47",
+      "text": "already know HTML, and that explains a lot of the appeal."
+    },
+    {
+      "timestamp": "10:51",
+      "text": "Ask an agent for an architecture diagram, and you can end up with arrows running straight through the labels."
+    },
+    {
+      "timestamp": "10:57",
+      "text": "Archify checks for that before you see it. Layout, routing, even the space around the text. You get one standalone"
+    },
+    {
+      "timestamp": "11:04",
+      "text": "HTML file with 10 diagram types to choose from. Press shift E to edit it offline, so moving a box doesn't take"
+    },
+    {
+      "timestamp": "11:12",
+      "text": "another prompt. For design reviews, it can also show the architecture before and after a change. Open Design brings"
+    },
+    {
+      "timestamp": "11:20",
+      "text": "AI design agents into a shared workspace where you can build prototypes, websites, and presentations. I'd use it"
+    },
+    {
+      "timestamp": "11:27",
+      "text": "during that awkward stretch when everyone agrees on the idea but pictures a different product. Put a working prototype in front of the team and"
+    },
+    {
+      "timestamp": "11:35",
+      "text": "suddenly make it simpler becomes can we drop this entire screen. Impeccable keeps a list of design sins."
+    },
+    {
+      "timestamp": "11:44",
+      "text": "Enter for everything. purple gradients, cards inside cards, gray text on color."
+    },
+    {
+      "timestamp": "11:49",
+      "text": "Its detector has 63 fixed rules and it runs without a model or an API key. Then it gives you better words than make it"
+    },
+    {
+      "timestamp": "11:57",
+      "text": "pop. Bolder, quieter, type set and polish each load their own playbook and critique ranks what to fix first. It's"
+    },
+    {
+      "timestamp": "12:04",
+      "text": "strongest on pages that already exist, and the readme is upfront about that."
+    },
+    {
+      "timestamp": "12:09",
+      "text": "Andre Carpathy's auto research lets an agent run a series of training experiments on a single GPU. Each run"
+    },
+    {
+      "timestamp": "12:16",
+      "text": "gets five minutes. The agent changes the training code, checks a validation score, and keeps improvements. The part"
+    },
+    {
+      "timestamp": "12:23",
+      "text": "I'd spend the most time on is choosing the metric. Leave a machine number overnight, and you'd better know what that number rewards."
+    },
+    {
+      "timestamp": "12:32",
+      "text": "Understand anything is for your first week on a 200,000line codebase. Graphify leans toward helping your agent. This"
+    },
+    {
+      "timestamp": "12:41",
+      "text": "one leans toward helping you. Every file, function, and class becomes a node with a plain English summary, and it"
+    },
+    {
+      "timestamp": "12:48",
+      "text": "builds guided tours in dependency order, so you read things in a sequence that makes sense. It can show what a change"
+    },
+    {
+      "timestamp": "12:55",
+      "text": "affects before you commit. Claude mem fixes the part where your coding agent forgets everything overnight. A second"
+    },
+    {
+      "timestamp": "13:03",
+      "text": "agent sits beside the first and takes notes while it works."
+    },
+    {
+      "timestamp": "13:07",
+      "text": "Your next session opens with a short index of what matters and the details load only when they're needed. It works with claude code, codeex, cursor, and"
+    },
+    {
+      "timestamp": "13:16",
+      "text": "open code among others. Memory stays on your machine unless you turn on paid cloud sync. Open montage turns a coding agent into a video production crew."
+    },
+    {
+      "timestamp": "13:27",
+      "text": "Describe a video or paste one you like and it comes back with a few concepts and a cost estimate. Then it handles the"
+    },
+    {
+      "timestamp": "13:34",
+      "text": "script, visuals, narration, music, and captions. The part I like is the storyboard. It stops and waits for your"
+    },
+    {
+      "timestamp": "13:42",
+      "text": "approval on each scene before the final render. There are free options for voice and stock footage. Whether the result is"
+    },
+    {
+      "timestamp": "13:48",
+      "text": "worth watching is still on you. RTK cuts down what your agent reads from the terminal. A passing test suite becomes a"
+    },
+    {
+      "timestamp": "13:58",
+      "text": "count and 40 lines of git status become three. A hook does it automatically so you don't change how you work. The"
+    },
+    {
+      "timestamp": "14:05",
+      "text": "project claims up to 90% less command output. Then its own readme explains that this isn't 90% off your bill"
+    },
+    {
+      "timestamp": "14:13",
+      "text": "because command output is only one part of it. Career Ops started with one person's job hunt. 740 listings"
+    },
+    {
+      "timestamp": "14:21",
+      "text": "evaluated, 68 applications, 12 interviews, one offer. Paste a job posting and it checks whether the role"
+    },
+    {
+      "timestamp": "14:28",
+      "text": "is still open, scores it against your real CV, and tells you to skip a weak match. If it's a good one, it tailor the"
+    },
+    {
+      "timestamp": "14:35",
+      "text": "CV and drafts your answers. It never presses submit. That's the right place to stop. Cloudflare's security audit"
+    },
+    {
+      "timestamp": "14:43",
+      "text": "skill has one rule I wish every AI reviewer followed. The agent that finds a bug never gets to verify it. A"
+    },
+    {
+      "timestamp": "14:51",
+      "text": "separate agent checks each finding and the report gives you the attack path, the impact, and a fix. A medium repo"
+    },
+    {
+      "timestamp": "14:58",
+      "text": "takes 1 to two and a half hours and roughly 17 to $51."
+    },
+    {
+      "timestamp": "15:03",
+      "text": "Run it in a container on code you're allowed to test and treat the results as leads until you confirm them. Humanizer"
+    },
+    {
+      "timestamp": "15:10",
+      "text": "goes after the writing style you've been reading all year. It's not just a tool, it's a workflow. It checks a draft"
+    },
+    {
+      "timestamp": "15:17",
+      "text": "against 26 patterns, many of them from Wikipedia's guide to spotting AI writing, and rewrites the lines that"
+    },
+    {
+      "timestamp": "15:24",
+      "text": "sound generic. Give it a few paragraphs of your own, and it'll match your voice."
+    },
+    {
+      "timestamp": "15:30",
+      "text": "Here's what I actually remember from this year. Somebody built a talk like a caveman, and I can see myself using it."
+    },
+    {
+      "timestamp": "15:38",
+      "text": "That's 2026. Look back over the list and a surprising number of these repos are mostly text files telling an agent how"
+    },
+    {
+      "timestamp": "15:46",
+      "text": "to behave. Tell me which one you still have installed. Happy New Year and I'll see you in 2027."
+    }
+  ],
+  "events": [
+    {
+      "tStartMs": 0,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Welcome back to GitHub awesome. This is GitHub trending year 2026. 35 projects that owned the board this year and what I make of them. Now, let's get into it."
+        }
+      ]
+    },
+    {
+      "tStartMs": 12000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Kicking things off at over half a million stars is Rea. It tackles a question every developer who's inherited"
+        }
+      ]
+    },
+    {
+      "tStartMs": 19000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "an old app knows well. What does this thing actually do? It helps you investigate software at different levels"
+        }
+      ]
+    },
+    {
+      "tStartMs": 26000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "from the behavior you see on screen down to the compiled binary. I'd use it to document a legacy app before a rewrite,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 34000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "especially when the original source is long gone."
+        }
+      ]
+    },
+    {
+      "tStartMs": 38000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "OpenClaw was the first big story of 2026, and it changed names twice before January was over. The idea stuck. An"
+        }
+      ]
+    },
+    {
+      "tStartMs": 46000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "assistant that runs on your own computer and answers you in WhatsApp, Telegram, Slack, or iMessage. You can swap the model underneath while memory and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 54000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "credentials stay on your hardware. It ends the year near 397,000 stars with a nonprofit foundation in charge."
+        }
+      ]
+    },
+    {
+      "tStartMs": 63000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Matt PCO's skills repo is the set of agent instructions he uses every day. Specit wants to own your whole process."
+        }
+      ]
+    },
+    {
+      "tStartMs": 71000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "These are small enough to edit or throw away. Start with GrillMe. It makes the agent interview you about a plan until"
+        }
+      ]
+    },
+    {
+      "tStartMs": 78000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "every open question is settled before any code exists. About 360,000 stars says a lot of developers wanted the same"
+        }
+      ]
+    },
+    {
+      "tStartMs": 86000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "thing this year. An agent that asks first."
+        }
+      ]
+    },
+    {
+      "tStartMs": 90000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "ECC used to be called everything cla and the old link still lands on the same repo. The shorter name fits because it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 97000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "now has plugins for codeex encoder plus adapters for cursor, Gemini, and others."
+        }
+      ]
+    },
+    {
+      "tStartMs": 103000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "You get a full loop. Plan, test, implement, review, verify, remember. The current count is 72 agents and 329"
+        }
+      ]
+    },
+    {
+      "tStartMs": 111000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "skills. That's a lot to hand any model, so I'd install the parts you need and skip the rest. Deepseek is known for its"
+        }
+      ]
+    },
+    {
+      "tStartMs": 118000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "models, but in August, it released the software that sits around one. Deepseek harness is an agent runtime where everything is a plug-in. the model, the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 127000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "tools, the sandbox, the agent loop, even the interface. While still iterating at breakneck developer preview speed, DSH"
+        }
+      ]
+    },
+    {
+      "tStartMs": 134000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "proved that an open hyper modular harness can rival closed commercial agentes."
+        }
+      ]
+    },
+    {
+      "tStartMs": 141000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Superpowers is the one that stops your agent from typing. Ask for a feature and it backs up, works out a spec with you,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 149000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "and shows it in chunks short enough to read. Then it writes a plan, insists on a failing test first, and sends sub agents through the tasks, reviewing the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 158000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "work as it goes. For a twoline fix, that's a lot of ceremony. For a feature you'll have to maintain, I'd take it."
+        }
+      ]
+    },
+    {
+      "tStartMs": 166000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "This repo is basically one file. Andre Karpathy posted about how coding models go wrong. They assume things, overbuild,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 173000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "and touch code they shouldn't. Another developer turned that into a clawed MD with four rules. Think before coding."
+        }
+      ]
+    },
+    {
+      "tStartMs": 181000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "keep it simple, make surgical changes, and define what done looks like."
+        }
+      ]
+    },
+    {
+      "tStartMs": 185000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Carpathy didn't write the repo, despite the name. It still picked up about 44,000 stars, possibly the best stars per line ratio of the year."
+        }
+      ]
+    },
+    {
+      "tStartMs": 195000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Once you run more than one coding agent, your terminal turns into a pile of tabs you're afraid to close. Orca is a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 202000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "desktop app built for that. Each agent gets its own git work tree, so claude code and codeex can work side by side"
+        }
+      ]
+    },
+    {
+      "tStartMs": 209000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "without stepping on each other. You can comment on exact lines of a diff and send that back to the agent. The phone app pings you when one needs an answer."
+        }
+      ]
+    },
+    {
+      "tStartMs": 220000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Ponytail puts the laziest senior developer you know inside your coding agent. Before it writes anything, it climbs a ladder. Does this need to exist? Is it already in the codebase?"
+        }
+      ]
+    },
+    {
+      "tStartMs": 230000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Does the standard library or the browser do it? Their example is a date picker that drops from 335 lines to 10. The"
+        }
+      ]
+    },
+    {
+      "tStartMs": 239000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "project reports 53% less code across 39 tasks. Those are its own benchmarks, but the method and the limits are published."
+        }
+      ]
+    },
+    {
+      "tStartMs": 248000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Hermes agent from now's research goes after the same job as openclaw with a different bet. The agent should improve"
+        }
+      ]
+    },
+    {
+      "tStartMs": 255000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "the longer you use it. It searches past conversations, remembers your preferences, and turns a hard task into a reusable skill afterward. You can"
+        }
+      ]
+    },
+    {
+      "tStartMs": 265000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "reach it from Telegram, Discord, or Slack while it runs on a $5 server. If half this list seems to be skills, this"
+        }
+      ]
+    },
+    {
+      "tStartMs": 273000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "repo is a big part of the reason. It's Anthropic's own set of examples. A folder, a skill.md file, and whatever"
+        }
+      ]
+    },
+    {
+      "tStartMs": 280000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "scripts the job needs. The ones worth reading are the document skills for Word, PDF, PowerPoint, and Excel because"
+        }
+      ]
+    },
+    {
+      "tStartMs": 287000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "they power those features in Claude itself. Anthropic calls the repo educational and tells you to test before relying on it. I'd treat it as reference code for writing your own."
+        }
+      ]
+    },
+    {
+      "tStartMs": 299000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Ask an agent how two parts of a big codebase connect and it starts grepping."
+        }
+      ]
+    },
+    {
+      "tStartMs": 304000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Graphy builds the map first. It parses your code locally with tree sitter without a model into a graph your"
+        }
+      ]
+    },
+    {
+      "tStartMs": 310000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "assistant can query. Every connection is labeled as extracted from the source or inferred so you know which ones to"
+        }
+      ]
+    },
+    {
+      "tStartMs": 317000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "double check. Docs, PDFs, and video can join the same graph though that step does use a model. You also get a clickable version in the browser."
+        }
+      ]
+    },
+    {
+      "tStartMs": 328000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Agency agents is a staffing agency made of prompt files. It grew out of a Reddit thread and now lists 284 specialists"
+        }
+      ]
+    },
+    {
+      "tStartMs": 336000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "from front-end developers to accessibility experts to a paid media auditor. Each one has a personality, a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 343000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "process, and a set of things it has to deliver. There's a desktop now that installs them into clawed code, cursor, or codeex with a click. You don't need"
+        }
+      ]
+    },
+    {
+      "tStartMs": 352000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "284 co-workers. Pick three or four and let the rest go home. UIUX Pro Max goes after a narrow problem. Agents pick colors and fonts on vibes."
+        }
+      ]
+    },
+    {
+      "tStartMs": 364000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Tell it you're building a site for a spa and it looks up that industry, then returns a design system with a page pattern, pallet, type pairing, and a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 372000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "list of things to avoid. Behind it are 194 pallets, 74 font pairings, and a reasoning rule for each product type."
+        }
+      ]
+    },
+    {
+      "tStartMs": 380000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "It's closer to a very good lookup table than a designer, and I mean that kindly."
+        }
+      ]
+    },
+    {
+      "tStartMs": 386000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Open Code cemented itself in 2026 as the premier communitydriven open-source coding agent. Rearchitected around a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 394000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "blazing fast Rust and Typescript core with over a thousand contributors, Open Code nails developer ergonomics,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 401000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "especially its instant tab key toggle between a readonly plan agent for safe exploration and a full access build agent for execution."
+        }
+      ]
+    },
+    {
+      "tStartMs": 410000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "When Y Combinator CEO Gary Tan open-sourced his personal agent setup as GStack, it exploded overnight, packaging"
+        }
+      ]
+    },
+    {
+      "tStartMs": 418000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "sprint roles into slash commands from office hours, problem framing and multi-perspective CEO, engineering and design reviews to automated browser QA"
+        }
+      ]
+    },
+    {
+      "tStartMs": 426000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "and a destructive command guard. Gstack treats prompt workflows like an executive team."
+        }
+      ]
+    },
+    {
+      "tStartMs": 433000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Taste skill exists because you can spot an AI built landing page from across the room. Give it a brief and your own"
+        }
+      ]
+    },
+    {
+      "tStartMs": 440000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "assets and it picks a layout, writes the copy, then opens the page in a browser to check the result. That last step matters because an agent working only"
+        }
+      ]
+    },
+    {
+      "tStartMs": 448000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "from code never sees what it made. It installs with one command and it's MIT licensed. Good taste doesn't fit in a text file, but better defaults do."
+        }
+      ]
+    },
+    {
+      "tStartMs": 460000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Specit is GitHub's own answer to vibe coding. You write down what you want and that spec carries through planning and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 467000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "implementation. So the agent works from a document instead of your last chat message. There are separate processes"
+        }
+      ]
+    },
+    {
+      "tStartMs": 474000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "for fixing a bug and for deciding whether an idea deserves building at all. You can switch coding agents"
+        }
+      ]
+    },
+    {
+      "tStartMs": 481000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "without starting over. The cost is paperwork, so I'd save it for features more than one person has to understand."
+        }
+      ]
+    },
+    {
+      "tStartMs": 489000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Caveman started as a joke. make the agent talk like a caveman and pay for fewer words. The readme's react example"
+        }
+      ]
+    },
+    {
+      "tStartMs": 496000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "goes from 63 tokens to 20 with the same fix. It has grown into a toolkit that also shrinks logs and test output before"
+        }
+      ]
+    },
+    {
+      "tStartMs": 504000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "the model reads them. The project reports sessions 42.9% cheaper in its own 32 task benchmark. It also keeps a page of every case where caveman loses."
+        }
+      ]
+    },
+    {
+      "tStartMs": 515000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "More projects should have that page."
+        }
+      ]
+    },
+    {
+      "tStartMs": 518000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Addi Osmani's agent skills borrow from Google's engineering culture and turn it into steps an agent has to follow. 26"
+        }
+      ]
+    },
+    {
+      "tStartMs": 526000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "skills cover the path from first spec to shipping. My favorite detail is that each one includes a table of excuses"
+        }
+      ]
+    },
+    {
+      "tStartMs": 533000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "agents use to skip work like I'll add tests later with a rebuttal ready."
+        }
+      ]
+    },
+    {
+      "tStartMs": 538000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "There's an auto mode that runs the whole plan after one approval and it still tests and commits every task separately."
+        }
+      ]
+    },
+    {
+      "tStartMs": 546000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Paperclip's pitch is that if OpenClaw is an employee, Paperclip is the company."
+        }
+      ]
+    },
+    {
+      "tStartMs": 551000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "You set a goal, hire agents into an org chart, and give each one a budget."
+        }
+      ]
+    },
+    {
+      "tStartMs": 556000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Claude Code, Codeex, and OpenClaw can all be on staff. On screen, it looks like a task manager. Whether a company"
+        }
+      ]
+    },
+    {
+      "tStartMs": 563000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "of bots can make money is a separate question. The part I'd use today is the spending limit, which pauses the work before a runaway loop drains your account."
+        }
+      ]
+    },
+    {
+      "tStartMs": 573000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "CC Switch solves a very specific annoyance, hand editing config files every time you change API providers in clawed code or codecs. It's a desktop"
+        }
+      ]
+    },
+    {
+      "tStartMs": 582000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "app that does it in one click from the system tray if you like. It now covers around 20 tools and you can add an MCP server once, then choose which of them"
+        }
+      ]
+    },
+    {
+      "tStartMs": 591000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "get it. It tracks token usage and spending too. Nothing glamorous, just a pile of JSON you don't have to open again."
+        }
+      ]
+    },
+    {
+      "tStartMs": 599000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "T3 code doesn't try to be another coding agent. It's one interface for the agents already on your machine. You start a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 606000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "thread at your desk, then approve the next step from your phone. It runs on your existing subscription or API key."
+        }
+      ]
+    },
+    {
+      "tStartMs": 613000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "There are apps for desktop and mobile, and the code is MIT licensed. The readme also says the team has limited review"
+        }
+      ]
+    },
+    {
+      "tStartMs": 621000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "time and prefers small focused fixes. I trust a project that tells you that upfront."
+        }
+      ]
+    },
+    {
+      "tStartMs": 627000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Hyperframes from Hey Genen treats a video like a web page. You write HTML, add timing attributes, animate it with GSAP, CSS or 3JS, and it renders an MP4."
+        }
+      ]
+    },
+    {
+      "tStartMs": 639000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Remotion does this with React. Here you don't need it. The same input gives the same frames every time. So you can test a video the way you test code. Agents"
+        }
+      ]
+    },
+    {
+      "tStartMs": 647000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "already know HTML, and that explains a lot of the appeal."
+        }
+      ]
+    },
+    {
+      "tStartMs": 651000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Ask an agent for an architecture diagram, and you can end up with arrows running straight through the labels."
+        }
+      ]
+    },
+    {
+      "tStartMs": 657000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Archify checks for that before you see it. Layout, routing, even the space around the text. You get one standalone"
+        }
+      ]
+    },
+    {
+      "tStartMs": 664000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "HTML file with 10 diagram types to choose from. Press shift E to edit it offline, so moving a box doesn't take"
+        }
+      ]
+    },
+    {
+      "tStartMs": 672000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "another prompt. For design reviews, it can also show the architecture before and after a change. Open Design brings"
+        }
+      ]
+    },
+    {
+      "tStartMs": 680000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "AI design agents into a shared workspace where you can build prototypes, websites, and presentations. I'd use it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 687000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "during that awkward stretch when everyone agrees on the idea but pictures a different product. Put a working prototype in front of the team and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 695000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "suddenly make it simpler becomes can we drop this entire screen. Impeccable keeps a list of design sins."
+        }
+      ]
+    },
+    {
+      "tStartMs": 704000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Enter for everything. purple gradients, cards inside cards, gray text on color."
+        }
+      ]
+    },
+    {
+      "tStartMs": 709000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Its detector has 63 fixed rules and it runs without a model or an API key. Then it gives you better words than make it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 717000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "pop. Bolder, quieter, type set and polish each load their own playbook and critique ranks what to fix first. It's"
+        }
+      ]
+    },
+    {
+      "tStartMs": 724000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "strongest on pages that already exist, and the readme is upfront about that."
+        }
+      ]
+    },
+    {
+      "tStartMs": 729000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Andre Carpathy's auto research lets an agent run a series of training experiments on a single GPU. Each run"
+        }
+      ]
+    },
+    {
+      "tStartMs": 736000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "gets five minutes. The agent changes the training code, checks a validation score, and keeps improvements. The part"
+        }
+      ]
+    },
+    {
+      "tStartMs": 743000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "I'd spend the most time on is choosing the metric. Leave a machine number overnight, and you'd better know what that number rewards."
+        }
+      ]
+    },
+    {
+      "tStartMs": 752000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Understand anything is for your first week on a 200,000line codebase. Graphify leans toward helping your agent. This"
+        }
+      ]
+    },
+    {
+      "tStartMs": 761000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "one leans toward helping you. Every file, function, and class becomes a node with a plain English summary, and it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 768000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "builds guided tours in dependency order, so you read things in a sequence that makes sense. It can show what a change"
+        }
+      ]
+    },
+    {
+      "tStartMs": 775000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "affects before you commit. Claude mem fixes the part where your coding agent forgets everything overnight. A second"
+        }
+      ]
+    },
+    {
+      "tStartMs": 783000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "agent sits beside the first and takes notes while it works."
+        }
+      ]
+    },
+    {
+      "tStartMs": 787000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Your next session opens with a short index of what matters and the details load only when they're needed. It works with claude code, codeex, cursor, and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 796000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "open code among others. Memory stays on your machine unless you turn on paid cloud sync. Open montage turns a coding agent into a video production crew."
+        }
+      ]
+    },
+    {
+      "tStartMs": 807000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Describe a video or paste one you like and it comes back with a few concepts and a cost estimate. Then it handles the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 814000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "script, visuals, narration, music, and captions. The part I like is the storyboard. It stops and waits for your"
+        }
+      ]
+    },
+    {
+      "tStartMs": 822000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "approval on each scene before the final render. There are free options for voice and stock footage. Whether the result is"
+        }
+      ]
+    },
+    {
+      "tStartMs": 828000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "worth watching is still on you. RTK cuts down what your agent reads from the terminal. A passing test suite becomes a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 838000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "count and 40 lines of git status become three. A hook does it automatically so you don't change how you work. The"
+        }
+      ]
+    },
+    {
+      "tStartMs": 845000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "project claims up to 90% less command output. Then its own readme explains that this isn't 90% off your bill"
+        }
+      ]
+    },
+    {
+      "tStartMs": 853000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "because command output is only one part of it. Career Ops started with one person's job hunt. 740 listings"
+        }
+      ]
+    },
+    {
+      "tStartMs": 861000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "evaluated, 68 applications, 12 interviews, one offer. Paste a job posting and it checks whether the role"
+        }
+      ]
+    },
+    {
+      "tStartMs": 868000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "is still open, scores it against your real CV, and tells you to skip a weak match. If it's a good one, it tailor the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 875000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "CV and drafts your answers. It never presses submit. That's the right place to stop. Cloudflare's security audit"
+        }
+      ]
+    },
+    {
+      "tStartMs": 883000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "skill has one rule I wish every AI reviewer followed. The agent that finds a bug never gets to verify it. A"
+        }
+      ]
+    },
+    {
+      "tStartMs": 891000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "separate agent checks each finding and the report gives you the attack path, the impact, and a fix. A medium repo"
+        }
+      ]
+    },
+    {
+      "tStartMs": 898000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "takes 1 to two and a half hours and roughly 17 to $51."
+        }
+      ]
+    },
+    {
+      "tStartMs": 903000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Run it in a container on code you're allowed to test and treat the results as leads until you confirm them. Humanizer"
+        }
+      ]
+    },
+    {
+      "tStartMs": 910000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "goes after the writing style you've been reading all year. It's not just a tool, it's a workflow. It checks a draft"
+        }
+      ]
+    },
+    {
+      "tStartMs": 917000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "against 26 patterns, many of them from Wikipedia's guide to spotting AI writing, and rewrites the lines that"
+        }
+      ]
+    },
+    {
+      "tStartMs": 924000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "sound generic. Give it a few paragraphs of your own, and it'll match your voice."
+        }
+      ]
+    },
+    {
+      "tStartMs": 930000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Here's what I actually remember from this year. Somebody built a talk like a caveman, and I can see myself using it."
+        }
+      ]
+    },
+    {
+      "tStartMs": 938000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "That's 2026. Look back over the list and a surprising number of these repos are mostly text files telling an agent how"
+        }
+      ]
+    },
+    {
+      "tStartMs": 946000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "to behave. Tell me which one you still have installed. Happy New Year and I'll see you in 2027."
+        }
+      ]
+    }
+  ]
+}
