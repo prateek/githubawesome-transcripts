@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "7e2d4ddb47d83df8e682763db7fcf779d9d2138c773981e494bf4f4d8efc560d",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2027-01-01T20:12:31+00:00",
+  "usage": {
+    "prompt_tokens": 5233,
+    "completion_tokens": 10109,
+    "total_tokens": 15342,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6588,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Trending. This is GitHub Trending Today number 44. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Paritok is a 4B model whose only job is compressing what your coding agent sends upstream. It runs as a local proxy. Point your agent's base URL at it and tool outputs and old history get rewritten before the build. Nothing is destroyed since compressed blocks carry a reference ID. The model can expand on demand. Self-hosting runs on Llama with nothing leaving your machine."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Cloudflare OS gives every user a private copy of each app rather than one shared SaaS instance. So a slide deck is a sandboxed program you can ask an agent to modify. Rather than stalling on every permission prompt, a gatekeeper simulates the outcome and feeds the agent simulated results, letting it cue work you approve in bulk later. Running it off Cloudflare on worker is marked coming soon. KiroCrew is a persistent agent workspace from Amazon's Kro team that keeps running after you close the"
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "chat. It preserves sessions, memory, schedules, and checkpoints, learns reusable lessons from corrections, and can delegate work to isolated sub-agents. Use it through a desktop app, web dashboard, CLI, or messaging tools. While approvals, sandboxing, credential redaction, and audit logs add control."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Wyzer is a compiled language built on a bet that most hard bugs come from nobody being sure who owns a resource. Memory, message passing, and hardware interrupts all get the same rule. So once a resource is used, it can't be used again. The compiler derives network protocols from your function types and checks them, catching deadlocks and dropped messages before anything runs."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Quickdraw is an infinite canvas whiteboard you drop into a React, React Native, or PlainJS app. Pressure-sensitive ink, hand-drawn shape wobble, palm rejection once a stylus appears. The part worth studying is the store. Every change emits a JSON diff. So persistence, undo, collaborative sync, and stroke-by-stroke replay all fall out of one shape. You bring the transport since there's no multiplayer server yet."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "MiniMax H3 generates video with native stereo audio in one pass, up to 15 seconds from text, images, video, and audio references mixed together. One transformer predicts both video and audio latency rather than dubbing sound on afterwards. The open weights run at 768p since the 2K stage and the context preprocessor stay behind MiniMax's API."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "RunCat Neo is a running cat in the macOS menu bar whose stride speeds up with your CPU load, so you feel a busy machine before you check Activity Monitor. The part worth knowing is the custom metrics format pointed at any local JSON file and it renders that as a dashboard card. So GPU temperature, agent token usage, or remaining reminders all become menu bar readouts. Runners are keyframe animations you can write yourself."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Gemma Translator is a two-way voice translator that runs entirely on a Raspberry Pi 5 with no internet after setup. Two lanes face each other on a small kiosk screen, each with a rotating language selector. Hold a key, speak, and the other side hears it back in their language. Moonshine handles the speech in and out. Gemma does the translation and the repo ships STL files for the case."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Starboard is a macOS terminal you can audit in an afternoon. Under 700 lines across four Swift files, no dependencies, no sudo in the installer and accessibility used for exactly one thing: reading where the doc sits so the window can track it. It docks beside the dock, follows it across spaces and full-screen apps, and runs a real persistent login shell rather than spawning a new one per command."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Auteur is an agent skill that treats landing page development like film direction, locking the art direction in a commit sheet before writing markup. It can scout references, generate assets, and build WebGL or scroll-driven scenes from recipes. Shipping is gated by executable checks. Slopscan rejects cliché styling and accessibility mistakes, while Motion QA measures dropped frames and browser errors."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Drydock answers one question across every checkout on your disk. What still has work sitting in it? Uncommitted files, commits you never pushed on any branch rather than just the current one, and commits sitting past the last tag. Color carries the state, so you scan rather than read. The speed trick is tearing. Refs and tags are cheap and run every sweep, while the working tree scan caches against head and index mtime."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "Codex Router puts Kimi and DeepSeek in the Codex model picker as named entries beside the GPT models rather than replacing them. It adds one marked block to your config, pointing the base URL at a local listener that splits traffic. Native requests keep your ChatGPT off. External ones get a throwaway loopback key that the final forwarder discards before injecting the real provider credential."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Gauntlet Loop is a single skill file that turns a goal into one short prompt for a fresh session. The idea worth stealing is the standard, not a rubric the agent grades itself against, but a named real thing it can actually fetch and open. A separate critic with no memory of the attempt puts both side by side with labels stripped and picks one. Winning ends the loop, not a round count."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Cyclop turns the MacBook notch into a panel that unfolds on hover. Whatever is playing anywhere on the machine with a working scrubber, a shelf you drag files onto, clipboard history, snippets, your next meeting with a join button, and offline translation. The engineering notes are the real draw. Pointer sampling drops to eight hertz away from the top edge and a 150-millisecond dwell separates choosing a tab from passing over one."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Octop is a self-hosted assistant for a household or small team run as one process with everything under a folder in your home directory. Each user gets their own set of agents they switch between per task reachable from a web dashboard, a CLI, or chat apps like Discord and FishU. The design point is single process, no external broker, and the entire state rebuilds from one SQLite file on restart."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Travel photo abstraction is a codec skill that reads one of your photographs as a visual system, counts, positions, proportions, directions, then distills it into a sparse editorial panel set beside the untouched original. The discipline is what sets it apart. It inventories what's actually there before drawing, maps each fact to one minimal mark, and a fail-script pixel verifies your original rather than regenerating it."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "WPTUI is a WhatsApp client that lives entirely in your terminal. A ratatui interface in Rust bridged to the whatsmeow library in Go. Link with a QR code and you get Vim-style keybindings for browsing chats, replying, reacting, and even pasting an image from the clipboard as an attachment with media rendered inline through Chafa. Your session and history stay in a local folder."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Himekuri is a Japanese tear-off calendar that sits on your Mac desktop and the point is the paper. The top sheet is a Verlet simulated grid with real bending constraints. So pulling it down makes fibers part along the staple seam and the page comes off in your hand. Let go halfway and it rests torn permanently since there's no undo by design. Six print styles, procedurally synthesized rip sounds, and it never turns its own page."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Holosticker is a browser-based studio that turns an SVG or PNG into a realistic holographic sticker without building the foil effect by hand. Three.js renders diffraction bands, iridescence, metallic flakes, and reflections in real time, while pointer movement lets you inspect the finish from different angles. You can tune ink coverage and die-cut borders, add refraction patterns or a 3D peel, then export a transparent PNG up to 496 pixels."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Deident is a Rust privacy engine that transforms CSV data sets from a declarative YAML policy with separate modes for reversible pseudonymization and risk-assessed anonymization. It can remove direct identifiers, generalize quasi-identifiers, preserve joinable tokens across related files, and produce a JSON report showing residual reidentification signals. Jobs can also run inside isolated WebAssembly sandboxes."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Lithe is a native macOS IDE that keeps IntelliJ-style Java workflows without carrying the full IntelliJ footprint. It targets Spring Boot projects, starts language services, terminals, Maven, and debuggers only when needed and gives you git diffs plus local snapshots for reviewing AI-generated changes. Semantic navigation depends on Eclipse JDT LS and Windows support is still under development."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "JCRS turns command output, files, and plain strings into JSON using one static Rust binary, so scripts and minimal containers don't need Python installed. It implements 237 parsers, preserves JC's schemas, and streams records as input arrives instead of waiting for EOF. The maintainers report 100% compatibility across 934 of 934 Oracle valid fixture pairs enforced in CI while unqualified fixtures remain reported separately."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Cambium is a governance standard and reference tool set for knowledge corpora maintained by LLM agents. It separates domain-neutral rules from a selected corpus profile, then records scoped batches, dependencies, progress, receipts, and recovery state inside the adopting repository. Deterministic checks catch drift and stale evidence, but they don't prove who performed an action. Codex iOS assistant lets Codex on your Mac inspect and control your iPhone through iMessage and Apple"
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Shortcuts. Its CLI sends private commands. The phone runs native actions and context returns through an authenticated Cloudflare tunnel endpoint. It can read visible screen text, manage alarms, and toggle settings, but it deliberately won't send ordinary messages or make purchases."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Phone Harness lets an agent drive your own iPhone with no jailbreak and no web driver agent. The phone is already a window, so screen capture plus Apple's Vision OCR gives every visible string a tap-ready coordinate. Subsequent events post the taps, screenshot again to verify since there's no DOM. The failure notes are the useful part, like AppleScript clicks vanishing silently because the window is just a video stream."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Kadath evolves complete AI agents instead of repeatedly tweaking one prompt. It runs populations through timed epochs, grades their frozen evidence against an approved benchmark, then preserves, mutates, or replaces each agent's prompt, code, tools, and dependencies. The fixed kernel keeps scoring, lineage, credentials, and isolation outside the evolvable genome."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Rangi is a tiny synchronous syntax highlighter that returns self-contained HTML without loading CSS, client-side JavaScript, or hydration. The maintainers put the full package with 46 languages and default themes at roughly 13.2 KB minified and gzipped while the core code-to-HTML path is about 1.5 kilobytes. It also exposes raw tokens and ANSI terminal output."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "SoundsHuman scores how much your writing reads as AI slop on a 0 to 100 scale. And the point is that every point is traceable. Pattern density does most of the work, blended with statistical tells like burstiness and word repetition. And each hit names the rule that fired, so you can argue with it or delete that rule. The fixer only auto-applies the safe mechanical stuff: em dashes, curly quotes, filler phrases."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "VibeWatch turns an M5Stack stopwatch into a wrist controller for running several AI coding agents at once. Six agents sit around the round screen with their live state always visible and pressing both buttons flips to an action layer where you approve or reject with a physical click, toggle plan mode, or hold the center to talk. Every cue is multisensory so OK rises in pitch and NG falls."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "DeepSeek and Destroy is a portable coding agent skill that executes large implementation plans through persistent worker loops. A main orchestrator keeps the architecture and phase gates while fresh agents implement, review, repair findings, and independently recheck the result. Run folders preserve plan snapshots, evidence, defects, and the exact next action across context resets."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "This library animates a React Native theme switch without touching Skia, Reanimated, or any JS animation. The trick is that it never animates the theme at all. It takes a GPU-side copy of the screen, pins it on top, runs your change underneath invisibly, then wipes the copy away with the platform's own animator on the render thread, so a busy JavaScript thread can't drop a frame of it. Circular reveal from the touch point, plus wipe, fade, and blur."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Scroll down and candlelit night at a Kyoto mountain temple. Three.js builds the Torii gates, lanterns, fog, falling leaves, and moon in real time, while generated scene plates and foreground artwork add depth across five chapters. The experience lives in one HTML file with no build step or runtime network dependency."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Wallfacer is one view of every AI coding session you've started across cloud code and Codex. Each agent buries its transcripts in its own folder under an untitled or hash-named file. So after a few weeks, you can't find anything. Wallfacer indexes them all read-only, never touching the originals, and keeps your titles, tags, and projects in a separate database. Browse them full-screen or from the shell, then resume any where it started."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "FEC is a Rust crate for recovering corrupted data in software-defined radio and spacecraft links. It implements convolutional codes with hard or soft decision Viterbi decoding plus Reed-Solomon error and erasure correction including the standard CCSDS configuration. Optional nightly Rust SIMD accelerates Viterbi on SSE, AVX2, and AVX-512 while a C ABI shim can replace libc in existing code bases."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "NeuroArXiv makes a coding agent check ArXiv before it invents an architecture. It maps your problem to a few categories, fetches real papers over HTTP, then reads each abstract in isolation so no one source colors another, and converges on a single cited recommendation with a first step and the documented ways it has already failed for someone. The point isn't search, it's forcing a decision. [music]"
+      ]
+    }
+  ]
+}

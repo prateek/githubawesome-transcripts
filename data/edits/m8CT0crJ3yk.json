@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source_sha256": "4f78c94153e2051748a140b2a39845a1894895a0d9eabb99b35044f0a4569df1",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "created_at": "2027-01-01T20:10:39+00:00",
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 1674,
+    "total_tokens": 2009,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1544,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Gemma Translator is a two-way voice translator that runs entirely on a Raspberry Pi 5 with no internet after setup.",
+        "Two lanes face each other on a small kiosk screen, each with a rotating language selector.",
+        "Hold a key, speak, and the other side hears it back in their language.",
+        "Moonshine handles the speech in and out.",
+        "Gemma does the translation and the repo ships STL files for the."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1541 @@
+{
+  "source_format": "youtube-transcript-panel-v1",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Welcome back to GitHub Awesome. December 2026 has come and gone, so here are 35 of the month's popular projects with my take on each one. Let's get into it."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "Open AAI launched Skydive on December 14th, and three open- source answers to it made this list. Freefall works with"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "OpenAI, Claude, Gemini, or a local model, and it starts acting while you're still talking. That's exciting. And it"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "also makes me nervous because half my sentences change direction in the middle. What worries me more is the fake freef fall sites its readme warns about."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "An app that can see your screen should only come from the official repo."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "Scula lets an AI agent build 3D parts from a few lines of text, then checks the result for gaps and broken edges."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "The detail I like is that you pick an edge by name, like top rim, instead of by number. Language models are good with names and terrible at remembering that"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "you meant edge 47. It won't replace a CAD engineer, but for brackets and enclosures, I'd much rather read this than a pile of generated Blender Python."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "Rattle is Anthropic's Rustlike language where the compiler wants proof that your code does what you claimed. Their demo"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "is a verified zlib that they clock at about one and a half times the speed of lib deflate. I've always thought of formal verification as something you pay"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "for in performance. So that result got my attention. The catch is printed at the top of the readme. It's an"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "unmaintained research preview with no security audit."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "Blood comes from Anomaly, the team behind Open Code, and it passed 20,000 stars within about a week of release."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "What sells me is the feedback loop. They say checking a oneline change in a 3.6 6 million line code base takes about 0.2"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "seconds and an agent that compiles all day feels every second of that. I still wouldn't build a company on it."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Smooth replaces the Windows 11 taskbar, start menu, and alt tab with floating glass islands all in one native Rust"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "program. I've seen plenty of Windows makeovers that look great in a screenshot and then eat your memory, so skipping the browser engine was the right call."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "My favorite part is the try command, which runs it beside your normal taskbar and changes nothing."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "No modem gets a $5 ESP32S3 onto a 4G network with no modem chip using software alone. This is my"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "favorite hack of the month because I'd have told you it couldn't be done."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "Please don't read it as a cheap way to put your garden sensor online, though."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Transmitting on an operator's frequencies without permission is illegal almost everywhere. So, the project only supports a shielded lab over a cable."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "Game anything turns a topic you want to learn into a browser game. In one of them, you're the central bank setting"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "interest rates for 12 months. Most educational games are a quiz wearing a costume, and this project clearly knows"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "it because the lesson sits inside the rules. What I can't judge from a demo is whether the generated games teach things"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "correctly. If I were a teacher, I'd play one all the way through before handing it to a class. Open Sky is the second"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Skydive alternative here and the one I'd hand to someone who doesn't code. The Mac and Windows installers are signed."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "Voice works right after setup. And on either one, you can keep everything local after a 1.9 GB download. I also"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "like that you can try a couple of commands before giving an account or a key. An app that moves your mouse has a lot of trust to earn, and that's a good way to start."
+    },
+    {
+      "timestamp": "3:47",
+      "text": "Humanoid puts face sculpting, hair grooming, and clothing design for 3D characters into one browser tab. Its readme compares that to Metahuman,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "Ornatrix, and Marvelous Designer, which is a bold list for a solo project. I don't expect it to match all three."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "What I care about is changing a character's height and checking the sweater still fits without exporting anything."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "WSM stands for Windows Subsystem for Mac OS and it opens Mac apps in their own windows on a PC. Seeing Xcode above a"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Windows taskbar feels like something you shouldn't be doing and that's the part to think about. Underneath is a Mac OS"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "virtual machine and Apple's terms only allow Mac OS on Apple hardware. So, I'm impressed by the engineering, especially"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "how much setup it hides, but I'd treat it as a curiosity and keep it away from a paid developer account. Ace Music V1"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "Flash writes whole songs on your own computer, up to 10 minutes long, and starts playing before it's finished. The feature that won me over is the editable"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "score. It can write the melody and chords as notation first, so you fix the chorus instead of rolling the whole"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "song. The code is Apache licensed but the model weights have their own community license."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "Alma shows every claude codeex and PI agent you have running as a chat and tells you which one needs you."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "You can start five agents in a minute then lose half an hour because one of them stopped to ask a yes or no question. Alma lets you answer from your"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "phone for better or worse. I also noticed the repo has a public postmortem folder which makes me trust the project"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "more. Omega is a Typescript framework for agent teams that run for days, survive crashes, and wake up on a"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "schedule. I like that shared budgets and approvals are built in because an agent that never sleeps can also spend money"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "all night. I take the benchmark table slowly. The results are internal and the readme says plainly that no third party"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "has verified them. I respect the disclosure, but I'd test it on one boring weekly job before handing it anything important."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "Explainer video gives your coding agent 133 animation templates, many of them inspired by big YouTube channels and"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "renders the video from code. I make videos, so I have mixed feelings. Text and charts come out exact, which AI"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "video models still struggle with. But if everyone picks the same Vox style map, we all end up with the same channel."
+    },
+    {
+      "timestamp": "6:20",
+      "text": "Bloodshot is a film studio written in blood from the same team and each film compiles down to a native binary of about 5 megabytes."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "I love that idea. You get modeling, path tracing, editing, and sound in one code base, and the same code gives you the same pixels every time. It's also"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "version 0.1 of a tool built on a pre-alpha language, so expect breakage from both directions."
+    },
+    {
+      "timestamp": "6:45",
+      "text": "Zard is a decompiler built for AI agents, and it claims 13,000 functions in under 8 seconds. Speed is nice, but"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "the labels matter more to me. Every answer says what was read from the file and what was inferred, and that's where a confident model can fool you. Their"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "own local benchmark run puts it ahead of IDPro and GIDRA, and I'd wait for outside results on that."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "Desk Dive is Skydive alternative number three, and this one is aimed at your coding agent. It's a single Rust binary"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "under 25 megabytes that gives clawed code or codecs eyes and hands on the desktop. The safety design is what I'd copy. Touch your mouse and the"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "automation pauses and risky actions open a confirm box that the agents tools can't click. That second rule sounds"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "obvious, yet it's the first thing I'd check in every tool like this."
+    },
+    {
+      "timestamp": "7:39",
+      "text": "Open UI collects more than 2,400 interactions from real apps with recordings and design guides your agent"
+    },
+    {
+      "timestamp": "7:46",
+      "text": "can read. AI built interfaces often look fine in a screenshot and feel dead when you touch them. And this goes after that"
+    },
+    {
+      "timestamp": "7:53",
+      "text": "second problem. I'd use it like a sketchbook. Study why a drawer settles the way it does, then build your own."
+    },
+    {
+      "timestamp": "8:00",
+      "text": "Copying Dolingo's exact animation into your product is different. And this repo's MIT license doesn't make that design yours."
+    },
+    {
+      "timestamp": "8:10",
+      "text": "Blood browser is a whole browser in a 26 megabyte file written from scratch in blood with no chromium inside. Their"
+    },
+    {
+      "timestamp": "8:17",
+      "text": "crawl of 933 pages used 29 megabytes of memory against a gigabyte for headless Chromium. I appreciate that the readme"
+    },
+    {
+      "timestamp": "8:26",
+      "text": "admits Chrome still wins on some heavy sites. The web is full of strange pages, so I'd keep Chromium around as the fallback, and I'd follow the rules of any site I crawl."
+    },
+    {
+      "timestamp": "8:37",
+      "text": "Bob does the same job as Scalta, so now we have a rivalry. It's a 3D engine for agents in a binary of about 1.2"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "megabytes, and its benchmarks call out Skulta by name. Bob also goes further into pictures with fur, weather, and"
+    },
+    {
+      "timestamp": "8:53",
+      "text": "falling bricks. I'd pick Sculta for a part I plan to print, and Bob for something I want to look at. With both projects this new, I wouldn't choose"
+    },
+    {
+      "timestamp": "9:01",
+      "text": "either one on a speed chart. Mr. Note puts notes, a whiteboard, databases, and real office files on one canvas. An"
+    },
+    {
+      "timestamp": "9:10",
+      "text": "all-in-one workspace usually means five average apps sharing a sidebar. So, I came in skeptical. What changed my mind is that a word document and a"
+    },
+    {
+      "timestamp": "9:18",
+      "text": "spreadsheet can sit side by side and both stay editable. The repo publishes the editors and the front end under"
+    },
+    {
+      "timestamp": "9:25",
+      "text": "AGPL, so check what else you'd need before planning to host it yourself. I'd test it with an ugly Word file first."
+    },
+    {
+      "timestamp": "9:33",
+      "text": "Spanner CG indexes your company's repos once, stores the code graph in Google Cloud Spanner, and lets every engineer's"
+    },
+    {
+      "timestamp": "9:41",
+      "text": "agent read it. Today, 10 people on a team can pay for 10 agents to rediscover the same codebase, which is a silly way"
+    },
+    {
+      "timestamp": "9:48",
+      "text": "to burn tokens. I think shared context is where team tooling is heading. The cost is that somebody has to own that graph and keep it fresh."
+    },
+    {
+      "timestamp": "9:58",
+      "text": "MCPFS is a developer demo from OpenAI that mounts MCP servers as a readonly file system. Tools become shell commands and resources become files you can open."
+    },
+    {
+      "timestamp": "10:09",
+      "text": "I find this very funny because after all the work on agent protocols, we've arrived back at folders and text. It's also a good idea since models already"
+    },
+    {
+      "timestamp": "10:17",
+      "text": "know their way around a shell. Open AAI says it isn't production ready and should only touch servers you trust. So I'd read it as a sketch."
+    },
+    {
+      "timestamp": "10:27",
+      "text": "Quant trading math packs 50 formulas into one repo, each with a plain explanation and a tested Python function. I'd show everyone the strategy"
+    },
+    {
+      "timestamp": "10:36",
+      "text": "check. The same back test gets called promising if you tried one idea and no evidence of edge if it was the best of 50. I'd put that lesson ahead of any"
+    },
+    {
+      "timestamp": "10:45",
+      "text": "formula in there. This is education and not financial advice. Its best use may be talking you out of a bad trading bot."
+    },
+    {
+      "timestamp": "10:53",
+      "text": "Tiny Droid runs Android apps on your computer without emulating a phone. With one text editor open, they measured 6"
+    },
+    {
+      "timestamp": "11:00",
+      "text": "megabytes of memory against nearly 3 GB in Android Studios emulator. That's a flattering test, but their average"
+    },
+    {
+      "timestamp": "11:08",
+      "text": "across 84 apps in use is 25 megabytes, which is still absurdly low. Google Play isn't there, so apps that depend on it"
+    },
+    {
+      "timestamp": "11:16",
+      "text": "won't work. Pixel Core teaches your coding agent to make animated pixel art with lighting calculated for every frame"
+    },
+    {
+      "timestamp": "11:24",
+      "text": "instead of painted in. The examples took an agent 1 to two hours each, and I find that reassuring. It looks at the frame,"
+    },
+    {
+      "timestamp": "11:32",
+      "text": "fixes it, and looks again like an artist would. It even lists where its own gallery pieces fall short. For a title"
+    },
+    {
+      "timestamp": "11:40",
+      "text": "card or a looping background, I'd happily let it run over lunch. Simox gives your coding agent a repeatable way"
+    },
+    {
+      "timestamp": "11:47",
+      "text": "to reproduce a bug, then prove the fix by checking what the app really stored."
+    },
+    {
+      "timestamp": "11:52",
+      "text": "Their example is a duplicate charge and it's a perfect choice because the screen can look fine while the database builds someone twice. That's the part I'd use."
+    },
+    {
+      "timestamp": "12:03",
+      "text": "It can also run Apple simulators on Linux and the readme is blunt that Apple's terms restrict this and your developer account could be at risk. I'd"
+    },
+    {
+      "timestamp": "12:12",
+      "text": "skip that half. Pocket NT runs Windows programs on an Android phone without a virtual machine or root. It loads"
+    },
+    {
+      "timestamp": "12:20",
+      "text": "Microsoft's own DLS and answers the system calls itself, which is a wild thing to attempt. I don't need the Windows version of Libra Office on a"
+    },
+    {
+      "timestamp": "12:28",
+      "text": "Pixel, but I like the idea for an old phone in a drawer. You'll need about 14 GB free and a Windows 11 license. Many"
+    },
+    {
+      "timestamp": "12:37",
+      "text": "programs won't start yet, so go in expecting a science project."
+    },
+    {
+      "timestamp": "12:42",
+      "text": "Turn is a terminal from Stencil Labs with its own Rust interface engine and your session follows you from desktop to phone to browser. I need a reason to"
+    },
+    {
+      "timestamp": "12:51",
+      "text": "care about another new terminal. And here it's persistence. Close the window or reboot and your PES return with their"
+    },
+    {
+      "timestamp": "12:58",
+      "text": "history. I also like that their benchmarks admit Ghosty used less total CPU time in most tests."
+    },
+    {
+      "timestamp": "13:06",
+      "text": "M Flash KV comes from Miniax and it lets a GPU read and write an SSD directly without the CPU issuing each request."
+    },
+    {
+      "timestamp": "13:14",
+      "text": "It's the least flashy project here and it could matter a lot if you serve large models because GPU memory is expensive."
+    },
+    {
+      "timestamp": "13:21",
+      "text": "If you run it, read the warnings twice."
+    },
+    {
+      "timestamp": "13:24",
+      "text": "By default, it takes over the whole drive controller and writes skip the file system."
+    },
+    {
+      "timestamp": "13:29",
+      "text": "Skyfall is another agent that controls your Mac, but it refuses to use a cloud model at all. The planning, the screen reading, and the speech all run on your"
+    },
+    {
+      "timestamp": "13:38",
+      "text": "machine. Of the four desktop agents in this video, it's the one whose philosophy I like best because my screen shows things I wouldn't email to anyone."
+    },
+    {
+      "timestamp": "13:48",
+      "text": "It's alpha software. It needs Mac OS 27 on Apple Silicon and the readme says to expect wrong actions."
+    },
+    {
+      "timestamp": "13:56",
+      "text": "Kovac Neuron serves a 1.1 trillion parameter Amazon model on a single AWS tranium 2 machine with 16 users. They"
+    },
+    {
+      "timestamp": "14:04",
+      "text": "report the slow-end speed going from about one token per second each to 6.7 during December. I enjoy seeing that"
+    },
+    {
+      "timestamp": "14:12",
+      "text": "kind of progress in public pull request by pull request. The new numbers are preliminary and 6.7 tokens a second is"
+    },
+    {
+      "timestamp": "14:19",
+      "text": "still slow to sit and watch. Wet pixels is the second pixel art skill on this list and it opens with an apology to"
+    },
+    {
+      "timestamp": "14:27",
+      "text": "pixel artists. Points for honesty. Where Pixel Core leans toward finished scenes, this one cares about game assets. So the"
+    },
+    {
+      "timestamp": "14:35",
+      "text": "same sprite can react to light, weather, and time of day in God. It goes after the small ugly stuff, too, like sliding feet, and flickering outlines."
+    },
+    {
+      "timestamp": "14:45",
+      "text": "C++ 3D styles is a library of 630 looks for short 3D films, each with a six-second clip, a recipe, and the code"
+    },
+    {
+      "timestamp": "14:53",
+      "text": "behind it. C++ is a funny choice for film, but you can change the timing of one movement and leave the rest of the"
+    },
+    {
+      "timestamp": "15:00",
+      "text": "shot alone. Try asking a video model for that. This is the third video from code project on the list, and I think that's the trend to watch."
+    },
+    {
+      "timestamp": "15:09",
+      "text": "We'll finish with Pixel Perch, which adds a dynamic island to Windows in a 3 megabyte file."
+    },
+    {
+      "timestamp": "15:16",
+      "text": "Smooth from earlier wants to redo your whole desktop, while Pixel Perch starts with one small pill and leaves everything else off until you ask. I"
+    },
+    {
+      "timestamp": "15:25",
+      "text": "prefer that approach because I can live with it for a week before deciding. It's free on GitHub or $2 in the Microsoft Store if you want a signed install."
+    }
+  ],
+  "events": [
+    {
+      "tStartMs": 0,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Welcome back to GitHub Awesome. December 2026 has come and gone, so here are 35 of the month's popular projects with my take on each one. Let's get into it."
+        }
+      ]
+    },
+    {
+      "tStartMs": 12000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Open AAI launched Skydive on December 14th, and three open- source answers to it made this list. Freefall works with"
+        }
+      ]
+    },
+    {
+      "tStartMs": 20000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "OpenAI, Claude, Gemini, or a local model, and it starts acting while you're still talking. That's exciting. And it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 28000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "also makes me nervous because half my sentences change direction in the middle. What worries me more is the fake freef fall sites its readme warns about."
+        }
+      ]
+    },
+    {
+      "tStartMs": 37000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "An app that can see your screen should only come from the official repo."
+        }
+      ]
+    },
+    {
+      "tStartMs": 42000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Scula lets an AI agent build 3D parts from a few lines of text, then checks the result for gaps and broken edges."
+        }
+      ]
+    },
+    {
+      "tStartMs": 50000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "The detail I like is that you pick an edge by name, like top rim, instead of by number. Language models are good with names and terrible at remembering that"
+        }
+      ]
+    },
+    {
+      "tStartMs": 58000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "you meant edge 47. It won't replace a CAD engineer, but for brackets and enclosures, I'd much rather read this than a pile of generated Blender Python."
+        }
+      ]
+    },
+    {
+      "tStartMs": 69000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Rattle is Anthropic's Rustlike language where the compiler wants proof that your code does what you claimed. Their demo"
+        }
+      ]
+    },
+    {
+      "tStartMs": 76000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "is a verified zlib that they clock at about one and a half times the speed of lib deflate. I've always thought of formal verification as something you pay"
+        }
+      ]
+    },
+    {
+      "tStartMs": 85000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "for in performance. So that result got my attention. The catch is printed at the top of the readme. It's an"
+        }
+      ]
+    },
+    {
+      "tStartMs": 92000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "unmaintained research preview with no security audit."
+        }
+      ]
+    },
+    {
+      "tStartMs": 97000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Blood comes from Anomaly, the team behind Open Code, and it passed 20,000 stars within about a week of release."
+        }
+      ]
+    },
+    {
+      "tStartMs": 104000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "What sells me is the feedback loop. They say checking a oneline change in a 3.6 6 million line code base takes about 0.2"
+        }
+      ]
+    },
+    {
+      "tStartMs": 112000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "seconds and an agent that compiles all day feels every second of that. I still wouldn't build a company on it."
+        }
+      ]
+    },
+    {
+      "tStartMs": 120000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Smooth replaces the Windows 11 taskbar, start menu, and alt tab with floating glass islands all in one native Rust"
+        }
+      ]
+    },
+    {
+      "tStartMs": 128000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "program. I've seen plenty of Windows makeovers that look great in a screenshot and then eat your memory, so skipping the browser engine was the right call."
+        }
+      ]
+    },
+    {
+      "tStartMs": 137000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "My favorite part is the try command, which runs it beside your normal taskbar and changes nothing."
+        }
+      ]
+    },
+    {
+      "tStartMs": 144000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "No modem gets a $5 ESP32S3 onto a 4G network with no modem chip using software alone. This is my"
+        }
+      ]
+    },
+    {
+      "tStartMs": 152000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "favorite hack of the month because I'd have told you it couldn't be done."
+        }
+      ]
+    },
+    {
+      "tStartMs": 157000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Please don't read it as a cheap way to put your garden sensor online, though."
+        }
+      ]
+    },
+    {
+      "tStartMs": 161000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Transmitting on an operator's frequencies without permission is illegal almost everywhere. So, the project only supports a shielded lab over a cable."
+        }
+      ]
+    },
+    {
+      "tStartMs": 171000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Game anything turns a topic you want to learn into a browser game. In one of them, you're the central bank setting"
+        }
+      ]
+    },
+    {
+      "tStartMs": 178000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "interest rates for 12 months. Most educational games are a quiz wearing a costume, and this project clearly knows"
+        }
+      ]
+    },
+    {
+      "tStartMs": 185000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "it because the lesson sits inside the rules. What I can't judge from a demo is whether the generated games teach things"
+        }
+      ]
+    },
+    {
+      "tStartMs": 193000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "correctly. If I were a teacher, I'd play one all the way through before handing it to a class. Open Sky is the second"
+        }
+      ]
+    },
+    {
+      "tStartMs": 201000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Skydive alternative here and the one I'd hand to someone who doesn't code. The Mac and Windows installers are signed."
+        }
+      ]
+    },
+    {
+      "tStartMs": 208000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Voice works right after setup. And on either one, you can keep everything local after a 1.9 GB download. I also"
+        }
+      ]
+    },
+    {
+      "tStartMs": 216000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "like that you can try a couple of commands before giving an account or a key. An app that moves your mouse has a lot of trust to earn, and that's a good way to start."
+        }
+      ]
+    },
+    {
+      "tStartMs": 227000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Humanoid puts face sculpting, hair grooming, and clothing design for 3D characters into one browser tab. Its readme compares that to Metahuman,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 236000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Ornatrix, and Marvelous Designer, which is a bold list for a solo project. I don't expect it to match all three."
+        }
+      ]
+    },
+    {
+      "tStartMs": 244000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "What I care about is changing a character's height and checking the sweater still fits without exporting anything."
+        }
+      ]
+    },
+    {
+      "tStartMs": 250000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "WSM stands for Windows Subsystem for Mac OS and it opens Mac apps in their own windows on a PC. Seeing Xcode above a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 259000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Windows taskbar feels like something you shouldn't be doing and that's the part to think about. Underneath is a Mac OS"
+        }
+      ]
+    },
+    {
+      "tStartMs": 266000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "virtual machine and Apple's terms only allow Mac OS on Apple hardware. So, I'm impressed by the engineering, especially"
+        }
+      ]
+    },
+    {
+      "tStartMs": 273000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "how much setup it hides, but I'd treat it as a curiosity and keep it away from a paid developer account. Ace Music V1"
+        }
+      ]
+    },
+    {
+      "tStartMs": 281000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Flash writes whole songs on your own computer, up to 10 minutes long, and starts playing before it's finished. The feature that won me over is the editable"
+        }
+      ]
+    },
+    {
+      "tStartMs": 290000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "score. It can write the melody and chords as notation first, so you fix the chorus instead of rolling the whole"
+        }
+      ]
+    },
+    {
+      "tStartMs": 297000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "song. The code is Apache licensed but the model weights have their own community license."
+        }
+      ]
+    },
+    {
+      "tStartMs": 304000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Alma shows every claude codeex and PI agent you have running as a chat and tells you which one needs you."
+        }
+      ]
+    },
+    {
+      "tStartMs": 311000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "You can start five agents in a minute then lose half an hour because one of them stopped to ask a yes or no question. Alma lets you answer from your"
+        }
+      ]
+    },
+    {
+      "tStartMs": 320000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "phone for better or worse. I also noticed the repo has a public postmortem folder which makes me trust the project"
+        }
+      ]
+    },
+    {
+      "tStartMs": 326000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "more. Omega is a Typescript framework for agent teams that run for days, survive crashes, and wake up on a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 334000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "schedule. I like that shared budgets and approvals are built in because an agent that never sleeps can also spend money"
+        }
+      ]
+    },
+    {
+      "tStartMs": 341000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "all night. I take the benchmark table slowly. The results are internal and the readme says plainly that no third party"
+        }
+      ]
+    },
+    {
+      "tStartMs": 349000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "has verified them. I respect the disclosure, but I'd test it on one boring weekly job before handing it anything important."
+        }
+      ]
+    },
+    {
+      "tStartMs": 358000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Explainer video gives your coding agent 133 animation templates, many of them inspired by big YouTube channels and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 365000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "renders the video from code. I make videos, so I have mixed feelings. Text and charts come out exact, which AI"
+        }
+      ]
+    },
+    {
+      "tStartMs": 372000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "video models still struggle with. But if everyone picks the same Vox style map, we all end up with the same channel."
+        }
+      ]
+    },
+    {
+      "tStartMs": 380000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Bloodshot is a film studio written in blood from the same team and each film compiles down to a native binary of about 5 megabytes."
+        }
+      ]
+    },
+    {
+      "tStartMs": 389000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "I love that idea. You get modeling, path tracing, editing, and sound in one code base, and the same code gives you the same pixels every time. It's also"
+        }
+      ]
+    },
+    {
+      "tStartMs": 398000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "version 0.1 of a tool built on a pre-alpha language, so expect breakage from both directions."
+        }
+      ]
+    },
+    {
+      "tStartMs": 405000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Zard is a decompiler built for AI agents, and it claims 13,000 functions in under 8 seconds. Speed is nice, but"
+        }
+      ]
+    },
+    {
+      "tStartMs": 415000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "the labels matter more to me. Every answer says what was read from the file and what was inferred, and that's where a confident model can fool you. Their"
+        }
+      ]
+    },
+    {
+      "tStartMs": 423000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "own local benchmark run puts it ahead of IDPro and GIDRA, and I'd wait for outside results on that."
+        }
+      ]
+    },
+    {
+      "tStartMs": 430000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Desk Dive is Skydive alternative number three, and this one is aimed at your coding agent. It's a single Rust binary"
+        }
+      ]
+    },
+    {
+      "tStartMs": 437000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "under 25 megabytes that gives clawed code or codecs eyes and hands on the desktop. The safety design is what I'd copy. Touch your mouse and the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 446000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "automation pauses and risky actions open a confirm box that the agents tools can't click. That second rule sounds"
+        }
+      ]
+    },
+    {
+      "tStartMs": 454000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "obvious, yet it's the first thing I'd check in every tool like this."
+        }
+      ]
+    },
+    {
+      "tStartMs": 459000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Open UI collects more than 2,400 interactions from real apps with recordings and design guides your agent"
+        }
+      ]
+    },
+    {
+      "tStartMs": 466000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "can read. AI built interfaces often look fine in a screenshot and feel dead when you touch them. And this goes after that"
+        }
+      ]
+    },
+    {
+      "tStartMs": 473000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "second problem. I'd use it like a sketchbook. Study why a drawer settles the way it does, then build your own."
+        }
+      ]
+    },
+    {
+      "tStartMs": 480000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Copying Dolingo's exact animation into your product is different. And this repo's MIT license doesn't make that design yours."
+        }
+      ]
+    },
+    {
+      "tStartMs": 490000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Blood browser is a whole browser in a 26 megabyte file written from scratch in blood with no chromium inside. Their"
+        }
+      ]
+    },
+    {
+      "tStartMs": 497000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "crawl of 933 pages used 29 megabytes of memory against a gigabyte for headless Chromium. I appreciate that the readme"
+        }
+      ]
+    },
+    {
+      "tStartMs": 506000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "admits Chrome still wins on some heavy sites. The web is full of strange pages, so I'd keep Chromium around as the fallback, and I'd follow the rules of any site I crawl."
+        }
+      ]
+    },
+    {
+      "tStartMs": 517000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Bob does the same job as Scalta, so now we have a rivalry. It's a 3D engine for agents in a binary of about 1.2"
+        }
+      ]
+    },
+    {
+      "tStartMs": 525000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "megabytes, and its benchmarks call out Skulta by name. Bob also goes further into pictures with fur, weather, and"
+        }
+      ]
+    },
+    {
+      "tStartMs": 533000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "falling bricks. I'd pick Sculta for a part I plan to print, and Bob for something I want to look at. With both projects this new, I wouldn't choose"
+        }
+      ]
+    },
+    {
+      "tStartMs": 541000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "either one on a speed chart. Mr. Note puts notes, a whiteboard, databases, and real office files on one canvas. An"
+        }
+      ]
+    },
+    {
+      "tStartMs": 550000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "all-in-one workspace usually means five average apps sharing a sidebar. So, I came in skeptical. What changed my mind is that a word document and a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 558000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "spreadsheet can sit side by side and both stay editable. The repo publishes the editors and the front end under"
+        }
+      ]
+    },
+    {
+      "tStartMs": 565000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "AGPL, so check what else you'd need before planning to host it yourself. I'd test it with an ugly Word file first."
+        }
+      ]
+    },
+    {
+      "tStartMs": 573000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Spanner CG indexes your company's repos once, stores the code graph in Google Cloud Spanner, and lets every engineer's"
+        }
+      ]
+    },
+    {
+      "tStartMs": 581000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "agent read it. Today, 10 people on a team can pay for 10 agents to rediscover the same codebase, which is a silly way"
+        }
+      ]
+    },
+    {
+      "tStartMs": 588000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "to burn tokens. I think shared context is where team tooling is heading. The cost is that somebody has to own that graph and keep it fresh."
+        }
+      ]
+    },
+    {
+      "tStartMs": 598000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "MCPFS is a developer demo from OpenAI that mounts MCP servers as a readonly file system. Tools become shell commands and resources become files you can open."
+        }
+      ]
+    },
+    {
+      "tStartMs": 609000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "I find this very funny because after all the work on agent protocols, we've arrived back at folders and text. It's also a good idea since models already"
+        }
+      ]
+    },
+    {
+      "tStartMs": 617000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "know their way around a shell. Open AAI says it isn't production ready and should only touch servers you trust. So I'd read it as a sketch."
+        }
+      ]
+    },
+    {
+      "tStartMs": 627000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Quant trading math packs 50 formulas into one repo, each with a plain explanation and a tested Python function. I'd show everyone the strategy"
+        }
+      ]
+    },
+    {
+      "tStartMs": 636000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "check. The same back test gets called promising if you tried one idea and no evidence of edge if it was the best of 50. I'd put that lesson ahead of any"
+        }
+      ]
+    },
+    {
+      "tStartMs": 645000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "formula in there. This is education and not financial advice. Its best use may be talking you out of a bad trading bot."
+        }
+      ]
+    },
+    {
+      "tStartMs": 653000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Tiny Droid runs Android apps on your computer without emulating a phone. With one text editor open, they measured 6"
+        }
+      ]
+    },
+    {
+      "tStartMs": 660000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "megabytes of memory against nearly 3 GB in Android Studios emulator. That's a flattering test, but their average"
+        }
+      ]
+    },
+    {
+      "tStartMs": 668000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "across 84 apps in use is 25 megabytes, which is still absurdly low. Google Play isn't there, so apps that depend on it"
+        }
+      ]
+    },
+    {
+      "tStartMs": 676000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "won't work. Pixel Core teaches your coding agent to make animated pixel art with lighting calculated for every frame"
+        }
+      ]
+    },
+    {
+      "tStartMs": 684000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "instead of painted in. The examples took an agent 1 to two hours each, and I find that reassuring. It looks at the frame,"
+        }
+      ]
+    },
+    {
+      "tStartMs": 692000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "fixes it, and looks again like an artist would. It even lists where its own gallery pieces fall short. For a title"
+        }
+      ]
+    },
+    {
+      "tStartMs": 700000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "card or a looping background, I'd happily let it run over lunch. Simox gives your coding agent a repeatable way"
+        }
+      ]
+    },
+    {
+      "tStartMs": 707000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "to reproduce a bug, then prove the fix by checking what the app really stored."
+        }
+      ]
+    },
+    {
+      "tStartMs": 712000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Their example is a duplicate charge and it's a perfect choice because the screen can look fine while the database builds someone twice. That's the part I'd use."
+        }
+      ]
+    },
+    {
+      "tStartMs": 723000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "It can also run Apple simulators on Linux and the readme is blunt that Apple's terms restrict this and your developer account could be at risk. I'd"
+        }
+      ]
+    },
+    {
+      "tStartMs": 732000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "skip that half. Pocket NT runs Windows programs on an Android phone without a virtual machine or root. It loads"
+        }
+      ]
+    },
+    {
+      "tStartMs": 740000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Microsoft's own DLS and answers the system calls itself, which is a wild thing to attempt. I don't need the Windows version of Libra Office on a"
+        }
+      ]
+    },
+    {
+      "tStartMs": 748000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Pixel, but I like the idea for an old phone in a drawer. You'll need about 14 GB free and a Windows 11 license. Many"
+        }
+      ]
+    },
+    {
+      "tStartMs": 757000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "programs won't start yet, so go in expecting a science project."
+        }
+      ]
+    },
+    {
+      "tStartMs": 762000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Turn is a terminal from Stencil Labs with its own Rust interface engine and your session follows you from desktop to phone to browser. I need a reason to"
+        }
+      ]
+    },
+    {
+      "tStartMs": 771000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "care about another new terminal. And here it's persistence. Close the window or reboot and your PES return with their"
+        }
+      ]
+    },
+    {
+      "tStartMs": 778000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "history. I also like that their benchmarks admit Ghosty used less total CPU time in most tests."
+        }
+      ]
+    },
+    {
+      "tStartMs": 786000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "M Flash KV comes from Miniax and it lets a GPU read and write an SSD directly without the CPU issuing each request."
+        }
+      ]
+    },
+    {
+      "tStartMs": 794000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "It's the least flashy project here and it could matter a lot if you serve large models because GPU memory is expensive."
+        }
+      ]
+    },
+    {
+      "tStartMs": 801000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "If you run it, read the warnings twice."
+        }
+      ]
+    },
+    {
+      "tStartMs": 804000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "By default, it takes over the whole drive controller and writes skip the file system."
+        }
+      ]
+    },
+    {
+      "tStartMs": 809000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Skyfall is another agent that controls your Mac, but it refuses to use a cloud model at all. The planning, the screen reading, and the speech all run on your"
+        }
+      ]
+    },
+    {
+      "tStartMs": 818000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "machine. Of the four desktop agents in this video, it's the one whose philosophy I like best because my screen shows things I wouldn't email to anyone."
+        }
+      ]
+    },
+    {
+      "tStartMs": 828000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "It's alpha software. It needs Mac OS 27 on Apple Silicon and the readme says to expect wrong actions."
+        }
+      ]
+    },
+    {
+      "tStartMs": 836000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Kovac Neuron serves a 1.1 trillion parameter Amazon model on a single AWS tranium 2 machine with 16 users. They"
+        }
+      ]
+    },
+    {
+      "tStartMs": 844000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "report the slow-end speed going from about one token per second each to 6.7 during December. I enjoy seeing that"
+        }
+      ]
+    },
+    {
+      "tStartMs": 852000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "kind of progress in public pull request by pull request. The new numbers are preliminary and 6.7 tokens a second is"
+        }
+      ]
+    },
+    {
+      "tStartMs": 859000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "still slow to sit and watch. Wet pixels is the second pixel art skill on this list and it opens with an apology to"
+        }
+      ]
+    },
+    {
+      "tStartMs": 867000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "pixel artists. Points for honesty. Where Pixel Core leans toward finished scenes, this one cares about game assets. So the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 875000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "same sprite can react to light, weather, and time of day in God. It goes after the small ugly stuff, too, like sliding feet, and flickering outlines."
+        }
+      ]
+    },
+    {
+      "tStartMs": 885000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "C++ 3D styles is a library of 630 looks for short 3D films, each with a six-second clip, a recipe, and the code"
+        }
+      ]
+    },
+    {
+      "tStartMs": 893000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "behind it. C++ is a funny choice for film, but you can change the timing of one movement and leave the rest of the"
+        }
+      ]
+    },
+    {
+      "tStartMs": 900000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "shot alone. Try asking a video model for that. This is the third video from code project on the list, and I think that's the trend to watch."
+        }
+      ]
+    },
+    {
+      "tStartMs": 909000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "We'll finish with Pixel Perch, which adds a dynamic island to Windows in a 3 megabyte file."
+        }
+      ]
+    },
+    {
+      "tStartMs": 916000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "Smooth from earlier wants to redo your whole desktop, while Pixel Perch starts with one small pill and leaves everything else off until you ask. I"
+        }
+      ]
+    },
+    {
+      "tStartMs": 925000,
+      "dDurationMs": 0,
+      "segs": [
+        {
+          "utf8": "prefer that approach because I can live with it for a week before deciding. It's free on GitHub or $2 in the Microsoft Store if you want a signed install."
+        }
+      ]
+    }
+  ]
+}
