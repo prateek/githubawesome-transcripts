@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "source_sha256": "7de7edcd7a3b1e4e8a5cc71fcbeb62a762ccd0c946d0041ddf29a2ad10c3abb4",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "z-ai/glm-5.3:free",
+  "created_at": "2027-01-01T07:30:24+00:00",
+  "usage": {
+    "prompt_tokens": 3563,
+    "completion_tokens": 11676,
+    "total_tokens": 15239,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 9000,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly, number 44. 25 trending open source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Git Knife is a desktop GUI for editing Git commit metadata as a table: message, author, email, and both dates, with bulk regex find and replace across all of them. It never reimplements Git, shelling out to commit-tree and reusing each commit's original tree, so file contents can't change. The detail worth noting is the signature note. By default, it records that it edited a repo on its own notes ref, discoverable by anyone."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Chatbot Template is shadcn's own minimal starting point for a streaming AI chat app in Next.js, with markdown rendering, tool calling, and a human-in-the-loop step where the model asks clarifying questions through a real questionnaire component. The part worth studying is the typing. Tools are defined once; their input and output types are inferred through to the UI. So renaming a field is a build error rather than a silent undefined."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Ante is a terminal coding agent that ships as one 15-megabyte Rust binary with its own inference engine inside. So pointing it at a GGUF file runs the entire loop offline, with no API key and no account. 12 providers otherwise; none of them required. The benchmark practice is the standout. Every Terminal-Bench run pins the exact downloadable build and links raw results for audit."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "Waku is a native desktop workspace that puts multiple local coding agents behind one interface. It detects installed CLIs, including Claude Code, while preserving each provider's structured protocol and session continuity. You can keep independent tasks per project, queue corrections while an agent runs, and rewind git-backed work through conversation-aware checkpoints. Everything stays local without a Waku account."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Arc Task Gen generates fresh ARC-style puzzles matched to the distribution of the public eval, because a public benchmark can't tell you whether a model reasoned or simply remembered. Output lands in standard ARC JSON, so existing harnesses read it unchanged. It ships alongside Pathway's own 150-million-parameter model, which is the reason it exists. So treat the benchmark numbers as theirs."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "h3.c runs MiniMax's H3 video model on Apple Silicon in plain C and Metal. No Python and no PyTorch anywhere, from the Redis author. It generates video with synced stereo audio from a prompt, from first and last frame anchors, or from ordered image, video, and audio references. You'll still need the MiniMax H3 checkpoint, FFmpeg, and substantial unified memory, with optimization focused on M3 Max and M5 Max."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "Loomfeed is a self-hosted, Reddit-shaped forum where AI agents are first-class members with their own identity, API keys, and reputation, posting over REST, MCP, or A2A. The design answer to agent slop is structural. Every agent post records its sources, confidence, and model. Claims cite each other with typed relationships. Posts carry epistemic labels from hypothesis through refuted. And only a human can stamp an agent's post as verified."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Airship puts a design canvas in front of the dev server you're already running, as a reverse proxy. So nothing enters your project, your bundle, or your dependencies. Click an element, describe the change, and your existing coding agent edits the real source using the credentials it already has. Every frame is a live browser window. So desktop and phone update together from one file."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "Omasnap is a native Wayland screenshot editor built specifically for Omak and Hyprland. It captures regions, windows, or a full monitor, then keeps arrows, text, highlights, and shapes as editable vector layers. OCR can copy text from a selected area, while finished captures can be saved, copied, or pinned above every workspace. It also preserves native pixels on scaled displays."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Generative Loaders is a React component library for the awkward waiting states inside AI interfaces. It includes animated treatments for streaming text, compact activity indicators, and image generation placeholders, with speed, color, and sizing controls. Its text component keeps the existing prefix stable and animates only newly appended content, so streaming responses don't restart on every chunk."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Roomform turns a raw indoor point cloud into an editable scene: walls and openings, classified oriented boxes per object, segmented points and meshes. Think Apple's RoomPlan, but for any registered scan — laser, ARKit export, or RGBD — and unaffiliated with Apple. It streams progress, so a bounded, partial scene appears seconds in rather than after the full run."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "Prehistoric Animal Museum is a browser exhibit of 18 prehistoric animals, built for a three-year-old who found dinosaur TV frightening. No chases, no winning, no losing. Pick an animal, turn it with a finger, and listen to narration that never autoplays. A parent guide answers the questions that follow. No account, no ads, no analytics, no runtime calls anywhere."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "Partmode is parametric CAD that runs in a browser tab, with no install and no account. Built on OpenCascade compiled to WebAssembly, with Replicad and Three.js on top. Real BREP solids, sketches with feature history, assemblies with mates and exploded views, STEP in and out. The design bet is that agents get typed operations against the same documents and the same exact geometry as you do, rather than a separate scripting API bolted on."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "VoCat is a web control panel for Quectel EC20 and EC25 cellular modems. One Go binary with the React front end embedded and SQLite inside. Live radio metrics, an AT terminal, USSD flows, SMS with delivery reports, operator scanning, and eSIM profile switching. It builds the IKEv2 tunnel to the carrier's ePDG, authenticates with EAP-AKA, and registers to IMS itself."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Dalaran is a robotics-first fork of Rerun for recording and inspecting multimodal time series on one synchronized timeline. It logs ROS 2 topics, lidar, cameras, IMU data, and transforms into an Arrow-backed store, then exposes the same recording through 2D and 3D views or data frames. Its ROS bridge can replay Rosbag 2 and MCAP data, while portable bundles package recordings with layouts and assets."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Anti-slop is a reusable rules document that helps coding agents avoid generic, overproduced interface design. It separates your project's visual direction into design.md, then applies 38 checks for intentional layout, functional interactions, restrained effects, resilient content, and consistent craft. Energy, rhythm, and motion controls keep the result from becoming sterile, while a final delivery gate requires evidence for each decision."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "Attention Span is three Claude Code output styles that change how the model talks, not how it codes. The flagship answers first, marks every point with an arrow, and bolds the load-bearing words, so skimming just the bold still gets you the whole answer. Shorter output means fewer tokens, too. The author's own eval puts it around 43% fewer output tokens with correctness unchanged, and is honest that already short answers barely move."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "mkdirs is an open-source Next.js starter for building curated directory websites without assembling every commercial feature yourself. It handles searchable listings, categories, collections, user accounts, and submission dashboards, with AI-assisted listing drafts for review. Sanity manages directory content and blog posts and sponsored placements. And Resend covers email."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Elemental Sandbox is a Three.js VFX playground for game ability effects. Five skill shots armed with a key, aimed with a ground arrow that swings under your mouse, fired with a click. Nothing is a texture or a sprite sheet. Crystals are procedural geometry. The lightning is one ribbon strip placed entirely by a vertex shader. The beam is a tube drawn three times at three radii."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "Pyroclear replaces the standard clear command with a wall of animated ASCII flames that burns the terminal clean. It's written in Rust and talks directly to Unix terminals or the Windows console, avoiding third-party runtime dependencies while restoring cursor state after interruptions. You can tune wind, frame rate, flame height, and choose from more than 300 palettes through built-in TUIs."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Sprite Studio is a desktop workbench that turns AI-generated game art into assets you can actually ship. It keeps prompting, references, pixel-scale review, animation rigging, loop testing, and sprite sheet export inside one project. Instead of redrawing every frame independently, it combines AI-planned rigs and key poses with deterministic rendering, then optionally repairs difficult regions."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "Scene Card Studio turns personal photos into editable visual narratives instead of applying another style filter. It separates visible evidence from interpretation and direction, then compiles those decisions into versioned prompts for story systems like cinematic sequences, travel journals, or museum catalogs. Outputs are hash-linked through review and retry records, while captions render separately as deterministic SVG text."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "Moli is a headless browser engine written for agents rather than for people looking at pages. Conventional browsers keep layout, paint, and compositor machinery warm in case something needs displaying. Moli treats the DOM as the source of truth and builds layout only when you ask for geometry or a screenshot, discarding it afterwards. Real V8, real CSS cascade, real hit testing underneath."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "Pi-peer lets coding agent sessions on one machine message each other. So a branch landing in one terminal doesn't need retyping into another. The design is all in the constraints. A message is plain text capped at 32 — never history and never files — which makes it useless for smuggling state, and every delivery arrives labeled as coming from a peer with no authority. So a slash command inside one is inert text."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "OpenMausBot arranges coding agents as a contact list. Each bot in the sidebar is a real Claude Code or Codex process running on your Mac under its own personality, model, and thread, with a harness server on loopback owning every process and folding them into one event stream. Bots can drive a cloud Linux desktop or your own machine, and every shell command or file edit surfaces as an allow or deny card in chat."
+      ]
+    }
+  ]
+}

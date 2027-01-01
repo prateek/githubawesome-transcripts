@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "02c3943d66a689dacf7181ca32615f379e0b82a9de76bf43a2b0f5f4b4768d7d",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "particle-ai/particle-1:free",
+  "created_at": "2027-01-01T07:27:07+00:00",
+  "usage": {
+    "prompt_tokens": 4859,
+    "completion_tokens": 11193,
+    "total_tokens": 16052,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7999,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub Awesome. This is GitHub Trending Weekly number 46. 35 trending open source projects on GitHub right now. Let's go."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "latticedb is an embedded graph database in a single file written in Zig with no dependencies that does relationship traversal, vector similarity, and full-text ranking in one query language over the same data. So a RAG query can match a chunk by embedding, hop to its document, then to the author in one Cypher statement rather than gluing three systems together. One file, one writer, no server."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Gradient trains research agents with reinforcement learning while leaving the whole loop open for inspection. An agent searches a synthetic company workspace, cites evidence, and records every tool call. Gradient scores correctness, citation quality, and efficiency, then uses OpenPipe ART with GRPO to train an adapter and compare it with the base model on held-out tasks."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "buzz is a self-hosted team workspace where humans and AI agents join the same rooms with separate identities and audit trails. Messages, reactions, approvals, workflows, and Git activity become signed Nostr events in one searchable log. So an agent can discuss a bug, submit a patch, and leave the evidence beside the decision. Channels, desktop clients, canvases, search, Git events, and YAML workflows work today."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "walgit puts a Git server in one binary backed by S3 or GCS with no database or elected leader. The bucket is the repository. Each server's disk is just a disposable cache. Pushes become immutable log entries, while a compare-and-swap manifest decides which update wins, letting multiple instances share storage safely. It includes smart HTTP policies, webhooks, and a web UI."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "ambient-context reads the text of whatever window you're focused on through the macOS accessibility tree, and appends it to a markdown file, one per day, in a folder you choose. No screenshots, no video, no network calls. Password managers and private browsing are excluded outright. Secure fields are skipped at the source and the capture folder excludes itself so it can't observe its own output."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "learn is the author's own Pi configuration from his video on learning with AI, published as is. The repo is a .pi directory. You clone it as your project's config. A teach skill holds the philosophy. A visualize skill adds a diagram only when a picture is clearer, and subagents split off for research and for making SVG and Mermaid. He says it's written for one learner, him. No license file."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "workout-guide packages 302 exercise illustrations for apps that need consistent movement visuals without commissioning every pose. Each exercise includes three matching frames, searchable metadata, typed lookup helpers, and transparent SVG assets that work without tying you to React or another framework. There's also a static gallery for browsing the catalog."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Rome's bet is that the environment matters more than the model, so its unit isn't a chat, but an app, a manifest, plus typed actions, app-owned agents, skills, hooks, a web UI, and its own database that survives the conversation. Describe something missing and Rome scaffolds it into your instance as ordinary Git-tracked source rather than hidden model state. Docker quickstart binds to loopback and telemetry export stays off unless you point it somewhere."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "doop is a multiplayer design canvas where humans and AI agents edit the same work live. Each frame renders HTML inside a sandboxed iframe while cursors, comments, agent status, and changes stream through a WebSocket room. Its built-in MCP server lets agents create, revise, screenshot, and review frames under the user's access. You can self-host it with Docker."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "ocr-it is a browser extension that pins one screen region, then OCRs that exact rectangle every time you hit the hotkey, appending to a running transcript. Tesseract is bundled, so it runs offline with no outbound requests at all. The permissions model is the unusual part. No site access at install. Single captures ride on activeTab. And only an auto-run or a cross-origin iframe needs a durable grant you approve per site."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "CarWatch puts a Raspberry Pi 5 in the car running a 35-billion-parameter model locally at about 3.5 tokens a second, answering from the car's own 745-page owner's manual with page citations and refusing what the manual doesn't cover. Voice runs on Pi, no wake word. What's rare is the status table. Proven means it worked on the real car and the OBD reader is marked unverified against the actual vehicle."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "better-voice is macOS dictation that takes the screen with it. Hold Option and talk. And while you're recording, circle anything on screen with the pointer. A blue trail follows and each circle captures the display. The transcript lands in your text field with those screenshots after it. Transcription runs locally on Parakeet with an opt-in 36-megabyte grammar model that falls back to the raw transcript if it fails."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "selfdb makes a program that is a SQLite database instead of an ELF file. Its Linux interpreter rebuilds or maps that data at launch while ordinary SQL can inspect dependencies, remove sections, or update embedded content. The included web server takes the idea literally, keeping code, routes, pages, and visitor logs in one file. It's an experimental NixOS-heavy format with multiple loader modes, not a drop-in replacement for normal binaries."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Proliferate runs Claude Code and Codex through their own native harnesses rather than reimplementing them. Each task getting its own Git worktree, so the branch, terminal, conversation, and review state is isolated. Agents delegate to subagents and collect the results. MCPs, skills, and custom tools are configured once and shared by every agent."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "system-atlas turns architecture discussions into two synchronized views. An interactive isometric map for people and a generated SYSTEM.md for the repository. Both come from one data file, so structures, flows, decisions, and open questions change together. Chapters reveal the system gradually while clickable data packets expose roots and sample payloads."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "kern starts a real OCI container in about 3.5 milliseconds from a 1.52-megabyte static binary, rootless with no daemon and nothing running at rest. Its whole Rust dependency tree is libc. JSON and OCI manifests are parsed by hand and pull shells out to the curl and tar already on the machine. Resource profiles for CPU, memory, disk, and devices are declared once in a current TOML and attached by name."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "eidos searches files by what you remember, not which machine or path you stored them on. Its current Windows-first build keeps a read-only catalog of NTFS and SMB sources, indexes names and file contents, and preserves stale results when a machine goes offline. Every answer carries provenance and source completeness, so a missing result can admit what wasn't checked."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "agenttrail shows what a coding agent is doing now, not just the transcript it leaves behind. It watches plans, tool calls, and file changes, then maps that activity onto repository components with working, blocked, and completed states. Claude Code gets richer run cards through local hooks. Codex, Cursor, and other agents still work through file watching."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "backpass treats AGENTS.md like a model you improve from its own mistakes. It finds local coding agent transcripts, strips tool noise and obvious secrets, then looks for repeated failures that justify a small instruction change. Every proposal includes quotes from real sessions. New rules need evidence from at least two sessions, and nothing writes until you approve it."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "rataflow brings React Flow-style node editors into a Rust terminal interface. Nodes and edges can carry your own types while the widget handles automatic layout, dragging, connections, resizing, selection, pan and zoom, keyboard navigation, themes, and savable graph snapshots. You still own the event loop and every interaction returns semantic events instead of mutating hidden state."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "sentio gives each AI agent a real mailbox without stitching together IMAP polling, message parsing, SMTP, and webhooks yourself. Incoming mail arrives as structured authenticated events while agents reply in-thread via REST or a small MCP server. Tenancy reaches domains, keys, rate limits, suppressions, and reputation, so one deployment can isolate many customers."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "vault-graph turns an Obsidian vault into a deterministic disc instead of a force-directed hairball. Top-level folders become wedges. Linked notes move toward the center and a timeline lets you replay the vault's growth without rearranging nodes unpredictably. It works as an Obsidian plugin or exports an offline HTML file with no server or network calls."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "omarchy-pods gives AirPods a Linux control panel that understands the hardware. It shows battery levels for both buds and the case, exposes only the listening modes each model supports, and adds adaptive noise, conversation awareness, one-bud ANC, and ear detection. A bundled LibrePods daemon handles Apple's protocol and publishes state to a file, so the panel itself doesn't pull Bluetooth. ownmem keeps coding agent memory where the code lives. Reviewable"
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "markdown inside the repository. Claude Code, Codex, Cursor, and Grok can recall the same decisions in debugging lessons, while a deterministic BM25F index ranks them locally without a model call or network request. Git handles sharing, review, and rollback, and audits limit duplicates and bloat."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Factory installs a repeatable software delivery loop into a GitHub repository without adding a custom orchestrator. Issues become the queue. Fresh Claude Code or Codex sessions triage bounded work, implement on deterministic branches, run project gates, and hand the diff to an independent verifier before opening a draft pull request. The charter defines what agents may touch, and humans still own every merge."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "monocode puts several coding agent CLIs behind one desktop interface without becoming another model provider. If Claude Code, Codex, Cursor, or FX is already installed and authenticated, you can open sessions as tabs and send prompts from the same composer while each tool keeps its own account. Source builds support macOS and Linux, but the downloadable release is Apple silicon only."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "kimodo.cpp brings NVIDIA's Kimodo text-to-motion model into a native C++ and GGML runtime. Give it a UTF-8 prompt or a precomputed embedding and it generates SMPL-X 22 rotations and root movement locally through CPU or Vulkan. The port includes GGUF loading, weight conversion, DDIM sampling, C and C++ APIs, parity tests, and a browser demo."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "FrontierAgent packages long-running research and file work into a terminal agent you can actually inspect. ReAct keeps one stateful worker on the task while Agent Team gives a coordinator a live taskboard and bounded parallel subagents. Inputs stay read-only. Writes show diffs for approval. Every action is traced and sessions can resume or revert."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "AI-Engineering-Lab is a free self-paced 24-week course that takes you from Python basics to deployed AI systems. Instead of disconnected demos, every week extends the same fictional freight company, turning its data into models, retrieval systems, agents, and cloud pipelines. Runnable notebooks accompany each topic. And from week three, every artifact needs a metric and error note."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "open-sheet lets coding agents build spreadsheets as React models instead of juggling fragile cell addresses. You name fields like revenue or tax rate and the framework resolves their final Excel coordinates after rows and layouts settle. Its formula tree powers the browser preview and exports live formulas to XLSX so recipients can change assumptions and recalculate normally. CSV, HTML, and PDF exports are included too."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "try-omarchy runs DHH's Omarchy desktop, the Arch and Hyprland setup, as a native app on an Apple silicon Mac with nothing to configure. It packages a pinned ARM64 Arch image, a QEMU runtime on Apple's hypervisor framework, and a Swift launcher into one signed app with hardware-accelerated VirGL graphics, a resizable window that resets guest resolution live, and Mac audio routed in."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "halofy puts one governance boundary between company knowledge and the agents using it. Credentials resolve identity, role, namespace, and source scope on the server, so agents can't simply claim broader access in an MCP request. Reads and writes carry provenance, policy decisions, and append-only audit events, while deletion produces a signed eraser certificate."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Speculative programmatic tool calling speeds up agents that write code calling other models. Normally the harness finishes generating a whole code block, then runs it, and only then fires the slow sub-LLM calls inside one after another. This library reads the code as it streams and launches those calls early as futures so they run during generation instead of after."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "LinearAbilityExtThreeJS is a Three.js VFX workbench for designing game abilities while they're still moving. Seven casts share five targeting shapes, then build their effects from procedural geometry, handwritten GLSL, and GPU particles instead of sprite sheets. Press pause mid-eruption, and every slider remains live, so you can reshape timing, color, particles, and silhouettes against a frozen frame. hayamimi does real-time speech-to-text on a CPU, no GPU, and"
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "nothing sent to the cloud. And its trick is refusing to use one model for everything. It detects the language of each utterance in the first few seconds, then routes it to a specialist, a Japanese model, a Chinese one, an English one, with a 1,600-language fallback behind them, all quantized and running through Sherpa ONNX."
+      ]
+    }
+  ]
+}

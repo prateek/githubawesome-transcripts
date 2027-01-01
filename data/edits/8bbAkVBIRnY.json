@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "source_sha256": "46b6571a59e81abfd8341abd04979c5be6d73b43a0644d9e25a54e8d9c908af1",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2027-01-01T07:28:01+00:00",
+  "usage": {
+    "prompt_tokens": 4960,
+    "completion_tokens": 6878,
+    "total_tokens": 11838,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3650,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Welcome back to GitHub awesome. This is GitHub Trending Today number 45. 35 trending open-source projects on GitHub right now. Let's get into it."
+      ]
+    },
+    {
+      "id": "s002",
+      "paragraphs": [
+        "Claudish to English rewrites Claude Code responses into plainer language without changing the agents or saved transcript. A display hook buffers the stream, sends the response to a local model by default, then appends or replaces what appears on screen. An optional hook can create simplified markdown copies or overwrite selected files."
+      ]
+    },
+    {
+      "id": "s003",
+      "paragraphs": [
+        "Emil Kowalski's skills gives coding agents concrete design judgment for interface motion instead of vague instructions like make it feel better. The collection can build animations with deliberate easing and duration, audit existing motion, find places where animation helps, and warn against unnecessary movement. It also covers UI library selection, rapid prototypes, and Apple-inspired web design guidance."
+      ]
+    },
+    {
+      "id": "s004",
+      "paragraphs": [
+        "Open Analytics is a self-hostable web analytics stack that measures traffic and revenue without cookies, fingerprinting, or cross-site profiles. Visitor identity uses a salted hash that rotates nightly. Raw IP addresses aren't stored, and privacy signals are honored before events are written. Beyond page views, it handles funnels, web vitals, Stripe revenue attribution, exports, live presence, and an MCP server."
+      ]
+    },
+    {
+      "id": "s005",
+      "paragraphs": [
+        "DeepSeek Harness is DeepSeek's own agent harness. Its organizing idea is that everything is a plug-in, including the parts most harnesses hardcode. It's built on Cordis, an existing composability framework with a paper behind it rather than a bespoke architecture. Node and npx get you a local web UI on port 380. The readme is refreshingly bare: no feature list, no benchmark table, no claims."
+      ]
+    },
+    {
+      "id": "s006",
+      "paragraphs": [
+        "Human Review opens an HTML or Markdown file in your browser as an editable document. Fix a sentence yourself. Select a phrase and comment on it. Click an image and comment on that. Delete a section outright. Then hit send and your agent receives every edit and comment as one batch rather than a paragraph of instructions it has to parse. Command-click links to review several pages before sending. Runs locally. No account, no API key."
+      ]
+    },
+    {
+      "id": "s007",
+      "paragraphs": [
+        "Book to Skill converts a technical book or documentation folder into an agent skill that loads only the chapter needed for a question. A local extractor cleans the source. Then the generator builds a compact skill file, chapter notes, glossary, patterns, and quick reference rules. It supports PDFs, EPUBs, office documents, and plain text with OCR required for scanned PDFs."
+      ]
+    },
+    {
+      "id": "s008",
+      "paragraphs": [
+        "ASD ST100 Skill adapts aerospace simplified technical English for instructions that one AI agent must pass to another without clarification. It flags ambiguous words, passive voice, complex tenses, long noun clusters, hedging, and sentences that hide multiple actions, then rewrites them without dropping conditions or scope. Strict mode fits tools and errors, while a looser mode handles technical prose."
+      ]
+    },
+    {
+      "id": "s009",
+      "paragraphs": [
+        "Anti-slop is an opinionated ESLint plugin that rejects TypeScript and JavaScript patterns which discard type evidence. It catches chained assertions, widened values later cast back, broad unknown contracts, unsafe dictionary types, reflective access, and undocumented assertions. It also bans module mocking in favor of explicit dependency seams."
+      ]
+    },
+    {
+      "id": "s010",
+      "paragraphs": [
+        "PDFCN gives React developers a shadcn-style component registry for generating PDFs without starting every document from raw layout primitives. You copy components into your codebase, customize themes and props, then compose tables, forms, charts, invoices, and reports with either tkumi or form. The documentation renders live previews so changes are visible before export."
+      ]
+    },
+    {
+      "id": "s011",
+      "paragraphs": [
+        "Token Tab reads local session logs from Claude Code then turns their recorded token counts into costs by model, project, day, and activity. You can inspect tables, emit JSON, or open a local host-only dashboard that rereads logs on every request. Nothing needs an account or leaves your machine. Prices come from a manually maintained table and activity labels use deterministic heuristics."
+      ]
+    },
+    {
+      "id": "s012",
+      "paragraphs": [
+        "Rakazo is an open-source take on a GPT-style personal bot. Each bot gets one thread, its own Linux computer with a browser, memory, and scheduled routines reachable from web, desktop, or mobile. The pitch is that you bring the model through OpenRouter and choose where the computer runs. Take control of the desktop to log into a site and the bot keeps the session after you let go."
+      ]
+    },
+    {
+      "id": "s013",
+      "paragraphs": [
+        "Legal Skills is three agent skills for US utility patent work: a 316-item pre-filing audit, a simulated USPTO examination that runs until two independent examiners clear the same draft, and an adversarial design-around test. The discipline is what stands out. Models can't count, so dates, claim counts, and fees run in Python, and an item nobody checked reports as not reached rather than a quiet pass."
+      ]
+    },
+    {
+      "id": "s014",
+      "paragraphs": [
+        "HAMR shrinks links without storing them in a backend database. Instead, it compresses the URL itself, stripping common patterns, matching domains against Huffman-coded dictionaries, then packing the remainder into a compact character set. For QR codes, it switches to QR's alphanumeric mode to reduce encoding overhead. Everything runs in the browser, so there are no accounts or link records."
+      ]
+    },
+    {
+      "id": "s015",
+      "paragraphs": [
+        "Lore turns the session files, codecs, and Claude Code already leave on your machine into a searchable desktop archive. Read-only adapters connect each conversation to its repository and git history, then store the index in local SQLite without modifying agent files. It even distinguishes commits recorded during a session from repository state observed later."
+      ]
+    },
+    {
+      "id": "s016",
+      "paragraphs": [
+        "Foreman is a template for an autonomous software factory. Label a GitHub issue and it runs the work through four agent stations: classify, plan, implement, review, and hands you a draft pull request to merge. The stations are isolated, and the point worth studying is the reviewer, which runs on a different model vendor and sees only the pushed branch, not the implementer's reasoning. So the review is actually independent."
+      ]
+    },
+    {
+      "id": "s017",
+      "paragraphs": [
+        "Cinematic Zoom flies a camera from orbit to a chosen landmark, then exports the move as an MP4. Five shot presets animate distance, bearing, pitch, lens, and roll independently, while the app solves sunlight and exposure for the location. Recording is frame-locked, so stream geometry can settle before each frame. You'll need a Cesium or Google tile key, WebGL2, and WebCodecs hardware encoding."
+      ]
+    },
+    {
+      "id": "s018",
+      "paragraphs": [
+        "TTFX brings terminal text effects to Rust as one dependency-free static binary, so terminal animations can live in shell pipelines without starting a Python interpreter. It preserves the original effects, options, cursor behavior, and even implementation quirks, with CI comparing generated frame streams against a pinned upstream release. Existing commands mostly need only the binary name changed."
+      ]
+    },
+    {
+      "id": "s019",
+      "paragraphs": [
+        "Blueferry puts your iPhone's messages on a Linux desktop without a Mac sitting in a closet acting as a relay. That's the part that kills every other option. No Apple login, no cloud service, no subscription, just a paired phone over Bluetooth. It rides MAP, PB, and ANCS, the same profiles your car stereo uses, so there's no hidden Apple protocol underneath."
+      ]
+    },
+    {
+      "id": "s020",
+      "paragraphs": [
+        "Apple Liquid Glass WebGL recreates translucent interface surfaces as a framework-free WebGL renderer instead of a stack of CSS filters. Signed distance shapes drive refraction, variable blur, chromatic dispersion, Fresnel highlights, shadows, and accurate hit testing with separate frosted and clear optical models. It handles live canvas or video backdrops and respects reduced transparency preferences."
+      ]
+    },
+    {
+      "id": "s021",
+      "paragraphs": [
+        "MiniMax Music 3 generates 5-minute songs from lyrics and a music description, not short clips you stitch together. An 8B global model tracks structure across the whole song, while a 0.6B local model fills in frame-level acoustics. Synthesis fuses their continuous hidden states rather than decoding from discrete tokens, which is where vocal detail survives."
+      ]
+    },
+    {
+      "id": "s022",
+      "paragraphs": [
+        "Agent Safe Pipeline keeps an AI agent from approving its own actions. The agent submits an immutable hashed intent. An independent decision policy layer allows, escalates, or blocks it. Risky requests can require approval tied to that exact intent. A sealed executive validates parameters and consumes a single-use grant before using downstream credentials."
+      ]
+    },
+    {
+      "id": "s023",
+      "paragraphs": [
+        "OSS PR Reviewer turns a GitHub pull request into a structured Markdown review without cloning or executing its code. It fetches metadata and patches, batches large diffs deterministically, asks OpenAI for findings, then validates, deduplicates, and filters them by severity. Repository rules come from the trusted base branch, so a pull request can't rewrite its own review policy."
+      ]
+    },
+    {
+      "id": "s024",
+      "paragraphs": [
+        "MCP Memory gives coding agents persistent project memory stored as readable files rather than an opaque service. Each record becomes structured Markdown with provenance, tags, verification status, and staleness metadata, while a local SQLite index handles search and key lookup. Namespaces, separate contexts, and checkpoint tools surface where the last session stopped."
+      ]
+    },
+    {
+      "id": "s025",
+      "paragraphs": [
+        "PI Transcribe adds local voice dictation directly to the PI coding agent. Press its terminal shortcut, speak, and it captures microphone audio, runs a downloaded speech model through transcribe.cpp, then inserts the text at your cursor. The settings command handles models, language, microphone selection, shortcuts, and Chinese script variants. Audio stays on your machine after the model download."
+      ]
+    },
+    {
+      "id": "s026",
+      "paragraphs": [
+        "Anchored Standard gives DeepSeek Harness a two-phase tool strategy instead of choosing between a constrained agent and a useful one. The first request gets the minimal prompt with only shell and file reading, anchoring the model's initial trajectory. After the first durable tool call or reply, the full standard catalog appears and survives resumes."
+      ]
+    },
+    {
+      "id": "s027",
+      "paragraphs": [
+        "Pgbot diagnoses PostgreSQL from its own statistics without installing an agent or requesting write access. Its static binary produces deterministic health findings, stores local baselines, and highlights what changed between runs, from slower queries to newly unused indexes. JSON and MCP modes feed the same evidence to scripts or AI agents, while optional explanations send scrubbed context to Gemini."
+      ]
+    },
+    {
+      "id": "s028",
+      "paragraphs": [
+        "Multi-Agent Workbench runs Claude Code, Codex CLI, and other terminal agents side by side in one browser room, each bound to a YAML role card. Every message, decision, approval, and terminal bite lands in an append-only event log, and the interface is derived from it rather than stored, so a crashed session rebuilds from the log. The orchestrator blocks execution until you resolve a decision."
+      ]
+    },
+    {
+      "id": "s029",
+      "paragraphs": [
+        "ZSVirt open-sources the infrastructure engine behind ZStack Zosphere platform, giving you a management plane for virtual machines rather than another desktop hypervisor. It coordinates hosts, clusters, images, virtual networks, storage, snapshots, permissions, alarms, and migration through asynchronous services and a plug-in architecture. A workflow engine tracks multi-step operations and rolls them back when failures occur."
+      ]
+    },
+    {
+      "id": "s030",
+      "paragraphs": [
+        "Colite turns a folder of overlapping photos into a full 3D reconstruction pipeline in C++17. It can produce COLMAP-compatible sparse models, dense colored point clouds, Poisson or Delaunay meshes, and textured OBJ files with optional CUDA acceleration for the expensive matching and stereo stages. Stage manifests let interrupted jobs resume."
+      ]
+    },
+    {
+      "id": "s031",
+      "paragraphs": [
+        "Ember builds color palettes for terminals, charts, heat maps, and interfaces that still separate cleanly after an aggressive warm screen filter collapses much of the color gamut. It ships profiles for moderate and deep red shift exported for popular terminals plus CSS, JSON, Python, and Matplotlib. The deeper profiles deliberately use fewer distinct categories instead of faking variety."
+      ]
+    },
+    {
+      "id": "s032",
+      "paragraphs": [
+        "Termdom lets web developers build terminal interfaces with the same HTML, CSS, and DOM APIs they already know. It renders real DOM nodes into character cells, supports the box model, flexbox, tables, forms, scrolling, and input events, then diffs each frame into updates because mutations trigger redraws. Vanilla JavaScript and front-end frameworks can drive the UI naturally."
+      ]
+    },
+    {
+      "id": "s033",
+      "paragraphs": [
+        "Mole is a local deep research agent that treats evidence, spending, and private data as hard boundaries rather than polite suggestions. It decomposes a question, searches sources, verifies each extracted quote against the original page, checks contradictions, and returns citations. Every model call is reserved against your chosen budget before it runs. Local data sets stay on your machine with only aggregates allowed out."
+      ]
+    },
+    {
+      "id": "s034",
+      "paragraphs": [
+        "Graft gives coding agents a persistent map of your repository so each new task doesn't begin with the same grep and open file archaeology. It builds a deterministic Tree-sitter graph of symbols, imports, and call relationships, then exposes targeted search and dependency tracing through its CLI or MCP server. An optional model pass adds plain English subsystem summaries."
+      ]
+    },
+    {
+      "id": "s035",
+      "paragraphs": [
+        "Lumabri distributes mixture-of-experts inference across ordinary machines instead of requiring every participant to hold the entire model. A client keeps dense weights locally, then fetches missing model blocks or sends routed expert activations to peers caching verified data locally. Content hashes, signatures, and optional encrypted transport help reject tampered bytes and protect traffic."
+      ]
+    },
+    {
+      "id": "s036",
+      "paragraphs": [
+        "MCP Toon keeps large MCP catalogs out of an agent's context by turning tool access into ordinary CLI calls. Server schemas stay in a shared local configuration. Tools launch only when invoked, and results can return in compact TOML or reduced schema formats instead of verbose JSON. It also checks outputs for prompt injection and credential leaks."
+      ]
+    }
+  ]
+}
