@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "ba333278ba039a4d20f4ed9de140f9279f749f2b81304947a71f5ab5f0404738",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "created_at": "2027-01-02T06:52:52+00:00",
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 1594,
+    "total_tokens": 1937,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1470,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Starboard is a macOS terminal that sits permanently beside your dock, tracking its height and position live. Not a Quake style dropdown. There's no hotkey, no summon and dismiss cycle, and it never takes focus. It shows on every space, including over full screen apps, running a real persistent ZSH login shell, so directory and history carry across commands. Command+E grows it upward to full height when output needs the."
+      ]
+    }
+  ]
+}
