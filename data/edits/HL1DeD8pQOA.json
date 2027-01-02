@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "58a38390264b76e7925c0e87ca572ec31ce674a584066ed94ce8ce6bff48fd67",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "created_at": "2027-01-02T18:40:38+00:00",
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 966,
+    "total_tokens": 1304,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 866,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "AnyDoc converts Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF into Markdown written in Rust with Node and Python bindings. So, a table escaping fix for DOCX fixes RTF and ODT at the same time. Format detection reads the bytes rather than the extension."
+      ]
+    }
+  ]
+}

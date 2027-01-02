@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_sha256": "afe7f2ad8c3721872c07c843ae5d4a13ea6b3b0bbfa25942250601a9dc6205ff",
+  "prompt_version": "1",
+  "requested_model": "openrouter/free",
+  "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "created_at": "2027-01-02T18:40:19+00:00",
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 869,
+    "total_tokens": 1193,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 765,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "s001",
+      "paragraphs": [
+        "Cloudflare OS gives every user a private copy of each app rather than one shared SaaS instance. So a slide deck is a sandboxed program you can ask an agent to modify. Rather than stalling on every permission prompt, a gatekeeper simulates the outcome and feeds the agent simulated results, letting it queue work you approve in bulk later. Running it on Cloudflare Workers is marked as coming."
+      ]
+    }
+  ]
+}
